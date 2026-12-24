@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevRadar — رادار البوستات التقنية</title>
+<meta name="description" content="أحدث بوستات ومشاريع ومقالات .NET وAngular وPython وComputer Vision وSoftware Engineering من LinkedIn وGitHub وDEV.to وHacker News">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">📡</div>
+    <div>
+      <h1>DevRadar</h1>
+      <p class="tagline">أحدث بوستات ومشاريع ومقالات تقنية — .NET · Angular · Python · Computer Vision · Software Engineering</p>
+    </div>
+  </div>
+  <div class="actions">
+    <button id="refreshBtn" class="btn primary" type="button">↻ حدّث المصادر</button>
+    <button id="exportMdBtn" class="btn" type="button">تصدير Markdown</button>
+    <button id="exportJsonBtn" class="btn" type="button">تصدير JSON</button>
+  </div>
+</header>
+
+<section id="insights" class="insights" aria-label="ملخص"></section>
+<section id="freshness" class="freshness" aria-label="حداثة كل مصدر"></section>
+
+<section class="panel" aria-label="الفلاتر">
+  <div class="filter-row">
+    <span class="filter-label">المصدر</span>
+    <div id="sourceChips" class="chips"></div>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label">التصنيف</span>
+    <div id="categoryChips" class="chips"></div>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label">التاريخ</span>
+    <div id="dateChips" class="chips"></div>
+    <span class="hint">«النهاردة» = يوم القاهرة</span>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label">النوع</span>
+    <div id="typeChips" class="chips"></div>
+  </div>
+  <div class="filter-row wrap">
+    <input id="searchInput" type="search" placeholder="ابحث في النص أو العنوان أو الكاتب…" aria-label="بحث">
+    <label class="inline">أقل تفاعل
+      <input id="minEngagement" type="number" min="0" value="0" step="1">
+    </label>
+    <label class="inline">الترتيب
+      <select id="sortSelect">
+        <option value="score">الأقوى (حداثة + تفاعل)</option>
+        <option value="newest">الأحدث</option>
+        <option value="engagement">الأعلى تفاعلًا</option>
+      </select>
+    </label>
+  </div>
+  <div class="filter-row wrap">
+    <label class="check"><input type="checkbox" id="onlyNew"> الجديد بس</label>
+    <label class="check"><input type="checkbox" id="onlySaved"> المحفوظة بس</label>
+    <label class="check"><input type="checkbox" id="onlyUnread"> غير المقروءة بس</label>
+    <label class="check"><input type="checkbox" id="showJobs"> إظهار إعلانات الوظائف</label>
+    <button id="clearFiltersBtn" class="btn small" type="button">مسح كل الفلاتر</button>
+    <span id="resultCount" class="result-count" role="status"></span>
+  </div>
+  <div id="activeFilters" class="active-filters"></div>
+</section>
+
+<main>
+  <div id="statusLine" class="status-line" role="status"></div>
+  <div id="cards" class="cards"></div>
+  <div id="emptyState" class="empty" hidden></div>
+</main>
+
+<footer>
+  <p>GitHub وDEV.to وHacker News بيتجابوا مباشرة من متصفحك من APIs مجانية. بيانات LinkedIn لقطة محفوظة بتاريخها الموضح فوق، وبتتحدث يوميًا بـ GitHub Actions لو ضفت سر <code>APIFY_TOKEN</code> — التوكن مش موجود في الكود أبدًا.</p>
+</footer>
+
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
