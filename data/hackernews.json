@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T17:27:40.064Z",
+ "fetchedAt": "2026-12-24T22:50:11.755Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -394,6 +394,62 @@
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:49794915",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "Xaml.io v0.9: Build .NET Apps from a Prompt, in the Browser",
+    "text": "",
+    "url": "https://blog.xaml.io/post/build-dotnet-apps-from-a-prompt",
+    "author": "vasbu",
+    "authorUrl": "https://news.ycombinator.com/user?id=vasbu",
+    "dateISO": "2026-09-21T23:39:58Z",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 1",
+    "tags": []
+   },
+   {
+    "id": "hn:49744178",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "Build Your Own AI Agent Harness in C#",
+    "text": "",
+    "url": "https://devblogs.microsoft.com/dotnet/build-your-own-ai-agent-harness-in-csharp-the-maf-claw-live-series/",
+    "author": "ibobev",
+    "authorUrl": "https://news.ycombinator.com/user?id=ibobev",
+    "dateISO": "2026-09-17T17:47:58Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49743804",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "Use C# unions and closed hierarchies in ASP.NET Core",
+    "text": "",
+    "url": "https://devblogs.microsoft.com/dotnet/unions-and-closed-hierarchies-in-aspnetcore/",
+    "author": "ibobev",
+    "authorUrl": "https://news.ycombinator.com/user?id=ibobev",
+    "dateISO": "2026-09-17T17:22:57Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49711424",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "Performance Improvements in .NET 11",
+    "text": "",
+    "url": "https://devblogs.microsoft.com/dotnet/performance-improvements-in-net-11/",
+    "author": "soheilpro",
+    "authorUrl": "https://news.ycombinator.com/user?id=soheilpro",
+    "dateISO": "2026-09-15T12:18:16Z",
+    "engagement": 349,
+    "engagementLabel": "▲ 349 نقطة · 💬 112",
+    "tags": []
    }
   ],
   "angular": [
@@ -563,6 +619,20 @@
     "dateISO": "2026-09-28T19:59:17Z",
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49845002",
+    "source": "hn",
+    "category": "angular",
+    "title": "An update on Angular's TypeScript 7-powered Compiler",
+    "text": "",
+    "url": "https://blog.angular.dev/an-update-on-angulars-typescript-7-powered-compiler-9619a35e2b0a",
+    "author": "Klaster_1",
+    "authorUrl": "https://news.ycombinator.com/user?id=Klaster_1",
+    "dateISO": "2026-09-25T14:14:42Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
    }
   ],
@@ -930,20 +1000,6 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:50937774",
-    "source": "hn",
-    "category": "python",
-    "title": "Show HN: Write pure-Python AI agents, B+ trees, and TCP windows in the browser",
-    "text": "",
-    "url": "https://wovi.world/courses",
-    "author": "macrox",
-    "authorUrl": "https://news.ycombinator.com/user?id=macrox",
-    "dateISO": "2026-12-17T15:55:57Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "cv": [
@@ -1226,20 +1282,6 @@
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:48993199",
-    "source": "hn",
-    "category": "cv",
-    "title": "Show HN: Neverclick – Keyboard-driven mouse control using local computer vision",
-    "text": "",
-    "url": "https://www.neverclick.com/",
-    "author": "lazov",
-    "authorUrl": "https://news.ycombinator.com/user?id=lazov",
-    "dateISO": "2026-07-21T15:01:13Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "se": [
@@ -1258,20 +1300,6 @@
     "tags": []
    },
    {
-    "id": "hn:51026420",
-    "source": "hn",
-    "category": "se",
-    "title": "Software Engineering in 2026",
-    "text": "",
-    "url": "https://www.feldera.com/blog/software-engineering-in-2026",
-    "author": "eatonphil",
-    "authorUrl": "https://news.ycombinator.com/user?id=eatonphil",
-    "dateISO": "2026-12-23T17:54:10Z",
-    "engagement": 4,
-    "engagementLabel": "▲ 4 نقطة · 💬 0",
-    "tags": []
-   },
-   {
     "id": "hn:51005825",
     "source": "hn",
     "category": "se",
@@ -1281,8 +1309,8 @@
     "author": "throwaw12",
     "authorUrl": "https://news.ycombinator.com/user?id=throwaw12",
     "dateISO": "2026-12-22T12:43:01Z",
-    "engagement": 19,
-    "engagementLabel": "▲ 19 نقطة · 💬 21",
+    "engagement": 20,
+    "engagementLabel": "▲ 20 نقطة · 💬 21",
     "tags": []
    },
    {
@@ -1454,20 +1482,6 @@
     "tags": []
    },
    {
-    "id": "hn:50811843",
-    "source": "hn",
-    "category": "se",
-    "title": "Software engineering salaries come from one of three budgets (2024)",
-    "text": "",
-    "url": "https://swizec.com/blog/the-3-budgets",
-    "author": "zenincognito",
-    "authorUrl": "https://news.ycombinator.com/user?id=zenincognito",
-    "dateISO": "2026-12-08T17:59:31Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 1",
-    "tags": []
-   },
-   {
     "id": "hn:50795352",
     "source": "hn",
     "category": "se",
@@ -1479,34 +1493,6 @@
     "dateISO": "2026-12-07T14:02:09Z",
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 2",
-    "tags": []
-   },
-   {
-    "id": "hn:50795339",
-    "source": "hn",
-    "category": "se",
-    "title": "Where Does Software Engineering Go from Here?",
-    "text": "",
-    "url": "https://rsaul.com/where-does-software-engineering-go-from-here/",
-    "author": "TheGRS",
-    "authorUrl": "https://news.ycombinator.com/user?id=TheGRS",
-    "dateISO": "2026-12-07T14:00:57Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50778362",
-    "source": "hn",
-    "category": "se",
-    "title": "Wetware: Beyond Software Engineering",
-    "text": "",
-    "url": "https://substack.com/@vinialva/note/c-405132049",
-    "author": "walkervin",
-    "authorUrl": "https://news.ycombinator.com/user?id=walkervin",
-    "dateISO": "2026-12-05T22:02:40Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
    },
    {
@@ -1535,20 +1521,6 @@
     "dateISO": "2026-11-30T15:50:34Z",
     "engagement": 4,
     "engagementLabel": "▲ 4 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50699522",
-    "source": "hn",
-    "category": "se",
-    "title": "The Future of Software Engineering: 2026 to 2056",
-    "text": "",
-    "url": "https://vanja.io/software-engineering-2056/",
-    "author": "Letterui",
-    "authorUrl": "https://news.ycombinator.com/user?id=Letterui",
-    "dateISO": "2026-11-30T13:27:34Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
    },
    {
@@ -1591,6 +1563,104 @@
     "dateISO": "2026-11-26T11:30:59Z",
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:50647851",
+    "source": "hn",
+    "category": "se",
+    "title": "Queue Theory: a software engineering tutorial",
+    "text": "",
+    "url": "https://news.ycombinator.com/item?id=50647851",
+    "author": "jph",
+    "authorUrl": "https://news.ycombinator.com/user?id=jph",
+    "dateISO": "2026-11-25T21:31:11Z",
+    "engagement": 11,
+    "engagementLabel": "▲ 11 نقطة · 💬 5",
+    "tags": []
+   },
+   {
+    "id": "hn:50623405",
+    "source": "hn",
+    "category": "se",
+    "title": "Built ForjaCero, a platform to help for system software engineering roles",
+    "text": "",
+    "url": "https://www.forjacero.xyz",
+    "author": "sangramnavale",
+    "authorUrl": "https://news.ycombinator.com/user?id=sangramnavale",
+    "dateISO": "2026-11-24T03:48:16Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:50590606",
+    "source": "hn",
+    "category": "se",
+    "title": "Ludic's Guide to Getting Software Engineering Jobs",
+    "text": "",
+    "url": "https://ludic.mataroa.blog/blog/ludics-guide-to-getting-software-engineering-jobs/",
+    "author": "pjot",
+    "authorUrl": "https://news.ycombinator.com/user?id=pjot",
+    "dateISO": "2026-11-21T16:08:51Z",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:50580994",
+    "source": "hn",
+    "category": "se",
+    "title": "Show HN: ArkViz – AI generated software architecture diagrams",
+    "text": "",
+    "url": "https://arkviz.io",
+    "author": "bofia",
+    "authorUrl": "https://news.ycombinator.com/user?id=bofia",
+    "dateISO": "2026-11-20T19:58:11Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:50577048",
+    "source": "hn",
+    "category": "se",
+    "title": "On taking developments in software engineering personally",
+    "text": "",
+    "url": "https://www.sicpers.info/2026/11/on-taking-developments-in-software-engineering-personally/",
+    "author": "mooreds",
+    "authorUrl": "https://news.ycombinator.com/user?id=mooreds",
+    "dateISO": "2026-11-20T16:17:15Z",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:50556168",
+    "source": "hn",
+    "category": "se",
+    "title": "Steve Yegge on AI Agents and the Future of Software Engineering",
+    "text": "",
+    "url": "https://newsletter.pragmaticengineer.com/p/steve-yegge-on-ai-agents-and-the",
+    "author": "duck",
+    "authorUrl": "https://news.ycombinator.com/user?id=duck",
+    "dateISO": "2026-11-19T04:44:22Z",
+    "engagement": 5,
+    "engagementLabel": "▲ 5 نقطة · 💬 1",
+    "tags": []
+   },
+   {
+    "id": "hn:50538111",
+    "source": "hn",
+    "category": "se",
+    "title": "The bitter lesson is coming for software engineering",
+    "text": "",
+    "url": "https://twitter.com/jacsebl/status/2122725653833244769",
+    "author": "Munksgaard",
+    "authorUrl": "https://news.ycombinator.com/user?id=Munksgaard",
+    "dateISO": "2026-11-17T21:00:45Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
    }
   ]
