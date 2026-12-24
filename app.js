@@ -1,7 +1,8 @@
 "use strict";
 /* DevRadar — static tech radar. On load it reads pre-fetched snapshots
-   (data/github.json, data/devto.json, data/hackernews.json, refreshed hourly
-   by GitHub Actions; data/linkedin.json refreshed daily via Apify) so visitors
+   (data/github.json, data/devto.json, data/hackernews.json, data/feeds.json,
+   refreshed hourly by GitHub Actions; data/linkedin.json refreshed daily via
+   Apify + Tavily search-index layer) so visitors
    never hit unauthenticated GitHub Search limits (10 req/min per IP, painful
    on shared mobile-carrier NAT). The refresh button still tries the live
    free APIs, with spaced sequential GitHub queries and graceful fallback to
@@ -19,6 +20,7 @@ const SOURCES = [
   { id: "github", label: "GitHub" },
   { id: "devto", label: "DEV.to" },
   { id: "hn", label: "Hacker News" },
+  { id: "feeds", label: "RSS" },
 ];
 const TYPES = [
   { id: "project", label: "مشروع" },
@@ -88,7 +90,7 @@ function classify(it) {
   if (PROJECT_RE.test(hay) && !types.includes("project")) add("project", "كلمات مشروع/بناء في النص");
   if (/(live demo|demo:|try it|vercel\.app|netlify\.app|github\.io|رابط التجربة|جربه)/i.test(hay)) add("demo", "رابط/ذكر Demo");
   if (TUTORIAL_RE.test(hay)) add("tutorial", "عنوان/نص شرح");
-  if (it.source === "devto" || it.source === "hn") add("article", it.source === "devto" ? "مقال DEV.to" : "نقاش/مقال Hacker News");
+  if (it.source === "devto" || it.source === "hn" || it.source === "feeds") add("article", it.source === "devto" ? "مقال DEV.to" : it.source === "hn" ? "نقاش/مقال Hacker News" : "مقال/بوست RSS");
   if (it.hasVideo || /(youtube\.com|youtu\.be|فيديو)/i.test(hay)) add("video", "فيديو مذكور/مرفق");
   if (JOB_RE.test(hay)) add("job", "كلمات توظيف في النص");
   const arabicChars = (hay.match(/[\u0600-\u06FF]/g) || []).length;
@@ -248,7 +250,11 @@ async function fetchLinkedIn() {
         title: firstLine.slice(0, 140), text: p.text || "",
         url: p.postUrl, author: p.authorName || "", authorUrl: p.authorUrl || "",
         dateISO: p.postedAt, engagement: (p.reactionsCount || 0) + (p.commentsCount || 0),
-        engagementLabel: `👍 ${p.reactionsCount || 0} · 💬 ${p.commentsCount || 0}`,
+        // Tavily search-index posts have no real engagement — label honestly
+        // instead of showing a fake 👍 0 · 💬 0.
+        engagementLabel: p.engagementAvailable === false
+          ? "🔎 من فهرس البحث (مفيش عدّادات تفاعل)"
+          : `👍 ${p.reactionsCount || 0} · 💬 ${p.commentsCount || 0}`,
         tags: p.hashtags || [], hasVideo: !!p.hasVideo,
       });
     }
@@ -261,6 +267,7 @@ const SNAPSHOT_FILES = {
   github: "data/github.json",
   devto: "data/devto.json",
   hn: "data/hackernews.json",
+  feeds: "data/feeds.json",
 };
 const LIVE_SOURCES = ["github", "devto", "hn"];
 
@@ -340,14 +347,24 @@ async function loadAll(force) {
       ? `اتحدثت المصادر، بس ${failed.map((s) => SOURCES.find((x) => x.id === s)?.label || s).join("، ")} ما اتحدثش لايف — معروض آخر بيانات محفوظة له.`
       : "اتحدثت كل المصادر بنجاح ✅";
   }
+  let liItems = [];
   try {
     const li = await fetchLinkedIn();
     sourceState.linkedin = { fetchedAt: li.fetchedAt, error: null, snapshot: true };
-    items = finalize([...live, ...li.items]);
+    liItems = li.items;
   } catch (e) {
     sourceState.linkedin = { fetchedAt: null, error: "ملف data/linkedin.json مش متاح: " + e.message, snapshot: true };
-    items = finalize(live);
   }
+  // RSS feeds are snapshot-only (hourly Actions refresh), like LinkedIn.
+  let feedItems = [];
+  try {
+    const fd = await fetchSnapshot("feeds");
+    sourceState.feeds = { fetchedAt: fd.fetchedAt, error: null, snapshot: true };
+    feedItems = fd.items;
+  } catch (e) {
+    sourceState.feeds = { fetchedAt: null, error: "ملف data/feeds.json مش متاح: " + e.message, snapshot: true };
+  }
+  items = finalize([...live, ...liItems, ...feedItems]);
   // mark new vs seen (first ever load: nothing is "new")
   const firstLoad = seen.size === 0;
   for (const it of items) it.isNew = !firstLoad && !seen.has(it.id);

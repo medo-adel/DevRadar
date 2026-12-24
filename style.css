@@ -61,6 +61,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .badge.src-github{background:#24292f;color:#fff}
 .badge.src-devto{background:#3b49df;color:#fff}
 .badge.src-hn{background:#ff6600;color:#fff}
+.badge.src-feeds{background:#0e7c86;color:#fff}
 .badge.new{background:var(--accent2);color:#04241f}
 .badge.job{background:var(--warn);color:#3a2a00}
 .badge.type{background:var(--panel2);border:1px solid var(--border);font-weight:600}

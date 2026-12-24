@@ -1,4 +1,4 @@
-// Pre-fetches GitHub / DEV.to / Hacker News snapshots into data/*.json so site
+// Pre-fetches GitHub / DEV.to / Hacker News / RSS-feed snapshots into data/*.json so site
 // visitors never hit unauthenticated GitHub Search limits (10 req/min per IP,
 // easily exhausted on shared mobile-carrier NAT addresses).
 // Runs hourly in GitHub Actions (GITHUB_TOKEN is provided automatically there,
@@ -140,15 +140,141 @@ async function fetchHN() {
   return categories;
 }
 
+
+/* ---------- RSS / Atom feeds (5th source, free, no key) ----------
+   Curated official blogs + Mastodon tag feeds per category. Every URL was
+   verified live 2026-12-24; dead ones found then: angulararchitects.io/rss.xml
+   (404, /feed/ works), infoq.com/architecture-design/feed/ (404,
+   feed.infoq.com/architecture-design works), hachyderm.io/tags/systemdesign.rss
+   (200 but empty -> mastodon.social/tags/softwareengineering.rss instead).
+   A single dead feed never kills the source: it is logged and skipped. */
+const FEEDS = {
+  dotnet: [
+    ["Microsoft .NET Blog", "https://devblogs.microsoft.com/dotnet/feed/"],
+    ["Andrew Lock", "https://andrewlock.net/rss.xml"],
+    ["Khalid Abuhakmeh", "https://khalidabuhakmeh.com/feed.xml"],
+    ["Mastodon #dotnet", "https://mastodon.social/tags/dotnet.rss"],
+  ],
+  angular: [
+    ["Angular Blog", "https://blog.angular.dev/feed"],
+    ["Angular Architects", "https://www.angulararchitects.io/feed/"],
+    ["Mastodon #angular", "https://mastodon.social/tags/angular.rss"],
+  ],
+  python: [
+    ["Python Insider", "https://blog.python.org/feeds/posts/default"],
+    ["Real Python", "https://realpython.com/atom.xml"],
+    ["FastAPI releases", "https://github.com/fastapi/fastapi/releases.atom"],
+    ["Django weblog", "https://www.djangoproject.com/rss/weblog/"],
+    ["Mastodon #python", "https://mastodon.social/tags/python.rss"],
+  ],
+  cv: [
+    ["PyImageSearch", "https://pyimagesearch.com/feed/"],
+    ["OpenCV", "https://opencv.org/feed/"],
+    ["Hugging Face Blog", "https://huggingface.co/blog/feed.xml"],
+    ["Mastodon #computervision", "https://mastodon.social/tags/computervision.rss"],
+  ],
+  se: [
+    ["Martin Fowler", "https://martinfowler.com/feed.atom"],
+    ["ByteByteGo", "https://blog.bytebytego.com/feed"],
+    ["InfoQ Architecture", "https://feed.infoq.com/architecture-design"],
+    ["Mastodon #softwareengineering", "https://mastodon.social/tags/softwareengineering.rss"],
+  ],
+};
+const FEED_MAX_AGE_DAYS = 30;   // aligns with the site's widest date filter
+const FEED_CAP_PER_CATEGORY = 60;
+
+function decodeEntities(s) {
+  return String(s || "")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&quot;/g, '"').replace(/&apos;/g, "'")
+    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&");
+}
+function stripTags(s) {
+  return decodeEntities(decodeEntities(s).replace(/<[^>]*>/g, " "))
+    .replace(/\s+/g, " ").trim();
+}
+function tagText(block, names) {
+  for (const name of names) {
+    const m = block.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i"));
+    if (m && stripTags(m[1])) return stripTags(m[1]);
+  }
+  return "";
+}
+function parseFeed(xml, feedName, catId) {
+  const blocks = xml.match(/<(?:item|entry)(?:\s[^>]*)?>[\s\S]*?<\/(?:item|entry)>/gi) || [];
+  const out = [];
+  for (const block of blocks.slice(0, 25)) {
+    // Atom link is an attribute; RSS link is element text.
+    let url = tagText(block, ["link"]);
+    if (!url) {
+      const links = [...block.matchAll(/<link[^>]*href="([^"]+)"[^>]*>/gi)].map((m) => m[0]);
+      const alt = links.find((l) => /rel="alternate"/i.test(l)) || links.find((l) => !/rel="self"/i.test(l)) || links[0];
+      url = alt ? decodeEntities(alt.match(/href="([^"]+)"/i)[1]) : "";
+    }
+    if (!/^https?:\/\//i.test(url)) continue;
+    const dateRaw = tagText(block, ["pubDate", "published", "updated", "dc:date", "atom:updated"]);
+    const ts = Date.parse(dateRaw);
+    if (!Number.isFinite(ts)) continue;
+    if (Date.now() - ts > FEED_MAX_AGE_DAYS * 86400000) continue;
+    const text = tagText(block, ["description", "summary", "content:encoded", "content"]).slice(0, 700);
+    let title = tagText(block, ["title"]);
+    if (!title) title = text.slice(0, 140) || feedName;   // Mastodon items have no title
+    const author = tagText(block, ["dc:creator", "creator"]) ||
+      stripTags((block.match(/<author(?:\s[^>]*)?>[\s\S]*?<name(?:\s[^>]*)?>([\s\S]*?)<\/name>/i) || [])[1] || "") ||
+      tagText(block, ["author"]) || feedName;
+    const tags = [...block.matchAll(/<category(?:\s[^>]*)?>([\s\S]*?)<\/category>/gi)]
+      .map((m) => stripTags(m[1])).filter(Boolean).slice(0, 8);
+    out.push({
+      id: `feed:${url}`, source: "feeds", category: catId,
+      title: title.slice(0, 200), text,
+      url, author, authorUrl: "",
+      dateISO: new Date(ts).toISOString(), engagement: 0,
+      engagementLabel: `📡 RSS · ${feedName}`,
+      tags,
+    });
+  }
+  return out;
+}
+async function fetchFeeds() {
+  const categories = {};
+  for (const [catId, feeds] of Object.entries(FEEDS)) {
+    const byId = new Map();
+    for (const [name, url] of feeds) {
+      try {
+        const res = await fetch(url, {
+          headers: { Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml", "User-Agent": "DevRadar-snapshot" },
+          signal: AbortSignal.timeout(30000),
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const items = parseFeed(await res.text(), name, catId);
+        for (const it of items) if (!byId.has(it.id)) byId.set(it.id, it);
+        console.log(`feeds/${catId}/${name}: ${items.length} items (<=${FEED_MAX_AGE_DAYS}d)`);
+      } catch (e) {
+        console.warn(`WARNING: feed ${name} (${url}) failed, skipped: ${e.message}`);
+      }
+    }
+    categories[catId] = [...byId.values()]
+      .sort((a, b) => Date.parse(b.dateISO) - Date.parse(a.dateISO))
+      .slice(0, FEED_CAP_PER_CATEGORY);
+    console.log(`feeds/${catId}: ${categories[catId].length} items kept`);
+  }
+  return categories;
+}
+
 const SOURCES = [
   ["github", "data/github.json", fetchGitHub],
   ["devto", "data/devto.json", fetchDevTo],
   ["hn", "data/hackernews.json", fetchHN],
+  ["feeds", "data/feeds.json", fetchFeeds],
 ];
 
 await mkdir("data", { recursive: true });
 let updated = 0;
-for (const [name, path, fn] of SOURCES) {
+const only = process.argv[2];
+for (const [name, path, fn] of SOURCES.filter(([n]) => !only || n === only)) {
   try {
     const categories = await fn();
     const total = Object.values(categories).reduce((n, l) => n + l.length, 0);
@@ -166,4 +292,4 @@ if (!updated) {
   console.error("All sources failed; no snapshot updated.");
   process.exit(1);
 }
-console.log(`Done: ${updated}/${SOURCES.length} snapshots updated.`);
+console.log(`Done: ${updated} snapshot(s) updated.`);

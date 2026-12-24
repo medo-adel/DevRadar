@@ -1,9 +1,9 @@
 # DevRadar 📡
 
 رادار بوستات تقنية حديثة في 5 تصنيفات: **.NET · Angular · Python · Computer Vision · Software Engineering**
-من 4 مصادر: **LinkedIn · GitHub · DEV.to · Hacker News** — واجهة عربي RTL، فلاتر كاملة، من غير أي سيرفر.
+من 5 مصادر: **LinkedIn · GitHub · DEV.to · Hacker News · RSS** — واجهة عربي RTL، فلاتر كاملة، من غير أي سيرفر.
 
-Fresh tech posts/projects/articles in 5 categories from LinkedIn, GitHub, DEV.to and Hacker News.
+Fresh tech posts/projects/articles in 5 categories from LinkedIn, GitHub, DEV.to, Hacker News and RSS feeds.
 Pure static site (HTML/CSS/JS, no build step) — made for GitHub Pages.
 
 ## إزاي البيانات بتيجي؟ / How data works
@@ -13,7 +13,8 @@ Pure static site (HTML/CSS/JS, no build step) — made for GitHub Pages.
 | GitHub | لقطة `data/github.json` بتتحدث **كل ساعة** بـ GitHub Actions: مشاريع جديدة آخر 30 يوم بالأعلى نجومًا + أحدث 3 أيام | مجاني |
 | DEV.to | لقطة `data/devto.json` بتتحدث كل ساعة: الأحدث + الأعلى تفاعلًا آخر أسبوع لكل تاج | مجاني |
 | Hacker News | لقطة `data/hackernews.json` بتتحدث كل ساعة، مع فلتر عنوان صارم | مجاني |
-| LinkedIn | لقطة محفوظة في `data/linkedin.json` بتتحدث يوميًا بـ GitHub Actions عن طريق Apify | رصيد Apify المجاني |
+| LinkedIn | لقطة محفوظة في `data/linkedin.json` بتتحدث يوميًا: Apify أساسي (نص + تفاعل حقيقي) + طبقة Tavily مجانية من فهرس البحث بتزود التغطية | رصيد Apify المجاني + Tavily مجاني |
+| RSS | لقطة `data/feeds.json` بتتحدث كل ساعة: مدونات رسمية لكل تصنيف (Microsoft .NET Blog، Angular Blog، Python Insider، PyImageSearch، Martin Fowler…) + Mastodon tag feeds | مجاني، من غير مفتاح |
 
 ليه لقطات؟ لأن GitHub Search من غير توكن له حد **10 طلبات/دقيقة لكل IP**، والتحديث الواحد محتاج 10 طلبات —
 وعلى شبكات الموبايل الـ IP مشترك بين ناس كتير فالحد بيخلص بسرعة وبيظهر HTTP 403.
@@ -48,6 +49,22 @@ LinkedIn ماينفعش يتجاب لايف من صفحة عامة لأن ده �
 من غير السر ده الـ workflow بيقف برسالة واضحة ومش بيلمس البيانات الموجودة.
 تشغيلة واحدة ≈ 300 بوست، جوه الرصيد المجاني الشهري لـ Apify.
 
+### طبقة Tavily المجانية (تغطية LinkedIn إضافية)
+
+`scripts/fetch-tavily.mjs` بيبحث في فهرس Tavily عن بوستات `linkedin.com/posts`
+(استعلامين لكل تصنيف، آخر أسبوع) ويدمج الجديد في `data/linkedin.json` تحت بوستات
+Apify — عند التكرار نسخة Apify تكسب لأنها أكمل. التاريخ الدقيق بيتفك من رقم
+الـ activity اللي في اللينك، وبوستات الوظائف والضوضاء بتتفلتر.
+
+- التحديث اليومي بتاع Muse بيستخدم مفتاح Tavily بتاع محمد المحفوظ في الخزنة
+  الآمنة (custom.tavily) — المفتاح مش في الكود ولا بيظهر. السكريبت كمان بيدعم
+  `TAVILY_API_KEY` من البيئة (GitHub Secret) أو keyless mode من غير مفتاح.
+  خطة Researcher المجانية 1000 كريديت/شهر من غير كارت، والتشغيلة 10 كريديت،
+  فالتشغيل اليومي ≈ 300/شهر جوه المجاني.
+- حدود صريحة: مقتطفات مش نص كامل، مفيش عدّادات لايكات/كومنتات (بتتعرض
+  «من فهرس البحث»)، والفهرس ممكن يتأخر أيام عن النشر — فهي طبقة عمق لآخر
+  أسبوع، مش بديل عن حداثة Apify.
+
 ## تشغيل محلي / Run locally
 
 ```bash
@@ -69,8 +86,8 @@ python -m http.server 8000
 
 ## حدود صريحة / Honest limits
 
-- LinkedIn لقطة بتاريخها، مش لايف — حداثتها على قد آخر تشغيلة Action.
-- GitHub/DEV.to/Hacker News لقطات بتتحدث كل ساعة؛ التحديث اليدوي اللايف ممكن يصطدم بحد GitHub
+- LinkedIn لقطة بتاريخها، مش لايف — حداثتها على قد آخر تحديث يومي. بوستات Tavily من فهرس بحث: مقتطفات، من غير تفاعل، وممكن تتأخر أيام.
+- GitHub/DEV.to/Hacker News/RSS لقطات بتتحدث كل ساعة؛ التحديث اليدوي اللايف ممكن يصطدم بحد GitHub
   المؤقت (10 طلبات بحث/دقيقة من غير توكن) وساعتها بيتعرض آخر لقطة. النتائج اللايف بتتكاش 30 دقيقة في متصفحك.
 - الترتيب heuristic (حداثة + تفاعل) مش ترتيب أي منصة الرسمي.
 - تصنيف الأنواع (مشروع/Demo/وظيفة…) استنتاج من النص، وسببه ظاهر لما تقف على الشارة.
