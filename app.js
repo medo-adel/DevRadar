@@ -1,7 +1,11 @@
 "use strict";
-/* DevRadar — static tech radar. GitHub/DEV.to/HN fetched client-side (free, no key, CORS).
-   LinkedIn comes from data/linkedin.json snapshot (refreshed by GitHub Actions + Apify secret).
-   No token is ever embedded in this code. */
+/* DevRadar — static tech radar. On load it reads pre-fetched snapshots
+   (data/github.json, data/devto.json, data/hackernews.json, refreshed hourly
+   by GitHub Actions; data/linkedin.json refreshed daily via Apify) so visitors
+   never hit unauthenticated GitHub Search limits (10 req/min per IP, painful
+   on shared mobile-carrier NAT). The refresh button still tries the live
+   free APIs, with spaced sequential GitHub queries and graceful fallback to
+   the snapshot on 403/429. No token is ever embedded in this code. */
 
 const CATEGORIES = [
   { id: "dotnet", label: ".NET", gh: "topic:dotnet language:C#", ghAlt: "topic:aspnetcore", devTags: ["dotnet", "aspnetcore"], hn: "dotnet", hnTitle: /(\.net|asp\.net|c#|csharp|blazor)/i },
@@ -116,8 +120,12 @@ async function fetchJSON(url) {
 }
 const isoDaysAgo = (n) => new Date(Date.now() - n * 86400000).toISOString().slice(0, 10);
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const GITHUB_RATE_LIMIT_MSG = "وصلنا لحد GitHub المؤقت، عارضين آخر بيانات محفوظة";
+
 async function fetchGitHub() {
   const out = [];
+  let firstQuery = true;
   for (const cat of CATEGORIES) {
     // Two pools: top-starred new repos (30d) + freshest (3d, stars>=1) so "today" is not structurally zero.
     const pools = [
@@ -125,7 +133,18 @@ async function fetchGitHub() {
       `${cat.gh} created:>${isoDaysAgo(3)} stars:>=1`,
     ];
     for (const q of pools) {
-      const d = await fetchJSON(`https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=20`);
+      // Sequential + spaced: unauthenticated GitHub search allows only
+      // 10 req/min per IP, and one refresh needs 10 searches.
+      if (!firstQuery) await sleep(1200);
+      firstQuery = false;
+      let d;
+      try {
+        d = await fetchJSON(`https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=20`);
+      } catch (e) {
+        // Stop gracefully on rate limit; caller keeps snapshot data.
+        if (/HTTP (403|429)/.test(e.message)) throw new Error(GITHUB_RATE_LIMIT_MSG);
+        throw e;
+      }
       for (const r of d.items || []) {
         out.push({
           id: `gh:${r.id}`, source: "github", category: cat.id,
@@ -215,39 +234,87 @@ async function fetchLinkedIn() {
 }
 
 /* ---------- load / refresh ---------- */
+const SNAPSHOT_FILES = {
+  github: "data/github.json",
+  devto: "data/devto.json",
+  hn: "data/hackernews.json",
+};
+const LIVE_SOURCES = ["github", "devto", "hn"];
+
+async function fetchSnapshot(src) {
+  const d = await fetchJSON(SNAPSHOT_FILES[src]);
+  const list = Object.values(d.categories || {}).flat();
+  if (!list.length) throw new Error("لقطة فاضية");
+  return { items: list, fetchedAt: d.fetchedAt || null };
+}
+function friendlyError(src, e) {
+  const msg = String(e?.message || e || "فشل الجلب");
+  if (src === "github" && /HTTP (403|429)/.test(msg)) return GITHUB_RATE_LIMIT_MSG;
+  if (msg === GITHUB_RATE_LIMIT_MSG) return msg;
+  return `تعذر التحديث المباشر (${msg})، عارضين آخر بيانات محفوظة`;
+}
+
 async function loadAll(force) {
   const btn = $("#refreshBtn");
   btn.disabled = true; btn.textContent = "⏳ بيحدّث…";
-  $("#statusLine").textContent = "بيجيب أحدث البيانات من GitHub وDEV.to وHacker News…";
   const cache = loadJSON(CACHE_KEY, null);
   const cacheFresh = cache && Date.now() - cache.at < CACHE_TTL_MS;
+  const cacheItems = (src) => (cache?.items || []).filter((i) => i.source === src);
+
+  // Snapshots first: instant load, no rate limits. They are also the fallback
+  // whenever a live refresh fails (e.g. GitHub 403 on shared mobile IPs).
+  const snapSettled = await Promise.allSettled(LIVE_SOURCES.map((src) =>
+    fetchSnapshot(src).then((v) => [src, v])));
+  const snapshots = {};
+  for (const res of snapSettled) if (res.status === "fulfilled") snapshots[res.value[0]] = res.value[1];
+
   let live = [];
-  if (cacheFresh && !force) {
-    live = cache.items; sourceState = cache.sourceState || {};
-    $("#statusLine").textContent = `بيانات محفوظة من ${cairoDateTime(new Date(cache.at).toISOString())} — دوس «حدّث المصادر» للجديد.`;
+  if (!force) {
+    for (const src of LIVE_SOURCES) {
+      if (cacheFresh && cacheItems(src).length) {
+        live.push(...cacheItems(src));
+        sourceState[src] = (cache.sourceState || {})[src] || { fetchedAt: new Date(cache.at).toISOString(), error: null };
+      } else if (snapshots[src]) {
+        live.push(...snapshots[src].items);
+        sourceState[src] = { fetchedAt: snapshots[src].fetchedAt, error: null, snapshot: true };
+      } else if (cacheItems(src).length) {
+        live.push(...cacheItems(src));
+        sourceState[src] = { fetchedAt: new Date(cache.at).toISOString(), error: friendlyError(src, new Error("اللقطة مش متاحة")) };
+      } else {
+        sourceState[src] = { fetchedAt: null, error: friendlyError(src, new Error("مفيش بيانات محفوظة")), snapshot: true };
+      }
+    }
+    $("#statusLine").textContent = cacheFresh
+      ? `بيانات محفوظة من ${cairoDateTime(new Date(cache.at).toISOString())} — دوس «حدّث المصادر» للجديد.`
+      : "اتحملت آخر لقطات محفوظة (بتتحدث كل ساعة) — دوس «حدّث المصادر» لو عايز لايف دلوقتي.";
   } else {
+    $("#statusLine").textContent = "بيجيب أحدث البيانات لايف من GitHub وDEV.to وHacker News…";
     const settled = await Promise.allSettled([
       fetchGitHub().then((v) => ["github", v]),
       fetchDevTo().then((v) => ["devto", v]),
       fetchHN().then((v) => ["hn", v]),
     ]);
     const now = new Date().toISOString();
-    for (const res of settled) {
+    const failed = [];
+    LIVE_SOURCES.forEach((src, i) => {
+      const res = settled[i];
       if (res.status === "fulfilled") {
-        const [src, list] = res.value;
-        live.push(...list);
+        live.push(...res.value[1]);
         sourceState[src] = { fetchedAt: now, error: null };
+      } else {
+        failed.push(src);
+        const fallback = snapshots[src]?.items?.length ? snapshots[src].items : cacheItems(src);
+        live.push(...fallback);
+        sourceState[src] = {
+          fetchedAt: snapshots[src]?.fetchedAt || (cache ? new Date(cache.at).toISOString() : now),
+          error: friendlyError(src, res.reason),
+          snapshot: !!snapshots[src],
+        };
       }
-    }
-    const failed = ["github", "devto", "hn"].filter((s) => !settled.some((r) => r.status === "fulfilled" && r.value[0] === s));
-    for (const src of failed) {
-      const reason = settled.find((r) => r.status === "rejected")?.reason;
-      sourceState[src] = { fetchedAt: now, error: String(reason?.message || reason || "فشل الجلب") };
-      if (cache) live.push(...cache.items.filter((i) => i.source === src)); // keep last good data, labelled by error line
-    }
+    });
     saveJSON(CACHE_KEY, { at: Date.now(), items: live, sourceState });
     $("#statusLine").textContent = failed.length
-      ? `اتحدثت المصادر، بس ${failed.join("، ")} فشل — معروض آخر بيانات ناجحة له.`
+      ? `اتحدثت المصادر، بس ${failed.map((s) => SOURCES.find((x) => x.id === s)?.label || s).join("، ")} ما اتحدثش لايف — معروض آخر بيانات محفوظة له.`
       : "اتحدثت كل المصادر بنجاح ✅";
   }
   try {

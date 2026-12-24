@@ -1,0 +1,38 @@
+name: Refresh source snapshots
+
+# Pre-fetches GitHub / DEV.to / Hacker News into data/*.json every hour so
+# visitors load instant snapshots instead of hitting unauthenticated GitHub
+# Search limits (10 req/min per IP — easily exhausted on mobile carrier NAT).
+# GITHUB_TOKEN is provided automatically by Actions (30 search req/min).
+
+on:
+  schedule:
+    - cron: "17 * * * *" # hourly at :17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch GitHub / DEV.to / Hacker News snapshots
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/fetch-sources.mjs
+      - name: Commit updated snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/github.json data/devto.json data/hackernews.json
+          git diff --cached --quiet || git commit -m "chore: refresh source snapshots"
+          git push
