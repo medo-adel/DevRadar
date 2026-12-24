@@ -1,2 +1,67 @@
-# DevRadar
-Personal tech radar: fresh LinkedIn, GitHub, DEV.to and Hacker News posts for .NET, Angular, Python, Computer Vision and Software Engineering
+# DevRadar 📡
+
+رادار بوستات تقنية حديثة في 5 تصنيفات: **.NET · Angular · Python · Computer Vision · Software Engineering**
+من 4 مصادر: **LinkedIn · GitHub · DEV.to · Hacker News** — واجهة عربي RTL، فلاتر كاملة، من غير أي سيرفر.
+
+Fresh tech posts/projects/articles in 5 categories from LinkedIn, GitHub, DEV.to and Hacker News.
+Pure static site (HTML/CSS/JS, no build step) — made for GitHub Pages.
+
+## إزاي البيانات بتيجي؟ / How data works
+
+| المصدر | الطريقة | التكلفة |
+|---|---|---|
+| GitHub | Search API من متصفحك مباشرة: مشاريع جديدة آخر 30 يوم بالأعلى نجومًا + أحدث 3 أيام | مجاني، من غير مفتاح |
+| DEV.to | Articles API من متصفحك: الأحدث + الأعلى تفاعلًا آخر أسبوع لكل تاج | مجاني، من غير مفتاح |
+| Hacker News | Algolia API من متصفحك، مع فلتر عنوان صارم | مجاني، من غير مفتاح |
+| LinkedIn | لقطة محفوظة في `data/linkedin.json` بتتحدث يوميًا بـ GitHub Actions عن طريق Apify | رصيد Apify المجاني |
+
+LinkedIn ماينفعش يتجاب لايف من صفحة عامة لأن ده محتاج توكن Apify، والتوكن **مش موجود في الكود أبدًا** —
+بيتحط كـ GitHub Secret وبيتستخدم جوه الـ Action بس. تاريخ اللقطة مكتوب في الصفحة بصراحة.
+
+«النهاردة» في فلتر التاريخ = يوم **القاهرة**، وعدّادات كل الفلاتر حية وبتعكس باقي اختياراتك قبل ما تدوس.
+
+## تشغيل GitHub Pages / Enable GitHub Pages
+
+الطريقة الأسهل: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
+بعد دقيقة الموقع هيبقى على `https://<username>.github.io/DevRadar/`.
+
+أو سيب الـ workflow الجاهز `.github/workflows/pages.yml` ينشر تلقائيًا مع كل push
+(في الحالة دي اختار Source: **GitHub Actions**).
+
+## تحديث LinkedIn اليومي / Daily LinkedIn refresh
+
+1. اعمل حساب مجاني على [Apify](https://apify.com) وخد التوكن من **Settings → API & Integrations**.
+2. في الريبو: **Settings → Secrets and variables → Actions → New repository secret**
+   الاسم: `APIFY_TOKEN` والقيمة: التوكن بتاعك.
+3. الـ workflow `.github/workflows/refresh-linkedin.yml` هيشتغل يوميًا 7 الصبح بتوقيت القاهرة
+   (أو يدويًا من تبويب **Actions → Refresh LinkedIn snapshot → Run workflow**)،
+   يجيب أحدث بوستات آخر أسبوع للتصنيفات الخمسة بالتوازي ويحدّث `data/linkedin.json`.
+
+من غير السر ده الـ workflow بيقف برسالة واضحة ومش بيلمس البيانات الموجودة.
+تشغيلة واحدة ≈ 300 بوست، جوه الرصيد المجاني الشهري لـ Apify.
+
+## تشغيل محلي / Run locally
+
+```bash
+cd DevRadar
+python -m http.server 8000
+# افتح http://localhost:8000
+```
+
+لازم سيرفر محلي بسيط (فتح `index.html` مباشرة هيمنع قراءة `data/linkedin.json` بسبب CORS بتاع المتصفح).
+
+## المميزات / Features
+
+- فلاتر: مصدر، تصنيف، تاريخ (النهاردة/7/30 يوم بعدّادات حية)، نوع (مشروع، رابط GitHub، Demo، شرح، مقال، فيديو، وظيفة، عربي/English)، بحث نص/كاتب، أقل تفاعل
+- إعلانات الوظائف مفلترة افتراضيًا مع زرار إظهار
+- ترتيب بالنقاط (حداثة + تفاعل، مع شرح النقاط على كل كارت) أو الأحدث أو الأعلى تفاعلًا
+- حفظ/مقروء/إخفاء مع تراجع/تاجات شخصية — بتتحفظ في متصفحك (localStorage)
+- تصدير النتائج المفلترة Markdown أو JSON، نسخ الروابط
+- سطر حداثة لكل مصدر: أحدث حاجة إمتى وعدد النهاردة كام، بصفر صريح لو مفيش
+
+## حدود صريحة / Honest limits
+
+- LinkedIn لقطة بتاريخها، مش لايف — حداثتها على قد آخر تشغيلة Action.
+- GitHub Search من غير توكن له حد 10 طلبات بحث/دقيقة؛ الأداة بتكاش 30 دقيقة في متصفحك.
+- الترتيب heuristic (حداثة + تفاعل) مش ترتيب أي منصة الرسمي.
+- تصنيف الأنواع (مشروع/Demo/وظيفة…) استنتاج من النص، وسببه ظاهر لما تقف على الشارة.
