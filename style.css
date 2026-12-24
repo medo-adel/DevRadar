@@ -50,7 +50,10 @@ select{background:var(--panel2);color:var(--text);border:1px solid var(--border)
 .af{background:var(--panel2);border:1px dashed var(--accent);border-radius:999px;padding:.2rem .7rem;font-size:.85rem;cursor:pointer;color:var(--text)}
 .status-line{padding:0 1.25rem;color:var(--muted);min-height:1.4rem}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:1rem;padding:1rem 1.25rem}
-.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.55rem}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.55rem;content-visibility:auto;contain-intrinsic-size:auto 320px}
+.more-wrap{display:flex;justify-content:center;padding:0 1.25rem 1.25rem}
+.more-wrap .btn{min-width:min(22rem,90%);padding:.8rem 1rem;font-size:1rem}
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .card.read{opacity:.72}
 .card .meta{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;font-size:.82rem;color:var(--muted)}
 .badge{border-radius:999px;padding:.1rem .6rem;font-weight:700;font-size:.78rem;background:var(--chip);color:var(--text)}

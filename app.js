@@ -41,9 +41,13 @@ let sourceState = {};         // source -> {fetchedAt, error, note}
 let marks = loadJSON(MARKS_KEY, {});   // id -> {saved,read,hidden,tags:[]}
 let seen = new Set(loadJSON(SEEN_KEY, []));
 let lastHidden = null;
+const PAGE_SIZE = 50;         // cards rendered at once; "عرض المزيد" appends the next chunk
+let shownCount = PAGE_SIZE;   // reset to PAGE_SIZE on every filter change
+let currentList = [];         // last filtered+sorted list (full total, not just rendered slice)
+let itemById = new Map();
 const filters = {
   sources: new Set(), categories: new Set(), types: new Set(),
-  date: "all", search: "", minEngagement: 0, sort: "score",
+  date: "all", search: "", searchLower: "", minEngagement: 0, sort: "score",
   onlyNew: false, onlySaved: false, onlyUnread: false, showJobs: false,
 };
 
@@ -53,9 +57,9 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 /* ---------- Cairo dates ---------- */
-function cairoDayKey(d) {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
-}
+const DAY_FMT = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" });
+const DT_FMT = new Intl.DateTimeFormat("ar-EG", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+function cairoDayKey(d) { return DAY_FMT.format(d); }
 function ageDays(iso) {
   const today = cairoDayKey(new Date());
   const day = cairoDayKey(new Date(iso));
@@ -68,9 +72,7 @@ function ageLabel(iso) {
   if (d === 2) return "من يومين";
   return `من ${d} يوم`;
 }
-function cairoDateTime(iso) {
-  return new Intl.DateTimeFormat("ar-EG", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }).format(new Date(iso));
-}
+function cairoDateTime(iso) { return DT_FMT.format(new Date(iso)); }
 
 /* ---------- classification ---------- */
 const JOB_RE = /(hiring|we are hiring|job opening|vacancy|apply now|send your cv|مطلوب|وظيفة شاغرة|فرصة عمل|قدّم الآن|ابعت الـ?cv)/i;
@@ -104,11 +106,32 @@ function scoreItem(it, maxEngBySource) {
   it.scoreWhy = `حداثة ${Math.round(recency)}/60 + تفاعل ${Math.round(engagement)}/40 (${it.engagementLabel})`;
   return it;
 }
+const CAT_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
+const SRC_LABEL = Object.fromEntries(SOURCES.map((x) => [x.id, x.label]));
 function finalize(list) {
   const maxE = {};
   for (const it of list) maxE[it.source] = Math.max(maxE[it.source] || 0, it.engagement);
   const byId = new Map();
-  for (const it of list) { classify(it); scoreItem(it, maxE); if (!byId.has(it.id)) byId.set(it.id, it); }
+  const todayKey = cairoDayKey(new Date());
+  const todayMs = Date.parse(todayKey);
+  for (const it of list) {
+    classify(it); scoreItem(it, maxE);
+    // Cache everything filtering/counting/rendering needs, computed ONCE here.
+    // Before this, every button press rebuilt ~587 cards and each card built
+    // several Intl.DateTimeFormat objects; chip counts re-ran ageDays() and
+    // rebuilt lowercase search haystacks 22x over all items.
+    it.ts = Date.parse(it.dateISO) || 0;
+    it.ageD = Math.round((todayMs - Date.parse(cairoDayKey(new Date(it.ts)))) / 86400000);
+    it.ageLbl = it.ageD <= 0 ? "النهاردة" : it.ageD === 1 ? "امبارح" : it.ageD === 2 ? "من يومين" : `من ${it.ageD} يوم`;
+    it.cairoDT = DT_FMT.format(new Date(it.ts));
+    it.hay = `${it.title} ${it.text} ${it.author} ${(it.tags || []).join(" ")}`.toLowerCase();
+    it.typeSet = new Set(it.types);
+    it.catLabel = CAT_LABEL[it.category] || it.category;
+    it.srcLabel = SRC_LABEL[it.source] || it.source;
+    it.langLabel = it.typeSet.has("arabic") ? "عربي" : "English";
+    if (!byId.has(it.id)) byId.set(it.id, it);
+  }
+  itemById = byId;
   return [...byId.values()];
 }
 
@@ -331,7 +354,7 @@ async function loadAll(force) {
   for (const it of items) seen.add(it.id);
   saveJSON(SEEN_KEY, [...seen].slice(-5000));
   btn.disabled = false; btn.textContent = "↻ حدّث المصادر";
-  render();
+  render(true);
 }
 
 /* ---------- filtering with dynamic counts ---------- */
@@ -341,86 +364,122 @@ function passes(it, ignoreDim) {
   if (!filters.showJobs && it.isJob && ignoreDim !== "jobs") return false;
   if (ignoreDim !== "sources" && filters.sources.size && !filters.sources.has(it.source)) return false;
   if (ignoreDim !== "categories" && filters.categories.size && !filters.categories.has(it.category)) return false;
-  if (ignoreDim !== "types" && filters.types.size && ![...filters.types].some((t) => it.types.includes(t))) return false;
+  if (ignoreDim !== "types" && filters.types.size && ![...filters.types].some((t) => it.typeSet.has(t))) return false;
   if (ignoreDim !== "date" && filters.date !== "all") {
-    const d = ageDays(it.dateISO);
+    const d = it.ageD;
     if (filters.date === "today" && d !== 0) return false;
     if (filters.date === "7d" && d > 7) return false;
     if (filters.date === "30d" && d > 30) return false;
   }
-  if (ignoreDim !== "search" && filters.search) {
-    const q = filters.search.toLowerCase();
-    const hay = `${it.title} ${it.text} ${it.author} ${(it.tags || []).join(" ")}`.toLowerCase();
-    if (!hay.includes(q)) return false;
-  }
+  if (ignoreDim !== "search" && filters.search && !it.hay.includes(filters.searchLower)) return false;
   if (it.engagement < filters.minEngagement) return false;
   if (filters.onlyNew && !it.isNew) return false;
   if (filters.onlySaved && !m.saved) return false;
   if (filters.onlyUnread && m.read) return false;
   return true;
 }
-const countWhere = (dim, pred) => items.filter((it) => passes(it, dim) && pred(it)).length;
+/* Dynamic chip counts in ONE pass over items. Semantics identical to the old
+   countWhere(dim, pred) = items.filter(it => passes(it, dim) && pred(it)):
+   an item contributes to dimension D's counts iff it passes everything except
+   possibly D itself. So: base failures (hidden/jobs/search/minEngagement/
+   onlyNew/onlySaved/onlyUnread — never ignored for chip dims) block all dims;
+   failing exactly one chip dim still counts toward that dim; failing 2+ counts nowhere. */
+function computeCounts() {
+  const counts = { sources: {}, categories: {}, types: {}, date: { all: 0, today: 0, "7d": 0, "30d": 0 } };
+  for (const d of SOURCES) counts.sources[d.id] = 0;
+  for (const d of CATEGORIES) counts.categories[d.id] = 0;
+  for (const d of TYPES) counts.types[d.id] = 0;
+  for (const it of items) {
+    const m = marks[it.id] || {};
+    if (m.hidden) continue;
+    if (!filters.showJobs && it.isJob) continue;
+    if (filters.search && !it.hay.includes(filters.searchLower)) continue;
+    if (it.engagement < filters.minEngagement) continue;
+    if (filters.onlyNew && !it.isNew) continue;
+    if (filters.onlySaved && !m.saved) continue;
+    if (filters.onlyUnread && m.read) continue;
+    let failDim = null, fails = 0;
+    if (filters.sources.size && !filters.sources.has(it.source)) { failDim = "sources"; fails++; }
+    if (filters.categories.size && !filters.categories.has(it.category)) { failDim = "categories"; fails++; }
+    if (filters.types.size && ![...filters.types].some((t) => it.typeSet.has(t))) { failDim = "types"; fails++; }
+    if (filters.date !== "all") {
+      const d = it.ageD;
+      if ((filters.date === "today" && d !== 0) || (filters.date === "7d" && d > 7) || (filters.date === "30d" && d > 30)) { failDim = "date"; fails++; }
+    }
+    if (fails > 1) continue;
+    if (!fails || failDim === "sources") counts.sources[it.source]++;
+    if (!fails || failDim === "categories") counts.categories[it.category]++;
+    if (!fails || failDim === "types") for (const t of it.types) counts.types[t]++;
+    if (!fails || failDim === "date") {
+      counts.date.all++;
+      if (it.ageD === 0) counts.date.today++;
+      if (it.ageD <= 7) counts.date["7d"]++;
+      if (it.ageD <= 30) counts.date["30d"]++;
+    }
+  }
+  return counts;
+}
 function filtered() {
   const list = items.filter((it) => passes(it, null));
   const by = {
-    score: (a, b) => b.score - a.score || Date.parse(b.dateISO) - Date.parse(a.dateISO),
-    newest: (a, b) => Date.parse(b.dateISO) - Date.parse(a.dateISO),
-    engagement: (a, b) => b.engagement - a.engagement || Date.parse(b.dateISO) - Date.parse(a.dateISO),
+    score: (a, b) => b.score - a.score || b.ts - a.ts,
+    newest: (a, b) => b.ts - a.ts,
+    engagement: (a, b) => b.engagement - a.engagement || b.ts - a.ts,
   }[filters.sort];
   return list.sort(by);
 }
 
 /* ---------- rendering ---------- */
-function chipRow(el, defs, activeSet, dim, predOf) {
-  el.innerHTML = "";
-  for (const def of defs) {
-    const n = countWhere(dim, predOf(def));
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "chip" + (activeSet.has(def.id) ? " on" : "") + (n === 0 && !activeSet.has(def.id) ? " zero" : "");
-    b.innerHTML = `${esc(def.label)}<span class="n">${n}</span>`;
-    b.onclick = () => { activeSet.has(def.id) ? activeSet.delete(def.id) : activeSet.add(def.id); render(); };
-    el.appendChild(b);
-  }
+function chipRow(el, defs, activeSet, dim, counts) {
+  el.innerHTML = defs.map((def) => {
+    const n = counts[def.id] || 0;
+    const on = activeSet.has(def.id);
+    return `<button type="button" class="chip${on ? " on" : ""}${n === 0 && !on ? " zero" : ""}" data-dim="${dim}" data-id="${def.id}">${esc(def.label)}<span class="n">${n}</span></button>`;
+  }).join("");
 }
-function renderChips() {
-  chipRow($("#sourceChips"), SOURCES, filters.sources, "sources", (d) => (it) => it.source === d.id);
-  chipRow($("#categoryChips"), CATEGORIES, filters.categories, "categories", (d) => (it) => it.category === d.id);
-  chipRow($("#typeChips"), TYPES, filters.types, "types", (d) => (it) => it.types.includes(d.id));
-  const dateDefs = [
-    { id: "all", label: "كل التواريخ" }, { id: "today", label: "النهاردة" },
-    { id: "7d", label: "آخر 7 أيام" }, { id: "30d", label: "آخر 30 يوم" },
-  ];
-  const el = $("#dateChips"); el.innerHTML = "";
-  for (const def of dateDefs) {
-    const n = countWhere("date", (it) => def.id === "all" || (def.id === "today" ? ageDays(it.dateISO) === 0 : ageDays(it.dateISO) <= (def.id === "7d" ? 7 : 30)));
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "chip" + (filters.date === def.id ? " on" : "") + (n === 0 && filters.date !== def.id ? " zero" : "");
-    b.innerHTML = `${def.label}<span class="n">${n}</span>`;
-    b.onclick = () => { filters.date = def.id; render(); };
-    el.appendChild(b);
-  }
+const DATE_DEFS = [
+  { id: "all", label: "كل التواريخ" }, { id: "today", label: "النهاردة" },
+  { id: "7d", label: "آخر 7 أيام" }, { id: "30d", label: "آخر 30 يوم" },
+];
+function renderChips(counts) {
+  chipRow($("#sourceChips"), SOURCES, filters.sources, "sources", counts.sources);
+  chipRow($("#categoryChips"), CATEGORIES, filters.categories, "categories", counts.categories);
+  chipRow($("#typeChips"), TYPES, filters.types, "types", counts.types);
+  $("#dateChips").innerHTML = DATE_DEFS.map((def) => {
+    const n = counts.date[def.id];
+    const on = filters.date === def.id;
+    return `<button type="button" class="chip${on ? " on" : ""}${n === 0 && !on ? " zero" : ""}" data-dim="date" data-id="${def.id}">${def.label}<span class="n">${n}</span></button>`;
+  }).join("");
 }
 function renderInsights() {
-  const vis = items.filter((it) => !marks[it.id]?.hidden && (filters.showJobs || !it.isJob));
-  const today = vis.filter((it) => ageDays(it.dateISO) === 0).length;
-  const week = vis.filter((it) => ageDays(it.dateISO) <= 7).length;
-  const jobs = items.filter((it) => it.isJob).length;
+  let visN = 0, today = 0, week = 0, jobs = 0;
+  const perSrc = {};   // id -> {n, todayN, newest}
+  for (const it of items) {
+    if (it.isJob) jobs++;
+    if (!marks[it.id]?.hidden && (filters.showJobs || !it.isJob)) {
+      visN++;
+      if (it.ageD === 0) today++;
+      if (it.ageD <= 7) week++;
+    }
+    const ps = perSrc[it.source] || (perSrc[it.source] = { n: 0, todayN: 0, newest: null });
+    ps.n++;
+    if (it.ageD === 0 && !it.isJob) ps.todayN++;
+    if (!ps.newest || it.ts > ps.newest.ts) ps.newest = it;
+  }
   $("#insights").innerHTML = [
-    [vis.length, "بوست/مشروع/مقال معروض"], [today, "النهاردة (القاهرة)"],
+    [visN, "بوست/مشروع/مقال معروض"], [today, "النهاردة (القاهرة)"],
     [week, "آخر 7 أيام"], [jobs, "إعلان وظيفة مفلتر"],
   ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
   $("#freshness").innerHTML = SOURCES.map((s) => {
-    const list = items.filter((it) => it.source === s.id);
+    const ps = perSrc[s.id] || { n: 0, todayN: 0, newest: null };
     const st = sourceState[s.id] || {};
-    const newest = list.length ? list.reduce((a, b) => (Date.parse(a.dateISO) > Date.parse(b.dateISO) ? a : b)) : null;
-    const todayN = list.filter((it) => ageDays(it.dateISO) === 0 && !it.isJob).length;
+    const newest = ps.newest;
+    const todayN = ps.todayN;
     const when = st.snapshot
       ? (st.fetchedAt ? `لقطة محفوظة بتاريخ ${cairoDateTime(st.fetchedAt)}` : "مفيش لقطة")
       : (st.fetchedAt ? `آخر تحديث ${cairoDateTime(st.fetchedAt)}` : "لسه ما اتحدثش");
     const err = st.error ? ` <span class="err">⚠ ${esc(st.error)}</span>` : "";
-    return `<div><b>${s.label}:</b> ${list.length} عنصر · النهاردة ${todayN} · أحدث حاجة ${newest ? ageLabel(newest.dateISO) + " (" + cairoDateTime(newest.dateISO) + ")" : "—"} · ${when}${err}</div>`;
+    return `<div><b>${s.label}:</b> ${ps.n} عنصر · النهاردة ${todayN} · أحدث حاجة ${newest ? newest.ageLbl + " (" + newest.cairoDT + ")" : "—"} · ${when}${err}</div>`;
   }).join("");
 }
 function renderActiveFilters(list) {
@@ -440,26 +499,29 @@ function renderActiveFilters(list) {
     const b = document.createElement("button");
     b.type = "button"; b.className = "af"; b.textContent = `${p.label} ✕`;
     b.title = "شيل الفلتر ده";
-    b.onclick = () => { p.clear(); render(); };
+    b.onclick = () => { p.clear(); filters.searchLower = filters.search.toLowerCase(); render(true); };
     el.appendChild(b);
   }
-  $("#resultCount").textContent = `معروض ${list.length} من ${items.length}`;
+  const shown = Math.min(shownCount, list.length);
+  $("#resultCount").textContent = shown < list.length
+    ? `الناتج ${list.length} من ${items.length} · ظاهر أول ${shown}`
+    : `معروض ${list.length} من ${items.length}`;
 }
 const TYPE_LABEL = Object.fromEntries(TYPES.map((t) => [t.id, t.label]));
 function cardHTML(it) {
   const m = marks[it.id] || {};
-  const cat = CATEGORIES.find((c) => c.id === it.category)?.label || it.category;
-  const src = SOURCES.find((s) => s.id === it.source)?.label || it.source;
+  const cat = it.catLabel;
+  const src = it.srcLabel;
   const typeBadges = it.types.filter((t) => !["arabic", "english"].includes(t))
     .map((t) => `<span class="badge type" title="${esc(it.evidence[t] || "")}">${TYPE_LABEL[t]}</span>`).join("");
-  const lang = it.types.includes("arabic") ? "عربي" : "English";
+  const lang = it.langLabel;
   return `<article class="card${m.read ? " read" : ""}" data-id="${esc(it.id)}">
     <div class="meta">
       <span class="badge src-${it.source}">${src}</span>
       <span class="badge">${esc(cat)}</span>
       ${it.isNew ? '<span class="badge new">جديد</span>' : ""}
       ${it.isJob ? '<span class="badge job">وظيفة</span>' : ""}
-      <span title="${esc(cairoDateTime(it.dateISO))} بتوقيت القاهرة">${ageLabel(it.dateISO)} · ${cairoDateTime(it.dateISO)}</span>
+      <span title="${esc(it.cairoDT)} بتوقيت القاهرة">${it.ageLbl} · ${it.cairoDT}</span>
       <span>${lang}</span>
     </div>
     <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
@@ -479,7 +541,14 @@ function cardHTML(it) {
   </article>`;
 }
 function renderCards(list) {
-  $("#cards").innerHTML = list.map(cardHTML).join("");
+  // Render only the first chunk; building ~587 card DOM nodes per click was
+  // the main phone lag. Counts/labels still use the full filtered total.
+  $("#cards").innerHTML = list.slice(0, shownCount).map(cardHTML).join("");
+  const more = $("#moreWrap");
+  if (list.length > shownCount) {
+    more.hidden = false;
+    $("#moreBtn").textContent = `عرض المزيد (باقي ${list.length - shownCount} من ${list.length})`;
+  } else more.hidden = true;
   const empty = $("#emptyState");
   if (list.length) { empty.hidden = true; return; }
   empty.hidden = false;
@@ -493,18 +562,20 @@ function renderCards(list) {
   widen.push(["مسح كل الفلاتر", clearFilters]);
   empty.innerHTML = `<p><b>مفيش نتائج بالفلاتر دي.</b> العدّادات اللي على الشرائح فوق بتوضح كل اختيار هيجيب كام قبل ما تدوس.</p>` +
     widen.map(([l], i) => `<button class="btn" type="button" data-widen="${i}">${l}</button>`).join("");
-  empty.querySelectorAll("[data-widen]").forEach((b) => { b.onclick = () => { widen[+b.dataset.widen][1](); render(); }; });
+  empty.querySelectorAll("[data-widen]").forEach((b) => { b.onclick = () => { widen[+b.dataset.widen][1](); filters.searchLower = filters.search.toLowerCase(); render(true); }; });
 }
-function render() {
-  renderChips();
+function render(resetPage) {
+  if (resetPage) shownCount = PAGE_SIZE;
+  renderChips(computeCounts());
   renderInsights();
   const list = filtered();
+  currentList = list;
   renderActiveFilters(list);
   renderCards(list);
 }
 function clearFilters() {
   filters.sources.clear(); filters.categories.clear(); filters.types.clear();
-  filters.date = "all"; filters.search = ""; filters.minEngagement = 0;
+  filters.date = "all"; filters.search = ""; filters.searchLower = ""; filters.minEngagement = 0;
   filters.onlyNew = filters.onlySaved = filters.onlyUnread = false;
   $("#searchInput").value = ""; $("#minEngagement").value = 0;
   $("#onlyNew").checked = $("#onlySaved").checked = $("#onlyUnread").checked = false;
@@ -522,7 +593,7 @@ $("#cards").addEventListener("click", async (e) => {
   const btn = e.target.closest("[data-act]");
   if (!btn) return;
   const id = btn.closest(".card")?.dataset.id;
-  const it = items.find((x) => x.id === id);
+  const it = itemById.get(id);
   if (!it) return;
   marks[id] = marks[id] || {};
   const act = btn.dataset.act;
@@ -555,18 +626,47 @@ function download(name, content, type) {
 $("#exportMdBtn").onclick = () => {
   const list = filtered();
   const md = `# DevRadar — ${cairoDayKey(new Date())}\n\n` + list.map((it) =>
-    `- [${it.title}](${it.url}) — ${it.source} · ${it.category} · ${ageLabel(it.dateISO)} · ${it.engagementLabel}`).join("\n") + "\n";
+    `- [${it.title}](${it.url}) — ${it.source} · ${it.category} · ${it.ageLbl} · ${it.engagementLabel}`).join("\n") + "\n";
   download("devradar.md", md, "text/markdown");
 };
-$("#exportJsonBtn").onclick = () => download("devradar.json", JSON.stringify(filtered(), null, 2), "application/json");
+$("#exportJsonBtn").onclick = () => {
+  // Strip cached derived fields so the export shape is unchanged.
+  const clean = filtered().map(({ ts, ageD, ageLbl, cairoDT, hay, typeSet, catLabel, srcLabel, langLabel, ...rest }) => rest);
+  download("devradar.json", JSON.stringify(clean, null, 2), "application/json");
+};
 $("#refreshBtn").onclick = () => loadAll(true);
-$("#clearFiltersBtn").onclick = () => { clearFilters(); render(); };
-$("#searchInput").addEventListener("input", (e) => { filters.search = e.target.value.trim(); render(); });
-$("#minEngagement").addEventListener("input", (e) => { filters.minEngagement = Math.max(0, +e.target.value || 0); render(); });
-$("#sortSelect").addEventListener("change", (e) => { filters.sort = e.target.value; render(); });
-$("#onlyNew").addEventListener("change", (e) => { filters.onlyNew = e.target.checked; render(); });
-$("#onlySaved").addEventListener("change", (e) => { filters.onlySaved = e.target.checked; render(); });
-$("#onlyUnread").addEventListener("change", (e) => { filters.onlyUnread = e.target.checked; render(); });
-$("#showJobs").addEventListener("change", (e) => { filters.showJobs = e.target.checked; render(); });
+$("#clearFiltersBtn").onclick = () => { clearFilters(); render(true); };
+/* Chip clicks via delegation: one listener per container, wired once, so
+   re-rendering chips is just an innerHTML string swap. */
+for (const sel of ["#sourceChips", "#categoryChips", "#typeChips", "#dateChips"]) {
+  $(sel).addEventListener("click", (e) => {
+    const b = e.target.closest("[data-dim]");
+    if (!b) return;
+    const { dim, id } = b.dataset;
+    if (dim === "date") filters.date = id;
+    else { const set = filters[dim]; set.has(id) ? set.delete(id) : set.add(id); }
+    render(true);
+  });
+}
+$("#moreBtn").onclick = () => {
+  shownCount += PAGE_SIZE;
+  renderCards(currentList);          // append chunk only; no recount/refilter
+  renderActiveFilters(currentList);  // refresh "ظاهر أول N" label
+};
+const debounce = (fn, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+$("#searchInput").addEventListener("input", debounce((e) => {
+  filters.search = e.target.value.trim();
+  filters.searchLower = filters.search.toLowerCase();
+  render(true);
+}, 150));
+$("#minEngagement").addEventListener("input", debounce((e) => {
+  filters.minEngagement = Math.max(0, +e.target.value || 0);
+  render(true);
+}, 150));
+$("#sortSelect").addEventListener("change", (e) => { filters.sort = e.target.value; render(true); });
+$("#onlyNew").addEventListener("change", (e) => { filters.onlyNew = e.target.checked; render(true); });
+$("#onlySaved").addEventListener("change", (e) => { filters.onlySaved = e.target.checked; render(true); });
+$("#onlyUnread").addEventListener("change", (e) => { filters.onlyUnread = e.target.checked; render(true); });
+$("#showJobs").addEventListener("change", (e) => { filters.showJobs = e.target.checked; render(true); });
 
 loadAll(false);
