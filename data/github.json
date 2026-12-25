@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T17:42:29.410Z",
+ "fetchedAt": "2026-12-25T22:50:32.132Z",
  "source": "github-snapshot",
  "categories": {
   "dotnet": [
@@ -47,8 +47,8 @@
     "author": "sleepyyhctrr",
     "authorUrl": "https://github.com/sleepyyhctrr",
     "dateISO": "2026-12-13T18:25:58Z",
-    "engagement": 287,
-    "engagementLabel": "⭐ 287 · 🍴 11 · C#",
+    "engagement": 289,
+    "engagementLabel": "⭐ 289 · 🍴 11 · C#",
     "tags": [
      "csharp",
      "customization",
@@ -210,8 +210,8 @@
     "author": "techgptoffical",
     "authorUrl": "https://github.com/techgptoffical",
     "dateISO": "2026-12-21T11:26:08Z",
-    "engagement": 91,
-    "engagementLabel": "⭐ 91 · 🍴 42 · C#",
+    "engagement": 93,
+    "engagementLabel": "⭐ 93 · 🍴 43 · C#",
     "tags": [
      "ai-assistant",
      "claude",
@@ -487,6 +487,32 @@
     ]
    },
    {
+    "id": "gh:1476481629",
+    "source": "github",
+    "category": "dotnet",
+    "title": "deanthecoder/GoldenAxe",
+    "text": "A native C# recreation of the Golden Axe arcade campaign for Windows, macOS, and Linux.",
+    "url": "https://github.com/deanthecoder/GoldenAxe",
+    "author": "deanthecoder",
+    "authorUrl": "https://github.com/deanthecoder",
+    "dateISO": "2026-11-29T10:04:10Z",
+    "engagement": 36,
+    "engagementLabel": "⭐ 36 · 🍴 5 · C#",
+    "tags": [
+     "arcade",
+     "avalonia",
+     "beat-em-up",
+     "csharp",
+     "dotnet",
+     "game-remake",
+     "hack-and-slash",
+     "macos",
+     "pixel-art",
+     "retrogaming",
+     "windows"
+    ]
+   },
+   {
     "id": "gh:1485912705",
     "source": "github",
     "category": "dotnet",
@@ -505,32 +531,6 @@
      "dotnet",
      "elsa-workflows",
      "workflow"
-    ]
-   },
-   {
-    "id": "gh:1476481629",
-    "source": "github",
-    "category": "dotnet",
-    "title": "deanthecoder/GoldenAxe",
-    "text": "A native C# recreation of the Golden Axe arcade campaign for Windows, macOS, and Linux.",
-    "url": "https://github.com/deanthecoder/GoldenAxe",
-    "author": "deanthecoder",
-    "authorUrl": "https://github.com/deanthecoder",
-    "dateISO": "2026-11-29T10:04:10Z",
-    "engagement": 34,
-    "engagementLabel": "⭐ 34 · 🍴 5 · C#",
-    "tags": [
-     "arcade",
-     "avalonia",
-     "beat-em-up",
-     "csharp",
-     "dotnet",
-     "game-remake",
-     "hack-and-slash",
-     "macos",
-     "pixel-art",
-     "retrogaming",
-     "windows"
     ]
    },
    {
@@ -556,31 +556,6 @@
      "mcp",
      "model-context-protocol",
      "nodejs"
-    ]
-   },
-   {
-    "id": "gh:1509454009",
-    "source": "github",
-    "category": "dotnet",
-    "title": "lucascodev/aura-dock",
-    "text": "Dock, top bar, file manager, terminal and settings for Windows 11, in the style of macOS or GNOME. C# and WPF, with no third-party packages.",
-    "url": "https://github.com/lucascodev/aura-dock",
-    "author": "lucascodev",
-    "authorUrl": "https://github.com/lucascodev",
-    "dateISO": "2026-12-24T01:26:21Z",
-    "engagement": 5,
-    "engagementLabel": "⭐ 5 · 🍴 0 · C#",
-    "tags": [
-     "csharp",
-     "desktop-customization",
-     "dock",
-     "dotnet",
-     "file-manager",
-     "gnome",
-     "macos-style",
-     "terminal",
-     "windows-11",
-     "wpf"
     ]
    },
    {
@@ -619,6 +594,31 @@
     ]
    },
    {
+    "id": "gh:1509454009",
+    "source": "github",
+    "category": "dotnet",
+    "title": "lucascodev/aura-dock",
+    "text": "Dock, top bar, file manager, terminal and settings for Windows 11, in the style of macOS or GNOME. C# and WPF, with no third-party packages.",
+    "url": "https://github.com/lucascodev/aura-dock",
+    "author": "lucascodev",
+    "authorUrl": "https://github.com/lucascodev",
+    "dateISO": "2026-12-24T01:26:21Z",
+    "engagement": 5,
+    "engagementLabel": "⭐ 5 · 🍴 0 · C#",
+    "tags": [
+     "csharp",
+     "desktop-customization",
+     "dock",
+     "dotnet",
+     "file-manager",
+     "gnome",
+     "macos-style",
+     "terminal",
+     "windows-11",
+     "wpf"
+    ]
+   },
+   {
     "id": "gh:1508264670",
     "source": "github",
     "category": "dotnet",
@@ -637,6 +637,36 @@
      "hls",
      "windows",
      "wpf"
+    ]
+   },
+   {
+    "id": "gh:1511691689",
+    "source": "github",
+    "category": "dotnet",
+    "title": "Roma1011/Matsne",
+    "text": "A Windows control panel for presenting, teaching and streaming live. Viewers see one clean picture, never your desktop.",
+    "url": "https://github.com/Roma1011/Matsne",
+    "author": "Roma1011",
+    "authorUrl": "https://github.com/Roma1011",
+    "dateISO": "2026-12-25T18:34:00Z",
+    "engagement": 4,
+    "engagementLabel": "⭐ 4 · 🍴 0 · C#",
+    "tags": [
+     "csharp",
+     "dotnet",
+     "google-meet",
+     "live-streaming",
+     "mcp",
+     "obs-studio",
+     "presentation",
+     "screen-sharing",
+     "streaming",
+     "teaching",
+     "twitch",
+     "whiteboard",
+     "windows",
+     "wpf",
+     "youtube-live"
     ]
    },
    {
@@ -684,6 +714,41 @@
      "windows",
      "winui3",
      "youtube-client"
+    ]
+   },
+   {
+    "id": "gh:1510780331",
+    "source": "github",
+    "category": "dotnet",
+    "title": "MountainQueen/toolforge",
+    "text": "Open-source monorepo of 21 developer, QA, DevOps, cybersecurity & Windows Internals tools (TS, C#/.NET, Go, Rust/Tauri, Python)",
+    "url": "https://github.com/MountainQueen/toolforge",
+    "author": "MountainQueen",
+    "authorUrl": "https://github.com/MountainQueen",
+    "dateISO": "2026-12-25T00:44:15Z",
+    "engagement": 3,
+    "engagementLabel": "⭐ 3 · 🍴 0 · C#",
+    "tags": [
+     "crash-reporting",
+     "csharp",
+     "devtools",
+     "diagnostics",
+     "dotnet",
+     "golang",
+     "nodejs",
+     "offline-first",
+     "opensource",
+     "playwright",
+     "rust",
+     "security-headers",
+     "tauri",
+     "tls",
+     "typescript",
+     "winapi",
+     "windows",
+     "windows-registry",
+     "winforms",
+     "wpf"
     ]
    },
    {
@@ -835,6 +900,28 @@
     ]
    },
    {
+    "id": "gh:1508797866",
+    "source": "github",
+    "category": "dotnet",
+    "title": "GentleVaderr/AsciiWallpaper",
+    "text": "Windows 10/11 (24H2 çoklu monitör) için hafif canlı ASCII duvar kağıdı motoru — 12 efekt, 13 editör teması + özel palet, terminal widget'ları ve Fullscreen Auto-Pause",
+    "url": "https://github.com/GentleVaderr/AsciiWallpaper",
+    "author": "GentleVaderr",
+    "authorUrl": "https://github.com/GentleVaderr",
+    "dateISO": "2026-12-23T14:44:48Z",
+    "engagement": 2,
+    "engagementLabel": "⭐ 2 · 🍴 0 · C#",
+    "tags": [
+     "ascii-art",
+     "csharp",
+     "dotnet",
+     "wallpaper",
+     "webview2",
+     "windows-11",
+     "winforms"
+    ]
+   },
+   {
     "id": "gh:1510458071",
     "source": "github",
     "category": "dotnet",
@@ -859,6 +946,26 @@
     ]
    },
    {
+    "id": "gh:1507955279",
+    "source": "github",
+    "category": "dotnet",
+    "title": "mrsealhh/awa-alchemy",
+    "text": "AwaAlchemy · 像素炼金实验室 — 用纯 C# 与 AwAUI 0.3.8 打造的跨平台像素物理沙盒 (Desktop + WebAssembly)",
+    "url": "https://github.com/mrsealhh/awa-alchemy",
+    "author": "mrsealhh",
+    "authorUrl": "https://github.com/mrsealhh",
+    "dateISO": "2026-12-23T01:23:26Z",
+    "engagement": 2,
+    "engagementLabel": "⭐ 2 · 🍴 0 · C#",
+    "tags": [
+     "awaui",
+     "dotnet",
+     "game",
+     "pixel-sandbox",
+     "wasm"
+    ]
+   },
+   {
     "id": "gh:1508875830",
     "source": "github",
     "category": "dotnet",
@@ -879,41 +986,6 @@
      "har-analyzer",
      "privacy-tools",
      "webassembly"
-    ]
-   },
-   {
-    "id": "gh:1510780331",
-    "source": "github",
-    "category": "dotnet",
-    "title": "MountainQueen/toolforge",
-    "text": "Open-source monorepo of 21 developer, QA, DevOps, cybersecurity & Windows Internals tools (TS, C#/.NET, Go, Rust/Tauri, Python)",
-    "url": "https://github.com/MountainQueen/toolforge",
-    "author": "MountainQueen",
-    "authorUrl": "https://github.com/MountainQueen",
-    "dateISO": "2026-12-25T00:44:15Z",
-    "engagement": 2,
-    "engagementLabel": "⭐ 2 · 🍴 0 · C#",
-    "tags": [
-     "crash-reporting",
-     "csharp",
-     "devtools",
-     "diagnostics",
-     "dotnet",
-     "golang",
-     "nodejs",
-     "offline-first",
-     "opensource",
-     "playwright",
-     "rust",
-     "security-headers",
-     "tauri",
-     "tls",
-     "typescript",
-     "winapi",
-     "windows",
-     "windows-registry",
-     "winforms",
-     "wpf"
     ]
    },
    {
@@ -945,26 +1017,6 @@
     ]
    },
    {
-    "id": "gh:1507955279",
-    "source": "github",
-    "category": "dotnet",
-    "title": "mrsealhh/awa-alchemy",
-    "text": "AwaAlchemy · 像素炼金实验室 — 用纯 C# 与 AwAUI 0.3.8 打造的跨平台像素物理沙盒 (Desktop + WebAssembly)",
-    "url": "https://github.com/mrsealhh/awa-alchemy",
-    "author": "mrsealhh",
-    "authorUrl": "https://github.com/mrsealhh",
-    "dateISO": "2026-12-23T01:23:26Z",
-    "engagement": 2,
-    "engagementLabel": "⭐ 2 · 🍴 0 · C#",
-    "tags": [
-     "awaui",
-     "dotnet",
-     "game",
-     "pixel-sandbox",
-     "wasm"
-    ]
-   },
-   {
     "id": "gh:1509330238",
     "source": "github",
     "category": "dotnet",
@@ -991,69 +1043,6 @@
      "windows-10",
      "windows-11",
      "winforms"
-    ]
-   },
-   {
-    "id": "gh:1509214226",
-    "source": "github",
-    "category": "dotnet",
-    "title": "alferiko/FrameCommander",
-    "text": "Free Steam Frame manager for Windows and Linux. Install 90 of 150 community modules in two clicks, launch games, transfer files over SFTP, stream VR with audio and monitor your headset.",
-    "url": "https://github.com/alferiko/FrameCommander",
-    "author": "alferiko",
-    "authorUrl": "https://github.com/alferiko",
-    "dateISO": "2026-12-23T20:40:13Z",
-    "engagement": 2,
-    "engagementLabel": "⭐ 2 · 🍴 0 · C#",
-    "tags": [
-     "csharp",
-     "dotnet",
-     "file-manager",
-     "frame-commander",
-     "hardware-monitoring",
-     "headset",
-     "linux",
-     "sftp",
-     "ssh",
-     "steam-frame",
-     "steam-frame-modules",
-     "steamframe",
-     "steamos",
-     "steamvr",
-     "valve",
-     "virtual-reality",
-     "vr",
-     "vr-streaming",
-     "windows"
-    ]
-   },
-   {
-    "id": "gh:1509743338",
-    "source": "github",
-    "category": "dotnet",
-    "title": "Ivorisnoob/openstream-windows",
-    "text": "Movies, series and anime in one native Windows app. A player built on mpv, dubs, subtitles, downloads and a small window on top. The Windows sibling of OpenStream for Android, built with WinUI 3.",
-    "url": "https://github.com/Ivorisnoob/openstream-windows",
-    "author": "Ivorisnoob",
-    "authorUrl": "https://github.com/Ivorisnoob",
-    "dateISO": "2026-12-24T07:00:44Z",
-    "engagement": 2,
-    "engagementLabel": "⭐ 2 · 🍴 0 · C#",
-    "tags": [
-     "anime",
-     "csharp",
-     "dotnet",
-     "movies",
-     "mpv",
-     "offline-downloads",
-     "streaming",
-     "subtitles",
-     "tmdb",
-     "tv-series",
-     "video-player",
-     "windows",
-     "windows-11",
-     "winui3"
     ]
    }
   ],
@@ -1460,29 +1449,6 @@
     ]
    },
    {
-    "id": "gh:1484750830",
-    "source": "github",
-    "category": "angular",
-    "title": "antheo-design/morph",
-    "text": "React components to Vue 3, Svelte 5 and Angular. Each result is checked by the target's own compiler and compared with React in a real browser.",
-    "url": "https://github.com/antheo-design/morph",
-    "author": "antheo-design",
-    "authorUrl": "https://github.com/antheo-design",
-    "dateISO": "2026-12-05T14:14:38Z",
-    "engagement": 2,
-    "engagementLabel": "⭐ 2 · 🍴 0 · TypeScript",
-    "tags": [
-     "angular",
-     "compiler",
-     "framer-motion",
-     "radix-ui",
-     "react",
-     "shadcn-ui",
-     "svelte",
-     "vue"
-    ]
-   },
-   {
     "id": "gh:1490203408",
     "source": "github",
     "category": "angular",
@@ -1526,6 +1492,29 @@
      "strip-comments",
      "typescript",
      "vscode",
+     "vue"
+    ]
+   },
+   {
+    "id": "gh:1484750830",
+    "source": "github",
+    "category": "angular",
+    "title": "antheo-design/morph",
+    "text": "React components to Vue 3, Svelte 5 and Angular. Each result is checked by the target's own compiler and compared with React in a real browser.",
+    "url": "https://github.com/antheo-design/morph",
+    "author": "antheo-design",
+    "authorUrl": "https://github.com/antheo-design",
+    "dateISO": "2026-12-05T14:14:38Z",
+    "engagement": 2,
+    "engagementLabel": "⭐ 2 · 🍴 0 · TypeScript",
+    "tags": [
+     "angular",
+     "compiler",
+     "framer-motion",
+     "radix-ui",
+     "react",
+     "shadcn-ui",
+     "svelte",
      "vue"
     ]
    },
@@ -1634,8 +1623,8 @@
     "author": "gary23w",
     "authorUrl": "https://github.com/gary23w",
     "dateISO": "2026-11-26T17:53:07Z",
-    "engagement": 11816,
-    "engagementLabel": "⭐ 11816 · 🍴 866 · Python",
+    "engagement": 11850,
+    "engagementLabel": "⭐ 11850 · 🍴 867 · Python",
     "tags": [
      "ccpa",
      "cli",
@@ -1664,8 +1653,8 @@
     "author": "51bodila",
     "authorUrl": "https://github.com/51bodila",
     "dateISO": "2026-12-10T16:25:28Z",
-    "engagement": 8655,
-    "engagementLabel": "⭐ 8655 · 🍴 970 · Python",
+    "engagement": 8673,
+    "engagementLabel": "⭐ 8673 · 🍴 975 · Python",
     "tags": [
      "abliterated",
      "cli",
@@ -1692,8 +1681,8 @@
     "author": "codeWithNitish01",
     "authorUrl": "https://github.com/codeWithNitish01",
     "dateISO": "2026-11-28T06:10:41Z",
-    "engagement": 4268,
-    "engagementLabel": "⭐ 4268 · 🍴 676 · Python",
+    "engagement": 4398,
+    "engagementLabel": "⭐ 4398 · 🍴 693 · Python",
     "tags": [
      "ai-agent",
      "ai-assistant",
@@ -1728,7 +1717,7 @@
     "authorUrl": "https://github.com/51bodila",
     "dateISO": "2026-12-09T22:03:13Z",
     "engagement": 4183,
-    "engagementLabel": "⭐ 4183 · 🍴 905 · Python",
+    "engagementLabel": "⭐ 4183 · 🍴 906 · Python",
     "tags": [
      "algorithmic-trading",
      "black-scholes",
@@ -1748,8 +1737,8 @@
     "author": "TiElixir",
     "authorUrl": "https://github.com/TiElixir",
     "dateISO": "2026-12-16T12:56:18Z",
-    "engagement": 2338,
-    "engagementLabel": "⭐ 2338 · 🍴 193 · Python",
+    "engagement": 2357,
+    "engagementLabel": "⭐ 2357 · 🍴 195 · Python",
     "tags": [
      "3d-reconstruction",
      "agent-skills",
@@ -1769,8 +1758,8 @@
     "author": "51bodila",
     "authorUrl": "https://github.com/51bodila",
     "dateISO": "2026-12-11T21:31:11Z",
-    "engagement": 1238,
-    "engagementLabel": "⭐ 1238 · 🍴 148 · Python",
+    "engagement": 1242,
+    "engagementLabel": "⭐ 1242 · 🍴 149 · Python",
     "tags": [
      "ai-trading",
      "algorithmic-trading",
@@ -1855,8 +1844,8 @@
     "author": "thom-heinrich",
     "authorUrl": "https://github.com/thom-heinrich",
     "dateISO": "2026-12-20T12:23:43Z",
-    "engagement": 851,
-    "engagementLabel": "⭐ 851 · 🍴 27 · Python",
+    "engagement": 920,
+    "engagementLabel": "⭐ 920 · 🍴 30 · Python",
     "tags": [
      "agent-to-agent",
      "ai-agents",
@@ -1882,8 +1871,8 @@
     "author": "HappyFox001",
     "authorUrl": "https://github.com/HappyFox001",
     "dateISO": "2026-11-30T16:35:05Z",
-    "engagement": 828,
-    "engagementLabel": "⭐ 828 · 🍴 79 · Python",
+    "engagement": 835,
+    "engagementLabel": "⭐ 835 · 🍴 80 · Python",
     "tags": [
      "deep-learning",
      "i-jepa",
@@ -1908,8 +1897,8 @@
     "author": "starixs",
     "authorUrl": "https://github.com/starixs",
     "dateISO": "2026-12-16T02:20:42Z",
-    "engagement": 805,
-    "engagementLabel": "⭐ 805 · 🍴 111 · Python",
+    "engagement": 817,
+    "engagementLabel": "⭐ 817 · 🍴 115 · Python",
     "tags": [
      "ai-agent",
      "bytedance",
@@ -1963,8 +1952,8 @@
     "author": "Jonnyhlkw",
     "authorUrl": "https://github.com/Jonnyhlkw",
     "dateISO": "2026-12-10T06:37:54Z",
-    "engagement": 684,
-    "engagementLabel": "⭐ 684 · 🍴 78 · Python",
+    "engagement": 690,
+    "engagementLabel": "⭐ 690 · 🍴 78 · Python",
     "tags": [
      "agent-skills",
      "ai-agent",
@@ -1989,8 +1978,8 @@
     "author": "joranemla",
     "authorUrl": "https://github.com/joranemla",
     "dateISO": "2026-12-14T23:03:52Z",
-    "engagement": 631,
-    "engagementLabel": "⭐ 631 · 🍴 16 · Python",
+    "engagement": 689,
+    "engagementLabel": "⭐ 689 · 🍴 17 · Python",
     "tags": [
      "ai",
      "cli",
@@ -2009,8 +1998,8 @@
     "author": "mannietech15",
     "authorUrl": "https://github.com/mannietech15",
     "dateISO": "2026-11-30T23:41:17Z",
-    "engagement": 608,
-    "engagementLabel": "⭐ 608 · 🍴 203 · Python",
+    "engagement": 610,
+    "engagementLabel": "⭐ 610 · 🍴 204 · Python",
     "tags": [
      "algorithms",
      "backend",
@@ -2034,8 +2023,8 @@
     "author": "bharinosha",
     "authorUrl": "https://github.com/bharinosha",
     "dateISO": "2026-12-15T06:10:06Z",
-    "engagement": 520,
-    "engagementLabel": "⭐ 520 · 🍴 8 · Python",
+    "engagement": 573,
+    "engagementLabel": "⭐ 573 · 🍴 8 · Python",
     "tags": [
      "ai",
      "cli",
@@ -2054,8 +2043,8 @@
     "author": "binkljinokef",
     "authorUrl": "https://github.com/binkljinokef",
     "dateISO": "2026-12-18T20:07:48Z",
-    "engagement": 502,
-    "engagementLabel": "⭐ 502 · 🍴 12 · Python",
+    "engagement": 558,
+    "engagementLabel": "⭐ 558 · 🍴 12 · Python",
     "tags": [
      "ai",
      "cli",
@@ -2074,8 +2063,8 @@
     "author": "zeeekh35k",
     "authorUrl": "https://github.com/zeeekh35k",
     "dateISO": "2026-12-18T20:07:16Z",
-    "engagement": 491,
-    "engagementLabel": "⭐ 491 · 🍴 11 · Python",
+    "engagement": 541,
+    "engagementLabel": "⭐ 541 · 🍴 11 · Python",
     "tags": [
      "ai",
      "cli",
@@ -2094,49 +2083,14 @@
     "author": "yyexee",
     "authorUrl": "https://github.com/yyexee",
     "dateISO": "2026-12-12T17:16:16Z",
-    "engagement": 462,
-    "engagementLabel": "⭐ 462 · 🍴 1 · Python",
+    "engagement": 518,
+    "engagementLabel": "⭐ 518 · 🍴 1 · Python",
     "tags": [
      "ai",
      "cli",
      "nautilus-trader",
      "open-source",
      "python"
-    ]
-   },
-   {
-    "id": "gh:1477611577",
-    "source": "github",
-    "category": "python",
-    "title": "xuliang2024/wechat-notify-agent",
-    "text": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-    "url": "https://github.com/xuliang2024/wechat-notify-agent",
-    "author": "xuliang2024",
-    "authorUrl": "https://github.com/xuliang2024",
-    "dateISO": "2026-11-30T09:07:21Z",
-    "engagement": 460,
-    "engagementLabel": "⭐ 460 · 🍴 62 · Python",
-    "tags": [
-     "ai-agent",
-     "claude-code",
-     "codex",
-     "cursor",
-     "docker",
-     "notifications",
-     "push-notification",
-     "pushplus",
-     "python",
-     "self-hosted",
-     "serverchan",
-     "webhook",
-     "wechat",
-     "wechat-notify",
-     "wechat-push",
-     "wechat-work",
-     "wecom",
-     "wecom-push",
-     "wecomchan",
-     "weixin"
     ]
    },
    {
@@ -2149,8 +2103,8 @@
     "author": "Abomination81",
     "authorUrl": "https://github.com/Abomination81",
     "dateISO": "2026-12-24T22:23:31Z",
-    "engagement": 416,
-    "engagementLabel": "⭐ 416 · 🍴 51 · Python",
+    "engagement": 487,
+    "engagementLabel": "⭐ 487 · 🍴 62 · Python",
     "tags": [
      "cli",
      "csv",
@@ -2173,8 +2127,8 @@
     "author": "garycaogan",
     "authorUrl": "https://github.com/garycaogan",
     "dateISO": "2026-12-24T06:06:07Z",
-    "engagement": 336,
-    "engagementLabel": "⭐ 336 · 🍴 43 · Python",
+    "engagement": 347,
+    "engagementLabel": "⭐ 347 · 🍴 44 · Python",
     "tags": [
      "blender",
      "claude",
@@ -2194,8 +2148,8 @@
     "author": "DeepfakeShield-Online",
     "authorUrl": "https://github.com/DeepfakeShield-Online",
     "dateISO": "2026-12-23T16:17:18Z",
-    "engagement": 119,
-    "engagementLabel": "⭐ 119 · 🍴 54 · Python",
+    "engagement": 123,
+    "engagementLabel": "⭐ 123 · 🍴 54 · Python",
     "tags": [
      "curl",
      "deepfake-detection",
@@ -2218,8 +2172,8 @@
     "author": "DeepfakeShield-Online",
     "authorUrl": "https://github.com/DeepfakeShield-Online",
     "dateISO": "2026-12-23T16:17:18Z",
-    "engagement": 107,
-    "engagementLabel": "⭐ 107 · 🍴 46 · Python",
+    "engagement": 111,
+    "engagementLabel": "⭐ 111 · 🍴 46 · Python",
     "tags": [
      "curl",
      "deepfakeshield",
@@ -2242,8 +2196,8 @@
     "author": "aminulzisan",
     "authorUrl": "https://github.com/aminulzisan",
     "dateISO": "2026-12-23T20:36:21Z",
-    "engagement": 105,
-    "engagementLabel": "⭐ 105 · 🍴 3 · Python",
+    "engagement": 106,
+    "engagementLabel": "⭐ 106 · 🍴 4 · Python",
     "tags": [
      "agent-skills",
      "ai-agents",
@@ -2307,8 +2261,8 @@
     "author": "hoodini",
     "authorUrl": "https://github.com/hoodini",
     "dateISO": "2026-12-23T05:18:50Z",
-    "engagement": 55,
-    "engagementLabel": "⭐ 55 · 🍴 7 · Python",
+    "engagement": 56,
+    "engagementLabel": "⭐ 56 · 🍴 8 · Python",
     "tags": [
      "agent-skills",
      "blender",
@@ -2317,6 +2271,28 @@
      "numpy",
      "procedural-generation",
      "python"
+    ]
+   },
+   {
+    "id": "gh:1508466671",
+    "source": "github",
+    "category": "python",
+    "title": "svfuns/Vietdroid",
+    "text": "Giả lập Android 14 gọn nhẹ có sẵn CH Play cho Windows, macOS & Linux — FREE FOREVER",
+    "url": "https://github.com/svfuns/Vietdroid",
+    "author": "svfuns",
+    "authorUrl": "https://github.com/svfuns",
+    "dateISO": "2026-12-23T10:06:22Z",
+    "engagement": 48,
+    "engagementLabel": "⭐ 48 · 🍴 13 · Python",
+    "tags": [
+     "android-14",
+     "android-emulator",
+     "linux",
+     "macos",
+     "python",
+     "vietdroid",
+     "windows"
     ]
    },
    {
@@ -2341,28 +2317,6 @@
      "rest-api",
      "video-analysis",
      "video-forensics"
-    ]
-   },
-   {
-    "id": "gh:1508466671",
-    "source": "github",
-    "category": "python",
-    "title": "svfuns/Vietdroid",
-    "text": "Giả lập Android 14 gọn nhẹ có sẵn CH Play cho Windows, macOS & Linux — FREE FOREVER",
-    "url": "https://github.com/svfuns/Vietdroid",
-    "author": "svfuns",
-    "authorUrl": "https://github.com/svfuns",
-    "dateISO": "2026-12-23T10:06:22Z",
-    "engagement": 43,
-    "engagementLabel": "⭐ 43 · 🍴 11 · Python",
-    "tags": [
-     "android-14",
-     "android-emulator",
-     "linux",
-     "macos",
-     "python",
-     "vietdroid",
-     "windows"
     ]
    },
    {
@@ -2457,8 +2411,8 @@
     "author": "Kaiser-DMr",
     "authorUrl": "https://github.com/Kaiser-DMr",
     "dateISO": "2026-12-24T06:24:40Z",
-    "engagement": 18,
-    "engagementLabel": "⭐ 18 · 🍴 21 · Python",
+    "engagement": 19,
+    "engagementLabel": "⭐ 19 · 🍴 22 · Python",
     "tags": [
      "python",
      "security-research",
@@ -2497,8 +2451,8 @@
     "author": "mado3ein",
     "authorUrl": "https://github.com/mado3ein",
     "dateISO": "2026-12-24T18:58:47Z",
-    "engagement": 12,
-    "engagementLabel": "⭐ 12 · 🍴 4 · Python",
+    "engagement": 14,
+    "engagementLabel": "⭐ 14 · 🍴 4 · Python",
     "tags": [
      "cloudflare",
      "dpi",
@@ -2566,6 +2520,30 @@
     ]
    },
    {
+    "id": "gh:1509661709",
+    "source": "github",
+    "category": "python",
+    "title": "oliverandrich/django-granian-asgi",
+    "text": "Granian for Django over ASGI: runserver for development instead of Daphne, runprodserver with sensible defaults for production.",
+    "url": "https://github.com/oliverandrich/django-granian-asgi",
+    "author": "oliverandrich",
+    "authorUrl": "https://github.com/oliverandrich",
+    "dateISO": "2026-12-24T05:35:18Z",
+    "engagement": 9,
+    "engagementLabel": "⭐ 9 · 🍴 0 · Python",
+    "tags": [
+     "asgi",
+     "development-server",
+     "django",
+     "django-application",
+     "granian",
+     "python",
+     "runserver",
+     "server-sent-events",
+     "websockets"
+    ]
+   },
+   {
     "id": "gh:1508234279",
     "source": "github",
     "category": "python",
@@ -2598,30 +2576,6 @@
      "self-evolving",
      "trading-bot",
      "wyckoff"
-    ]
-   },
-   {
-    "id": "gh:1509661709",
-    "source": "github",
-    "category": "python",
-    "title": "oliverandrich/django-granian-asgi",
-    "text": "Granian for Django over ASGI: runserver for development instead of Daphne, runprodserver with sensible defaults for production.",
-    "url": "https://github.com/oliverandrich/django-granian-asgi",
-    "author": "oliverandrich",
-    "authorUrl": "https://github.com/oliverandrich",
-    "dateISO": "2026-12-24T05:35:18Z",
-    "engagement": 8,
-    "engagementLabel": "⭐ 8 · 🍴 0 · Python",
-    "tags": [
-     "asgi",
-     "development-server",
-     "django",
-     "django-application",
-     "granian",
-     "python",
-     "runserver",
-     "server-sent-events",
-     "websockets"
     ]
    },
    {
@@ -2660,8 +2614,8 @@
     "author": "seeARMS",
     "authorUrl": "https://github.com/seeARMS",
     "dateISO": "2026-12-01T19:40:17Z",
-    "engagement": 1730,
-    "engagementLabel": "⭐ 1730 · 🍴 197 · Python",
+    "engagement": 1732,
+    "engagementLabel": "⭐ 1732 · 🍴 197 · Python",
     "tags": [
      "ai-key",
      "ai-port",
@@ -2716,8 +2670,8 @@
     "author": "ichioda",
     "authorUrl": "https://github.com/ichioda",
     "dateISO": "2026-12-19T18:49:05Z",
-    "engagement": 558,
-    "engagementLabel": "⭐ 558 · 🍴 94 · TypeScript",
+    "engagement": 561,
+    "engagementLabel": "⭐ 561 · 🍴 95 · TypeScript",
     "tags": [
      "captcha",
      "computer-vision",
@@ -2911,8 +2865,8 @@
     "author": "borealisalastor-byte",
     "authorUrl": "https://github.com/borealisalastor-byte",
     "dateISO": "2026-12-06T09:33:49Z",
-    "engagement": 375,
-    "engagementLabel": "⭐ 375 · 🍴 13 · Python",
+    "engagement": 382,
+    "engagementLabel": "⭐ 382 · 🍴 13 · Python",
     "tags": [
      "browser-demo",
      "computer-vision",
@@ -3164,41 +3118,6 @@
     ]
    },
    {
-    "id": "gh:1507844572",
-    "source": "github",
-    "category": "cv",
-    "title": "greysyncgood/image-line-slicex",
-    "text": "Image Line Slicex is the company's loop-slicing sampler for Windows producers, with automatic transient detection and per-slice envelope and pitch editing.",
-    "url": "https://github.com/greysyncgood/image-line-slicex",
-    "author": "greysyncgood",
-    "authorUrl": "https://github.com/greysyncgood",
-    "dateISO": "2026-12-22T23:00:50Z",
-    "engagement": 261,
-    "engagementLabel": "⭐ 261 · 🍴 0 · Rust",
-    "tags": [
-     "beginner-image-line",
-     "beginner-line-slicex",
-     "computer-vision",
-     "docker-image",
-     "drawing",
-     "gd",
-     "gif",
-     "image",
-     "image-line",
-     "image-line-basics",
-     "image-line-drumaxx-tutorial",
-     "image-line-slicex",
-     "image-line-slicex-tutorial",
-     "image-processing",
-     "line-slicex",
-     "line-slicex-basics",
-     "line-slicex-tutorial",
-     "linux",
-     "macos",
-     "mastering-digital-image-alchemy"
-    ]
-   },
-   {
     "id": "gh:1507844168",
     "source": "github",
     "category": "cv",
@@ -3231,6 +3150,41 @@
      "linux",
      "macos",
      "webp"
+    ]
+   },
+   {
+    "id": "gh:1507844572",
+    "source": "github",
+    "category": "cv",
+    "title": "greysyncgood/image-line-slicex",
+    "text": "Image Line Slicex is the company's loop-slicing sampler for Windows producers, with automatic transient detection and per-slice envelope and pitch editing.",
+    "url": "https://github.com/greysyncgood/image-line-slicex",
+    "author": "greysyncgood",
+    "authorUrl": "https://github.com/greysyncgood",
+    "dateISO": "2026-12-22T23:00:50Z",
+    "engagement": 261,
+    "engagementLabel": "⭐ 261 · 🍴 0 · Rust",
+    "tags": [
+     "beginner-image-line",
+     "beginner-line-slicex",
+     "computer-vision",
+     "docker-image",
+     "drawing",
+     "gd",
+     "gif",
+     "image",
+     "image-line",
+     "image-line-basics",
+     "image-line-drumaxx-tutorial",
+     "image-line-slicex",
+     "image-line-slicex-tutorial",
+     "image-processing",
+     "line-slicex",
+     "line-slicex-basics",
+     "line-slicex-tutorial",
+     "linux",
+     "macos",
+     "mastering-digital-image-alchemy"
     ]
    },
    {
@@ -3313,8 +3267,8 @@
     "author": "justianbuilds",
     "authorUrl": "https://github.com/justianbuilds",
     "dateISO": "2026-12-24T09:21:01Z",
-    "engagement": 68,
-    "engagementLabel": "⭐ 68 · 🍴 12 · Python",
+    "engagement": 72,
+    "engagementLabel": "⭐ 72 · 🍴 12 · Python",
     "tags": [
      "3d-avatar",
      "3d-gaussian-splatting",
@@ -3366,8 +3320,8 @@
     "author": "nagara214",
     "authorUrl": "https://github.com/nagara214",
     "dateISO": "2026-12-23T10:58:12Z",
-    "engagement": 18,
-    "engagementLabel": "⭐ 18 · 🍴 2 · Python",
+    "engagement": 19,
+    "engagementLabel": "⭐ 19 · 🍴 2 · Python",
     "tags": [
      "3d-scene-program",
      "blender",
@@ -3434,8 +3388,8 @@
     "author": "aidank1234",
     "authorUrl": "https://github.com/aidank1234",
     "dateISO": "2026-12-24T17:13:57Z",
-    "engagement": 4,
-    "engagementLabel": "⭐ 4 · 🍴 0 · Python",
+    "engagement": 5,
+    "engagementLabel": "⭐ 5 · 🍴 1 · Python",
     "tags": [
      "3d-printing",
      "airsoft",
@@ -3539,6 +3493,26 @@
      "python",
      "robotic",
      "webcam"
+    ]
+   },
+   {
+    "id": "gh:1510708355",
+    "source": "github",
+    "category": "cv",
+    "title": "erre-alt/hTrace",
+    "text": "Lightweight real-time hand tracking with 21 landmarks, fingertip detection, skeleton visualization, and motion tracing using Python and OpenCV.",
+    "url": "https://github.com/erre-alt/hTrace",
+    "author": "erre-alt",
+    "authorUrl": "https://github.com/erre-alt",
+    "dateISO": "2026-12-24T22:53:39Z",
+    "engagement": 3,
+    "engagementLabel": "⭐ 3 · 🍴 0 · Python",
+    "tags": [
+     "computer-vision",
+     "hand-tracking",
+     "lightweight",
+     "opencv",
+     "python"
     ]
    },
    {
@@ -3654,31 +3628,6 @@
     ]
    },
    {
-    "id": "gh:1511179191",
-    "source": "github",
-    "category": "cv",
-    "title": "tahazarif10/ManeuverStudio",
-    "text": "A robotics simulation platform for designing environments, programming drones in Python, and testing autonomous missions.",
-    "url": "https://github.com/tahazarif10/ManeuverStudio",
-    "author": "tahazarif10",
-    "authorUrl": "https://github.com/tahazarif10",
-    "dateISO": "2026-12-25T09:14:20Z",
-    "engagement": 2,
-    "engagementLabel": "⭐ 2 · 🍴 0",
-    "tags": [
-     "apriltag",
-     "autonomous-navigation",
-     "computer-vision",
-     "drones",
-     "mujoco",
-     "python",
-     "robotics",
-     "robotics-education",
-     "simulation",
-     "tello"
-    ]
-   },
-   {
     "id": "gh:1508334257",
     "source": "github",
     "category": "cv",
@@ -3697,6 +3646,41 @@
      "image-restoration",
      "motion-blur",
      "pytorch"
+    ]
+   },
+   {
+    "id": "gh:1511530126",
+    "source": "github",
+    "category": "cv",
+    "title": "aijacob/uncrinkle",
+    "text": "Turn phone photos of paper into clean, flat PDF scans. Finds the page, flattens curled sheets, removes shadows. Free document scanner in your browser or terminal, nothing uploaded.",
+    "url": "https://github.com/aijacob/uncrinkle",
+    "author": "aijacob",
+    "authorUrl": "https://github.com/aijacob",
+    "dateISO": "2026-12-25T15:35:51Z",
+    "engagement": 2,
+    "engagementLabel": "⭐ 2 · 🍴 0 · JavaScript",
+    "tags": [
+     "camscanner-alternative",
+     "cli",
+     "computer-vision",
+     "deskew",
+     "dewarping",
+     "document-scanner",
+     "image-processing",
+     "image-to-pdf",
+     "javascript",
+     "local-first",
+     "ocr",
+     "offline",
+     "page-dewarp",
+     "pdf",
+     "perspective-correction",
+     "photo-to-pdf",
+     "privacy",
+     "receipt-scanner",
+     "scanner",
+     "shadow-removal"
     ]
    },
    {
@@ -3721,6 +3705,31 @@
      "openstreetmap",
      "remote-sensing",
      "uncertainty-calibration"
+    ]
+   },
+   {
+    "id": "gh:1511179191",
+    "source": "github",
+    "category": "cv",
+    "title": "tahazarif10/ManeuverStudio",
+    "text": "A robotics simulation platform for designing environments, programming drones in Python, and testing autonomous missions.",
+    "url": "https://github.com/tahazarif10/ManeuverStudio",
+    "author": "tahazarif10",
+    "authorUrl": "https://github.com/tahazarif10",
+    "dateISO": "2026-12-25T09:14:20Z",
+    "engagement": 2,
+    "engagementLabel": "⭐ 2 · 🍴 0",
+    "tags": [
+     "apriltag",
+     "autonomous-navigation",
+     "computer-vision",
+     "drones",
+     "mujoco",
+     "python",
+     "robotics",
+     "robotics-education",
+     "simulation",
+     "tello"
     ]
    },
    {
@@ -3749,61 +3758,6 @@
      "photo-manipulation",
      "qml",
      "qt6",
-     "windows"
-    ]
-   },
-   {
-    "id": "gh:1508755798",
-    "source": "github",
-    "category": "cv",
-    "title": "Chienne12/vietnamese-cccd-ocr-onnx",
-    "text": "Fast lightweight Vietnamese CCCD (ID Card) OCR pipeline using YOLO11n-pose & PP-OCRv6 in pure ONNX Runtime (CPU)",
-    "url": "https://github.com/Chienne12/vietnamese-cccd-ocr-onnx",
-    "author": "Chienne12",
-    "authorUrl": "https://github.com/Chienne12",
-    "dateISO": "2026-12-23T14:12:31Z",
-    "engagement": 1,
-    "engagementLabel": "⭐ 1 · 🍴 0 · Python",
-    "tags": [
-     "cccd",
-     "computer-vision",
-     "ekyc",
-     "id-card-ocr",
-     "ocr",
-     "onnx",
-     "onnxruntime",
-     "pp-ocr",
-     "python",
-     "vietnamese-ocr",
-     "yolo-pose"
-    ]
-   },
-   {
-    "id": "gh:1510400317",
-    "source": "github",
-    "category": "cv",
-    "title": "awsyoo/dbd-tracker",
-    "text": "Free, open-source Dead by Daylight match tracker. Track player encounters, perks, builds, match history and personal stats with optional Google Sheets sync.",
-    "url": "https://github.com/awsyoo/dbd-tracker",
-    "author": "awsyoo",
-    "authorUrl": "https://github.com/awsyoo",
-    "dateISO": "2026-12-24T17:00:14Z",
-    "engagement": 1,
-    "engagementLabel": "⭐ 1 · 🍴 0 · Python",
-    "tags": [
-     "computer-vision",
-     "dbd",
-     "dbd-tracker",
-     "dead-by-daylight",
-     "game-statistics",
-     "gaming",
-     "google-sheets",
-     "match-tracker",
-     "ocr",
-     "open-source",
-     "python",
-     "sqlite",
-     "stats-tracker",
      "windows"
     ]
    }
@@ -4041,36 +3995,38 @@
     ]
    },
    {
-    "id": "gh:1491717933",
+    "id": "gh:1491736078",
     "source": "github",
     "category": "se",
-    "title": "FelipeOliveira-full/delta-executor",
-    "text": "Delta Executor runs community Lua scripts and displays console output in live Roblox sessions.",
-    "url": "https://github.com/FelipeOliveira-full/delta-executor",
-    "author": "FelipeOliveira-full",
-    "authorUrl": "https://github.com/FelipeOliveira-full",
-    "dateISO": "2026-12-10T18:51:38Z",
+    "title": "BMH-Dev/poker-bot",
+    "text": "Configure fold, call, and raise rules, then monitor Poker Bot across multiple tables.",
+    "url": "https://github.com/BMH-Dev/poker-bot",
+    "author": "BMH-Dev",
+    "authorUrl": "https://github.com/BMH-Dev",
+    "dateISO": "2026-12-10T19:09:07Z",
     "engagement": 224,
     "engagementLabel": "⭐ 224 · 🍴 0 · HTML",
     "tags": [
-     "aimlock",
      "automation",
-     "delta-executor-for-free",
-     "delta-executor-for-pc-bypass-guide",
-     "delta-executor-for-pc-bypass-install",
-     "delta-executor-for-pc-bypass-setup",
-     "delta-key-bypass",
      "developer-tools",
-     "guide-delta-executor-for-pc-bypass",
-     "install-delta-executor-for-pc-bypass",
-     "key-system",
+     "guide-poker-bot",
+     "install-poker-bot",
+     "online-poker",
      "open-source",
+     "poker",
+     "poker-ai",
+     "poker-ai-prediction",
+     "poker-bot-guide",
+     "poker-bot-install",
+     "poker-bot-setup",
+     "poker-chip-counter",
+     "poker-engine",
+     "poker-gamification",
+     "poker-private-table",
      "python",
-     "roblox-macro-windows",
-     "roblox-script-hub-2026",
-     "setup-delta-executor-for-pc-bypass",
+     "setup-poker-bot",
      "software-engineering",
-     "utility"
+     "texas-holdem-poker"
     ]
    },
    {
@@ -4109,38 +4065,71 @@
     ]
    },
    {
-    "id": "gh:1491736078",
+    "id": "gh:1491717933",
     "source": "github",
     "category": "se",
-    "title": "BMH-Dev/poker-bot",
-    "text": "Configure fold, call, and raise rules, then monitor Poker Bot across multiple tables.",
-    "url": "https://github.com/BMH-Dev/poker-bot",
-    "author": "BMH-Dev",
-    "authorUrl": "https://github.com/BMH-Dev",
-    "dateISO": "2026-12-10T19:09:07Z",
+    "title": "FelipeOliveira-full/delta-executor",
+    "text": "Delta Executor runs community Lua scripts and displays console output in live Roblox sessions.",
+    "url": "https://github.com/FelipeOliveira-full/delta-executor",
+    "author": "FelipeOliveira-full",
+    "authorUrl": "https://github.com/FelipeOliveira-full",
+    "dateISO": "2026-12-10T18:51:38Z",
     "engagement": 224,
     "engagementLabel": "⭐ 224 · 🍴 0 · HTML",
     "tags": [
+     "aimlock",
      "automation",
+     "delta-executor-for-free",
+     "delta-executor-for-pc-bypass-guide",
+     "delta-executor-for-pc-bypass-install",
+     "delta-executor-for-pc-bypass-setup",
+     "delta-key-bypass",
      "developer-tools",
-     "guide-poker-bot",
-     "install-poker-bot",
-     "online-poker",
+     "guide-delta-executor-for-pc-bypass",
+     "install-delta-executor-for-pc-bypass",
+     "key-system",
      "open-source",
-     "poker",
-     "poker-ai",
-     "poker-ai-prediction",
-     "poker-bot-guide",
-     "poker-bot-install",
-     "poker-bot-setup",
-     "poker-chip-counter",
-     "poker-engine",
-     "poker-gamification",
-     "poker-private-table",
      "python",
-     "setup-poker-bot",
+     "roblox-macro-windows",
+     "roblox-script-hub-2026",
+     "setup-delta-executor-for-pc-bypass",
      "software-engineering",
-     "texas-holdem-poker"
+     "utility"
+    ]
+   },
+   {
+    "id": "gh:1491751112",
+    "source": "github",
+    "category": "se",
+    "title": "AmalAljadani/streamlabs-desktop-software",
+    "text": "Streamlabs Desktop turns follows, subs, and tips into editable on-screen alerts.",
+    "url": "https://github.com/AmalAljadani/streamlabs-desktop-software",
+    "author": "AmalAljadani",
+    "authorUrl": "https://github.com/AmalAljadani",
+    "dateISO": "2026-12-10T19:23:53Z",
+    "engagement": 224,
+    "engagementLabel": "⭐ 224 · 🍴 0 · HTML",
+    "tags": [
+     "desktop-streamlabs",
+     "developer-tools",
+     "guide-streamlabs",
+     "install-streamlabs",
+     "open-source",
+     "python",
+     "setup-streamlabs",
+     "software-engineering",
+     "streamlabs",
+     "streamlabs-configuration",
+     "streamlabs-desktop-portable",
+     "streamlabs-desktop-prime",
+     "streamlabs-desktop-windows",
+     "streamlabs-guide",
+     "streamlabs-install",
+     "streamlabs-obs",
+     "streamlabs-obs-plugins",
+     "streamlabs-setup",
+     "streamlabs-ultra",
+     "streamlabs-widget"
     ]
    },
    {
@@ -4213,6 +4202,36 @@
     ]
    },
    {
+    "id": "gh:1492449514",
+    "source": "github",
+    "category": "se",
+    "title": "arifinsaiful0785/wondershare-famisafe",
+    "text": "Schedule screen-time limits and block apps to lock child devices with Wondershare Famisafe.",
+    "url": "https://github.com/arifinsaiful0785/wondershare-famisafe",
+    "author": "arifinsaiful0785",
+    "authorUrl": "https://github.com/arifinsaiful0785",
+    "dateISO": "2026-12-11T09:23:37Z",
+    "engagement": 224,
+    "engagementLabel": "⭐ 224 · 🍴 0 · HTML",
+    "tags": [
+     "automation",
+     "desktop",
+     "developer-tools",
+     "guide-wondershare-famisafe",
+     "install-wondershare-famisafe",
+     "open-source",
+     "python",
+     "setup-wondershare-famisafe",
+     "software-engineering",
+     "system",
+     "utility",
+     "windows-app",
+     "wondershare-famisafe-guide",
+     "wondershare-famisafe-install",
+     "wondershare-famisafe-setup"
+    ]
+   },
+   {
     "id": "gh:1491730901",
     "source": "github",
     "category": "se",
@@ -4244,71 +4263,6 @@
      "rpf9",
      "setup-openiv",
      "software-engineering"
-    ]
-   },
-   {
-    "id": "gh:1492449514",
-    "source": "github",
-    "category": "se",
-    "title": "arifinsaiful0785/wondershare-famisafe",
-    "text": "Schedule screen-time limits and block apps to lock child devices with Wondershare Famisafe.",
-    "url": "https://github.com/arifinsaiful0785/wondershare-famisafe",
-    "author": "arifinsaiful0785",
-    "authorUrl": "https://github.com/arifinsaiful0785",
-    "dateISO": "2026-12-11T09:23:37Z",
-    "engagement": 224,
-    "engagementLabel": "⭐ 224 · 🍴 0 · HTML",
-    "tags": [
-     "automation",
-     "desktop",
-     "developer-tools",
-     "guide-wondershare-famisafe",
-     "install-wondershare-famisafe",
-     "open-source",
-     "python",
-     "setup-wondershare-famisafe",
-     "software-engineering",
-     "system",
-     "utility",
-     "windows-app",
-     "wondershare-famisafe-guide",
-     "wondershare-famisafe-install",
-     "wondershare-famisafe-setup"
-    ]
-   },
-   {
-    "id": "gh:1491751112",
-    "source": "github",
-    "category": "se",
-    "title": "AmalAljadani/streamlabs-desktop-software",
-    "text": "Streamlabs Desktop turns follows, subs, and tips into editable on-screen alerts.",
-    "url": "https://github.com/AmalAljadani/streamlabs-desktop-software",
-    "author": "AmalAljadani",
-    "authorUrl": "https://github.com/AmalAljadani",
-    "dateISO": "2026-12-10T19:23:53Z",
-    "engagement": 224,
-    "engagementLabel": "⭐ 224 · 🍴 0 · HTML",
-    "tags": [
-     "desktop-streamlabs",
-     "developer-tools",
-     "guide-streamlabs",
-     "install-streamlabs",
-     "open-source",
-     "python",
-     "setup-streamlabs",
-     "software-engineering",
-     "streamlabs",
-     "streamlabs-configuration",
-     "streamlabs-desktop-portable",
-     "streamlabs-desktop-prime",
-     "streamlabs-desktop-windows",
-     "streamlabs-guide",
-     "streamlabs-install",
-     "streamlabs-obs",
-     "streamlabs-obs-plugins",
-     "streamlabs-setup",
-     "streamlabs-ultra",
-     "streamlabs-widget"
     ]
    },
    {
@@ -4481,6 +4435,46 @@
     ]
    },
    {
+    "id": "gh:1508450514",
+    "source": "github",
+    "category": "se",
+    "title": "JatinChauhan008/dumpster",
+    "text": "Dumpster is a free website that keeps study material for DTU's Software Engineering branch in one place. Syllabus, notes, past papers, assignments, books and lab files are sorted by semester and subject, so nobody has to dig through old WhatsApp groups and Drive links before an exam.  ",
+    "url": "https://github.com/JatinChauhan008/dumpster",
+    "author": "JatinChauhan008",
+    "authorUrl": "https://github.com/JatinChauhan008",
+    "dateISO": "2026-12-23T09:52:39Z",
+    "engagement": 3,
+    "engagementLabel": "⭐ 3 · 🍴 0 · JavaScript",
+    "tags": [
+     "collage",
+     "delhi-technological-university",
+     "previous-year-questions",
+     "software-engineering"
+    ]
+   },
+   {
+    "id": "gh:1510263453",
+    "source": "github",
+    "category": "se",
+    "title": "Edouard144/CodeSociety",
+    "text": "Official website of CodeSociety — a global developer community built in Rwanda, connecting developers through learning, collaboration, and open source.",
+    "url": "https://github.com/Edouard144/CodeSociety",
+    "author": "Edouard144",
+    "authorUrl": "https://github.com/Edouard144",
+    "dateISO": "2026-12-24T14:59:34Z",
+    "engagement": 3,
+    "engagementLabel": "⭐ 3 · 🍴 0 · TypeScript",
+    "tags": [
+     "community",
+     "developers",
+     "education",
+     "open-source",
+     "rwanda",
+     "software-engineering"
+    ]
+   },
+   {
     "id": "gh:1510623630",
     "source": "github",
     "category": "se",
@@ -4533,6 +4527,26 @@
     ]
    },
    {
+    "id": "gh:1510757291",
+    "source": "github",
+    "category": "se",
+    "title": "coder98944/coder-mode",
+    "text": "A human-directed, skill-based workflow for pragmatic AI-assisted software development.",
+    "url": "https://github.com/coder98944/coder-mode",
+    "author": "coder98944",
+    "authorUrl": "https://github.com/coder98944",
+    "dateISO": "2026-12-25T00:08:19Z",
+    "engagement": 1,
+    "engagementLabel": "⭐ 1 · 🍴 0 · JavaScript",
+    "tags": [
+     "agent-skills",
+     "ai-agents",
+     "code-review",
+     "developer-tools",
+     "software-engineering"
+    ]
+   },
+   {
     "id": "gh:1510655893",
     "source": "github",
     "category": "se",
@@ -4554,6 +4568,28 @@
      "programming-language",
      "software-engineering",
      "vibe-coding"
+    ]
+   },
+   {
+    "id": "gh:1508866308",
+    "source": "github",
+    "category": "se",
+    "title": "umpty/handbook",
+    "text": "How umpty software is built",
+    "url": "https://github.com/umpty/handbook",
+    "author": "umpty",
+    "authorUrl": "https://github.com/umpty",
+    "dateISO": "2026-12-23T15:38:02Z",
+    "engagement": 1,
+    "engagementLabel": "⭐ 1 · 🍴 0 · Shell",
+    "tags": [
+     "best-practices",
+     "coding-standards",
+     "developer-tools",
+     "engineering-handbook",
+     "project-template",
+     "security",
+     "software-engineering"
     ]
    },
    {
@@ -4685,6 +4721,37 @@
     ]
    },
    {
+    "id": "gh:1511846452",
+    "source": "github",
+    "category": "se",
+    "title": "MoSayed335/CodeGuard-AI-Showcase",
+    "text": "Machine learning for software defect prediction, risk-based testing, and software quality analytics. Explore CodeGuard AI features, architecture, and demos.",
+    "url": "https://github.com/MoSayed335/CodeGuard-AI-Showcase",
+    "author": "MoSayed335",
+    "authorUrl": "https://github.com/MoSayed335",
+    "dateISO": "2026-12-25T21:51:53Z",
+    "engagement": 1,
+    "engagementLabel": "⭐ 1 · 🍴 0",
+    "tags": [
+     "agent-skills",
+     "ai-agents",
+     "artificial-intelligence",
+     "data-science",
+     "defect-prediction",
+     "developer-tools",
+     "machine-learning",
+     "predictive-analytics",
+     "product-showcase",
+     "python",
+     "quality-assurance",
+     "scikit-learn",
+     "software-engineering",
+     "software-quality",
+     "software-testing",
+     "streamlit"
+    ]
+   },
+   {
     "id": "gh:1508358405",
     "source": "github",
     "category": "se",
@@ -4707,27 +4774,6 @@
      "type-system",
      "typescript",
      "typescript-eslint"
-    ]
-   },
-   {
-    "id": "gh:1510263453",
-    "source": "github",
-    "category": "se",
-    "title": "Edouard144/CodeSociety",
-    "text": "Official website of CodeSociety — a global developer community built in Rwanda, connecting developers through learning, collaboration, and open source.",
-    "url": "https://github.com/Edouard144/CodeSociety",
-    "author": "Edouard144",
-    "authorUrl": "https://github.com/Edouard144",
-    "dateISO": "2026-12-24T14:59:34Z",
-    "engagement": 1,
-    "engagementLabel": "⭐ 1 · 🍴 0 · TypeScript",
-    "tags": [
-     "community",
-     "developers",
-     "education",
-     "open-source",
-     "rwanda",
-     "software-engineering"
     ]
    }
   ]

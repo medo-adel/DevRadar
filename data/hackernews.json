@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25T17:42:41.012Z",
+ "fetchedAt": "2026-12-25T22:50:42.538Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -484,6 +484,34 @@
   ],
   "python": [
    {
+    "id": "hn:51054189",
+    "source": "hn",
+    "category": "python",
+    "title": "Fairlearn: A Python package to assess and improve fairness of ML models",
+    "text": "",
+    "url": "https://github.com/fairlearn/fairlearn",
+    "author": "theanonymousone",
+    "authorUrl": "https://news.ycombinator.com/user?id=theanonymousone",
+    "dateISO": "2026-12-25T21:33:11Z",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51052350",
+    "source": "hn",
+    "category": "python",
+    "title": "PlotDevice 2.0: A Python-based 2D graphics language for the Mac",
+    "text": "",
+    "url": "https://plotdevice.io",
+    "author": "_samizdat",
+    "authorUrl": "https://news.ycombinator.com/user?id=_samizdat",
+    "dateISO": "2026-12-25T18:30:45Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 1",
+    "tags": []
+   },
+   {
     "id": "hn:51048380",
     "source": "hn",
     "category": "python",
@@ -815,34 +843,6 @@
     "author": "jiamo",
     "authorUrl": "https://news.ycombinator.com/user?id=jiamo",
     "dateISO": "2026-12-18T16:35:22Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50949132",
-    "source": "hn",
-    "category": "python",
-    "title": "Show HN: 6 languages (Go, Rust, Python, Java, .NET, Julia) on a messy pipeline",
-    "text": "",
-    "url": "https://github.com/firfircelik/six-language-pipeline-bench",
-    "author": "fircelik",
-    "authorUrl": "https://news.ycombinator.com/user?id=fircelik",
-    "dateISO": "2026-12-18T09:42:45Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 1",
-    "tags": []
-   },
-   {
-    "id": "hn:50948421",
-    "source": "hn",
-    "category": "python",
-    "title": "Python for Engineers and Scientists",
-    "text": "",
-    "url": "https://link.springer.com/book/10.1007/979-8-8688-3165-2",
-    "author": "teleforce",
-    "authorUrl": "https://news.ycombinator.com/user?id=teleforce",
-    "dateISO": "2026-12-18T08:14:10Z",
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
