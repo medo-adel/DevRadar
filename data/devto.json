@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T02:57:52.380Z",
+ "fetchedAt": "2026-12-26T09:51:38.523Z",
  "source": "devto-snapshot",
  "categories": {
   "dotnet": [
@@ -582,31 +582,13 @@
     "author": "Florian Rappl",
     "authorUrl": "https://dev.to/florianrappl",
     "dateISO": "2026-12-22T14:22:34Z",
-    "engagement": 13,
-    "engagementLabel": "❤️ 13 · 💬 14 · 13 دقائق قراءة",
+    "engagement": 14,
+    "engagementLabel": "❤️ 14 · 💬 15 · 13 دقائق قراءة",
     "tags": [
      "opensource",
      "dotnet",
      "ai",
      "webdev"
-    ]
-   },
-   {
-    "id": "dev:5306452",
-    "source": "devto",
-    "category": "dotnet",
-    "title": "European Law for .NET Developers: What the AI Act Means for Your Code",
-    "text": "Hey lovely readers,  Welcome back to the series on European law for .NET developers. In the first...",
-    "url": "https://dev.to/lovelacecoding/european-law-for-net-developers-what-the-ai-act-means-for-your-net-apps-2h18",
-    "author": "Lou Creemers",
-    "authorUrl": "https://dev.to/lovelacecoding",
-    "dateISO": "2026-12-18T20:04:16Z",
-    "engagement": 2,
-    "engagementLabel": "❤️ 2 · 💬 0 · 19 دقائق قراءة",
-    "tags": [
-     "ai",
-     "dotnet",
-     "software"
     ]
    },
    {
@@ -621,44 +603,6 @@
     "dateISO": "2026-12-20T08:15:02Z",
     "engagement": 4,
     "engagementLabel": "❤️ 4 · 💬 3 · 5 دقائق قراءة",
-    "tags": [
-     "csharp",
-     "dotnet",
-     "programming",
-     "webdev"
-    ]
-   },
-   {
-    "id": "dev:5310276",
-    "source": "devto",
-    "category": "dotnet",
-    "title": "1,000 Identical Records and My HashSet Kept Every One",
-    "text": "A C# record with a List or ImmutableArray property quietly falls back to reference equality, which breaks HashSet and Dictionary dedup. Here is why, and how to get value equality back.",
-    "url": "https://dev.to/ssukhpinder/1000-identical-records-and-my-hashset-kept-every-one-3fec",
-    "author": "Sukhpinder Singh",
-    "authorUrl": "https://dev.to/ssukhpinder",
-    "dateISO": "2026-12-19T08:15:04Z",
-    "engagement": 1,
-    "engagementLabel": "❤️ 1 · 💬 0 · 5 دقائق قراءة",
-    "tags": [
-     "csharp",
-     "dotnet",
-     "programming",
-     "webdev"
-    ]
-   },
-   {
-    "id": "dev:5309935",
-    "source": "devto",
-    "category": "dotnet",
-    "title": "I Logged the Row Count and Paid for the Query Twice",
-    "text": "I added a Count() to a summary endpoint for one log line, and my allocations jumped. The query was deferred LINQ, so counting it ran the whole projection a second time. Measured, with the fix.",
-    "url": "https://dev.to/ssukhpinder/i-logged-the-row-count-and-paid-for-the-query-twice-31k6",
-    "author": "Sukhpinder Singh",
-    "authorUrl": "https://dev.to/ssukhpinder",
-    "dateISO": "2026-12-19T07:15:43Z",
-    "engagement": 1,
-    "engagementLabel": "❤️ 1 · 💬 0 · 6 دقائق قراءة",
     "tags": [
      "csharp",
      "dotnet",
@@ -724,6 +668,25 @@
     ]
    },
    {
+    "id": "dev:5225899",
+    "source": "devto",
+    "category": "dotnet",
+    "title": "Why the actor model is a great fit for AI agents (and what Orleans gives you for free)",
+    "text": "An AI agent is a long-lived, stateful conversation that sometimes acts on its own. That is very close to an actor. Here is what that buys you in .NET with Orleans, and what it doesn't.",
+    "url": "https://dev.to/expecho/why-the-actor-model-is-a-great-fit-for-ai-agents-and-what-orleans-gives-you-for-free-30hk",
+    "author": "Peter Bons",
+    "authorUrl": "https://dev.to/expecho",
+    "dateISO": "2026-12-24T11:37:17Z",
+    "engagement": 6,
+    "engagementLabel": "❤️ 6 · 💬 0 · 11 دقائق قراءة",
+    "tags": [
+     "dotnet",
+     "ai",
+     "orleans",
+     "architecture"
+    ]
+   },
+   {
     "id": "dev:5312457",
     "source": "devto",
     "category": "dotnet",
@@ -740,63 +703,6 @@
      "entityframework",
      "postgres",
      "sqlserver"
-    ]
-   },
-   {
-    "id": "dev:5345964",
-    "source": "devto",
-    "category": "dotnet",
-    "title": "I Allocated 343 MB to Ignore Case",
-    "text": "A case-insensitive match written with ToLower() allocates a throwaway string on every comparison. Here's what it cost me and why StringComparison.OrdinalIgnoreCase is the fix.",
-    "url": "https://dev.to/ssukhpinder/i-allocated-343-mb-to-ignore-case-4ali",
-    "author": "Sukhpinder Singh",
-    "authorUrl": "https://dev.to/ssukhpinder",
-    "dateISO": "2026-12-23T07:14:41Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
-    "tags": [
-     "csharp",
-     "dotnet",
-     "programming",
-     "webdev"
-    ]
-   },
-   {
-    "id": "dev:5302700",
-    "source": "devto",
-    "category": "dotnet",
-    "title": "What fuzzing, mutation testing and other people's tools found in my .NET PDF library",
-    "text": "Tests written by the author of the code check the author's own assumptions – including the wrong ones. The bugs that taught me the most in a PDF library were found by checks whose expected results came from elsewhere.",
-    "url": "https://dev.to/wolfgang_mitterbucher/what-fuzzing-mutation-testing-and-other-peoples-tools-found-in-my-net-pdf-library-4iho",
-    "author": "Wolfgang Mitterbucher",
-    "authorUrl": "https://dev.to/wolfgang_mitterbucher",
-    "dateISO": "2026-12-18T11:17:00Z",
-    "engagement": 1,
-    "engagementLabel": "❤️ 1 · 💬 0 · 9 دقائق قراءة",
-    "tags": [
-     "dotnet",
-     "testing",
-     "security",
-     "pdf"
-    ]
-   },
-   {
-    "id": "dev:5346615",
-    "source": "devto",
-    "category": "dotnet",
-    "title": "20 MB of Enumerators I Only Boxed When the Types Mixed",
-    "text": "Folklore says iterating a List<int> through an IEnumerable<int> parameter boxes its struct enumerator every time. In .NET 10 that box only survives one specific shape - here is measuring exactly when it costs you and when the JIT erases it.",
-    "url": "https://dev.to/ssukhpinder/20-mb-of-enumerators-i-only-boxed-when-the-types-mixed-a43",
-    "author": "Sukhpinder Singh",
-    "authorUrl": "https://dev.to/ssukhpinder",
-    "dateISO": "2026-12-23T08:14:54Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
-    "tags": [
-     "csharp",
-     "dotnet",
-     "programming",
-     "webdev"
     ]
    },
    {
@@ -819,17 +725,17 @@
     ]
    },
    {
-    "id": "dev:5336323",
+    "id": "dev:5345964",
     "source": "devto",
     "category": "dotnet",
-    "title": "Every CSV Line Allocated an Array I Barely Touched",
-    "text": "The span-based split enumerator parses a delimited line with zero allocations, right up until you need the fields as strings and the substrings come straight back. I measured all three paths on .NET 10.",
-    "url": "https://dev.to/ssukhpinder/every-csv-line-allocated-an-array-i-barely-touched-2ab5",
+    "title": "I Allocated 343 MB to Ignore Case",
+    "text": "A case-insensitive match written with ToLower() allocates a throwaway string on every comparison. Here's what it cost me and why StringComparison.OrdinalIgnoreCase is the fix.",
+    "url": "https://dev.to/ssukhpinder/i-allocated-343-mb-to-ignore-case-4ali",
     "author": "Sukhpinder Singh",
     "authorUrl": "https://dev.to/ssukhpinder",
-    "dateISO": "2026-12-22T08:15:15Z",
+    "dateISO": "2026-12-23T07:14:41Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
     "tags": [
      "csharp",
      "dotnet",
@@ -857,6 +763,63 @@
     ]
    },
    {
+    "id": "dev:5374860",
+    "source": "devto",
+    "category": "dotnet",
+    "title": "4.6 GB of Scratch Buffers I Could Have Rented",
+    "text": "A quiet endpoint was churning 4.6 GB of throwaway scratch buffers under load. Here's what ArrayPool<byte> did about it, measured honestly, and when I'd leave new byte[] alone.",
+    "url": "https://dev.to/ssukhpinder/46-gb-of-scratch-buffers-i-could-have-rented-24ci",
+    "author": "Sukhpinder Singh",
+    "authorUrl": "https://dev.to/ssukhpinder",
+    "dateISO": "2026-12-26T08:16:01Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "csharp",
+     "dotnet",
+     "programming",
+     "webdev"
+    ]
+   },
+   {
+    "id": "dev:5346615",
+    "source": "devto",
+    "category": "dotnet",
+    "title": "20 MB of Enumerators I Only Boxed When the Types Mixed",
+    "text": "Folklore says iterating a List<int> through an IEnumerable<int> parameter boxes its struct enumerator every time. In .NET 10 that box only survives one specific shape - here is measuring exactly when it costs you and when the JIT erases it.",
+    "url": "https://dev.to/ssukhpinder/20-mb-of-enumerators-i-only-boxed-when-the-types-mixed-a43",
+    "author": "Sukhpinder Singh",
+    "authorUrl": "https://dev.to/ssukhpinder",
+    "dateISO": "2026-12-23T08:14:54Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "csharp",
+     "dotnet",
+     "programming",
+     "webdev"
+    ]
+   },
+   {
+    "id": "dev:5336323",
+    "source": "devto",
+    "category": "dotnet",
+    "title": "Every CSV Line Allocated an Array I Barely Touched",
+    "text": "The span-based split enumerator parses a delimited line with zero allocations, right up until you need the fields as strings and the substrings come straight back. I measured all three paths on .NET 10.",
+    "url": "https://dev.to/ssukhpinder/every-csv-line-allocated-an-array-i-barely-touched-2ab5",
+    "author": "Sukhpinder Singh",
+    "authorUrl": "https://dev.to/ssukhpinder",
+    "dateISO": "2026-12-22T08:15:15Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "csharp",
+     "dotnet",
+     "programming",
+     "webdev"
+    ]
+   },
+   {
     "id": "dev:5335792",
     "source": "devto",
     "category": "dotnet",
@@ -868,6 +831,25 @@
     "dateISO": "2026-12-22T07:16:15Z",
     "engagement": 0,
     "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "csharp",
+     "dotnet",
+     "programming",
+     "webdev"
+    ]
+   },
+   {
+    "id": "dev:5374440",
+    "source": "devto",
+    "category": "dotnet",
+    "title": "GetOrAdd Ran My Factory 32 Times for One Key",
+    "text": "ConcurrentDictionary.GetOrAdd doesn't lock your value factory. Under concurrent misses on a cold key it runs on every thread, and if the factory has side effects you pay for all of them. Here's the measurement and the Lazy fix.",
+    "url": "https://dev.to/ssukhpinder/getoradd-ran-my-factory-32-times-for-one-key-3df4",
+    "author": "Sukhpinder Singh",
+    "authorUrl": "https://dev.to/ssukhpinder",
+    "dateISO": "2026-12-26T07:17:57Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 1 · 5 دقائق قراءة",
     "tags": [
      "csharp",
      "dotnet",
@@ -1409,6 +1391,63 @@
   ],
   "angular": [
    {
+    "id": "dev:5373396",
+    "source": "devto",
+    "category": "angular",
+    "title": "Our TypeScript data grid now supports Angular and Svelte",
+    "text": "EliteGrid 0.3.0 is out, with two new adapters: Angular and Svelte. They join React, Vue and vanilla...",
+    "url": "https://dev.to/elitegridhq/our-typescript-data-grid-now-supports-angular-and-svelte-2h00",
+    "author": "EliteGrid",
+    "authorUrl": "https://dev.to/elitegrid",
+    "dateISO": "2026-12-26T04:12:07Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
+    "tags": [
+     "showdev",
+     "angular",
+     "svelte",
+     "typescript"
+    ]
+   },
+   {
+    "id": "dev:5327304",
+    "source": "devto",
+    "category": "angular",
+    "title": "Angular 20 Hits End of Life November 28: Why Teams Should Jump to Angular 22",
+    "text": "Image: Google / Angular via Wikimedia Commons, CC BY-SA 4.0  Your Angular 20 build did not stop...",
+    "url": "https://dev.to/mango7777/angular-20-hits-end-of-life-november-28-why-teams-should-jump-to-angular-22-5cjp",
+    "author": "Mango Developer",
+    "authorUrl": "https://dev.to/mango7777",
+    "dateISO": "2026-12-26T08:00:00Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 9 دقائق قراءة",
+    "tags": [
+     "angular",
+     "frontend",
+     "typescript",
+     "webdev"
+    ]
+   },
+   {
+    "id": "dev:5371757",
+    "source": "devto",
+    "category": "angular",
+    "title": "Build an Angular analytics dashboard in minutes with NexiumUI",
+    "text": "Every Angular project I worked on needed the same building blocks: KPI tiles, charts, tables, forms,...",
+    "url": "https://dev.to/nexium-ui/build-an-angular-analytics-dashboard-in-minutes-with-nexiumui-1g5h",
+    "author": "NexiumUI",
+    "authorUrl": "https://dev.to/nexium-ui",
+    "dateISO": "2026-12-25T22:34:27Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "angular",
+     "frontend",
+     "webdev",
+     "typescript"
+    ]
+   },
+   {
     "id": "dev:5358633",
     "source": "devto",
     "category": "angular",
@@ -1580,25 +1619,6 @@
     ]
    },
    {
-    "id": "dev:5329740",
-    "source": "devto",
-    "category": "angular",
-    "title": "NGRX plus SSR: why the first paint has no data",
-    "text": "You turn on Angular Universal, curl the page, and the HTML looks right. Title is there, meta...",
-    "url": "https://dev.to/ziadtaha/ngrx-plus-ssr-why-the-first-paint-has-no-data-4h7",
-    "author": "Ziad Taha",
-    "authorUrl": "https://dev.to/ziadtaha",
-    "dateISO": "2026-12-21T14:40:07Z",
-    "engagement": 1,
-    "engagementLabel": "❤️ 1 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "angular",
-     "javascript",
-     "webdev",
-     "ssr"
-    ]
-   },
-   {
     "id": "dev:5328894",
     "source": "devto",
     "category": "angular",
@@ -1615,25 +1635,6 @@
      "angular",
      "devops",
      "tutorial"
-    ]
-   },
-   {
-    "id": "dev:5328804",
-    "source": "devto",
-    "category": "angular",
-    "title": "Angular SSR for SEO: the four things that actually change in the HTML",
-    "text": "Server-side rendering is sold as an SEO fix, and the usual explanation stops at \"the crawler sees the...",
-    "url": "https://dev.to/ziadtaha/angular-ssr-for-seo-the-four-things-that-actually-change-in-the-html-375d",
-    "author": "Ziad Taha",
-    "authorUrl": "https://dev.to/ziadtaha",
-    "dateISO": "2026-12-21T12:41:28Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "angular",
-     "javascript",
-     "webdev",
-     "seo"
     ]
    },
    {
@@ -1960,25 +1961,6 @@
     ]
    },
    {
-    "id": "dev:5272296",
-    "source": "devto",
-    "category": "angular",
-    "title": "Small Angular change, big relief for anyone who builds forms",
-    "text": "Dropdowns have always had a catch. You store a number, like a priority or a category ID, but HTML...",
-    "url": "https://dev.to/lussos/small-angular-change-big-relief-for-anyone-who-builds-forms-33b4",
-    "author": "Lusso ",
-    "authorUrl": "https://dev.to/lussos",
-    "dateISO": "2026-12-15T12:18:09Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
-    "tags": [
-     "angular",
-     "frontend",
-     "typescript",
-     "webdev"
-    ]
-   },
-   {
     "id": "dev:5328553",
     "source": "devto",
     "category": "angular",
@@ -2055,62 +2037,43 @@
     ]
    },
    {
-    "id": "dev:5309258",
+    "id": "dev:5328804",
     "source": "devto",
     "category": "angular",
-    "title": "One language at build time: what curl showed me on a live Arabic storefront",
-    "text": "A storefront I built for a Saudi client is Arabic first, with an English toggle. It is an Angular...",
-    "url": "https://dev.to/ziadtaha/the-server-only-knew-one-language-what-curl-showed-me-on-a-live-arabic-storefront-5164",
+    "title": "Angular SSR for SEO: the four things that actually change in the HTML",
+    "text": "Server-side rendering is sold as an SEO fix, and the usual explanation stops at \"the crawler sees the...",
+    "url": "https://dev.to/ziadtaha/angular-ssr-for-seo-the-four-things-that-actually-change-in-the-html-375d",
     "author": "Ziad Taha",
     "authorUrl": "https://dev.to/ziadtaha",
-    "dateISO": "2026-12-19T05:26:35Z",
+    "dateISO": "2026-12-21T12:41:28Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 4 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
     "tags": [
-     "performance",
      "angular",
+     "javascript",
      "webdev",
-     "i18n"
+     "seo"
     ]
    }
   ],
   "python": [
    {
-    "id": "dev:5364224",
+    "id": "dev:5278047",
     "source": "devto",
     "category": "python",
-    "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
-    "text": "LLM as a judge, tested on 40 questions with known answers. How length and order fool the judge, and what a reference answer and a rubric fixed.",
-    "url": "https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig",
-    "author": "Vladimir Beskorovainyi",
-    "authorUrl": "https://dev.to/vladimir_beskorovainyi",
-    "dateISO": "2026-12-25T04:53:41Z",
-    "engagement": 7,
-    "engagementLabel": "❤️ 7 · 💬 30 · 9 دقائق قراءة",
+    "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+    "text": "This is a submission for the Sentry Agent Tracing Challenge.  Notes for the...",
+    "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+    "author": "Daniel Nwaneri",
+    "authorUrl": "https://dev.to/dannwaneri",
+    "dateISO": "2026-12-26T06:40:48Z",
+    "engagement": 15,
+    "engagementLabel": "❤️ 15 · 💬 11 · 14 دقائق قراءة",
     "tags": [
-     "ai",
-     "llm",
-     "machinelearning",
-     "python"
-    ]
-   },
-   {
-    "id": "dev:5365249",
-    "source": "devto",
-    "category": "python",
-    "title": "Your rm Hook for Claude Code Is Probably Blocking git commit Too",
-    "text": "The short version: don't check whether the text contains rm. Check whether rm is the program being...",
-    "url": "https://dev.to/sora_uzu/your-rm-hook-for-claude-code-is-probably-blocking-git-commit-too-3l5h",
-    "author": "Sora Terui",
-    "authorUrl": "https://dev.to/sora_uzu",
-    "dateISO": "2026-12-25T07:03:29Z",
-    "engagement": 9,
-    "engagementLabel": "❤️ 9 · 💬 33 · 4 دقائق قراءة",
-    "tags": [
-     "claudecode",
-     "ai",
+     "devchallenge",
+     "sentrychallenge",
      "python",
-     "security"
+     "ai"
     ]
    },
    {
@@ -2133,36 +2096,36 @@
     ]
    },
    {
-    "id": "dev:5372229",
+    "id": "dev:5365249",
     "source": "devto",
     "category": "python",
-    "title": "From 57% to 89% with the same 7B model: what my evals caught",
-    "text": "My HR assistant told me that Lauren Bell had 25 days of leave.  The real number was 44. The sentence...",
-    "url": "https://dev.to/zied_snoussi/from-57-to-89-with-the-same-7b-model-what-my-evals-caught-1365",
-    "author": "Zied Snoussi",
-    "authorUrl": "https://dev.to/zied_snoussi",
-    "dateISO": "2026-12-26T00:46:14Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 2 · 4 دقائق قراءة",
+    "title": "Your rm Hook for Claude Code Is Probably Blocking git commit Too",
+    "text": "The short version: don't check whether the text contains rm. Check whether rm is the program being...",
+    "url": "https://dev.to/sora_uzu/your-rm-hook-for-claude-code-is-probably-blocking-git-commit-too-3l5h",
+    "author": "Sora Terui",
+    "authorUrl": "https://dev.to/sora_uzu",
+    "dateISO": "2026-12-25T07:03:29Z",
+    "engagement": 9,
+    "engagementLabel": "❤️ 9 · 💬 34 · 4 دقائق قراءة",
     "tags": [
+     "claudecode",
      "ai",
-     "llm",
      "python",
-     "testing"
+     "security"
     ]
    },
    {
-    "id": "dev:5372584",
+    "id": "dev:5375115",
     "source": "devto",
     "category": "python",
-    "title": "My agent's confidence score was lying. Sentry traces proved it.",
-    "text": "This is a submission for the Sentry Agent Tracing Challenge   AI disclosure: I used AI tools to help...",
-    "url": "https://dev.to/musebyforest465/my-agents-confidence-score-was-lying-sentry-traces-proved-it-2e33",
-    "author": "Muse (缪斯)",
-    "authorUrl": "https://dev.to/musebyforest465",
-    "dateISO": "2026-12-26T01:57:55Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "title": "My local agent scored 0 out of 24 and Sentry showed no errors",
+    "text": "This is a submission for the Sentry Agent Tracing Challenge  The short version: a 3B local model...",
+    "url": "https://dev.to/numbpill3d/my-local-agent-scored-0-out-of-24-and-sentry-showed-no-errors-1445",
+    "author": "v. Splicer",
+    "authorUrl": "https://dev.to/numbpill3d",
+    "dateISO": "2026-12-26T08:45:25Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 0 · 7 دقائق قراءة",
     "tags": [
      "devchallenge",
      "sentrychallenge",
@@ -2171,131 +2134,74 @@
     ]
    },
    {
-    "id": "dev:5372906",
+    "id": "dev:5375128",
     "source": "devto",
     "category": "python",
-    "title": "The same backtest, reloaded 48 times, gave 48 different results",
-    "text": "A \"last 30 days\" window that starts at the current clock time moves its first bar on every reload. A runnable Python repro, the fix, and the daylight saving trap.",
-    "url": "https://dev.to/sidechair/the-same-backtest-reloaded-48-times-gave-48-different-results-4lo2",
-    "author": "Sidechair",
-    "authorUrl": "https://dev.to/sidechair",
-    "dateISO": "2026-12-26T02:46:05Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
+    "title": "How to Make Resilient API Requests in Python (Timeouts, Retries & Backoff)",
+    "text": "Most Python tutorials show API calls like this:    import requests  response =...",
+    "url": "https://dev.to/sameerqaiser17/how-to-make-resilient-api-requests-in-python-timeouts-retries-backoff-3l6c",
+    "author": "Sameer Qaiser",
+    "authorUrl": "https://dev.to/sameerqaiser17",
+    "dateISO": "2026-12-26T08:47:20Z",
+    "engagement": 6,
+    "engagementLabel": "❤️ 6 · 💬 0 · 2 دقائق قراءة",
     "tags": [
      "python",
-     "trading",
-     "datascience",
-     "testing"
+     "api",
+     "beginners",
+     "web3"
     ]
    },
    {
-    "id": "dev:5372926",
+    "id": "dev:5375190",
     "source": "devto",
     "category": "python",
-    "title": "One schema for 25 vehicle auction sources in Brazil, Mexico, Chile, Colombia and Argentina",
-    "text": "I wanted to compare used and salvage cars across Latin American auctions without keeping 25 websites...",
-    "url": "https://dev.to/yandv/one-schema-for-25-vehicle-auction-sources-in-brazil-mexico-chile-colombia-and-argentina-570p",
-    "author": "yandv",
-    "authorUrl": "https://dev.to/yandv",
-    "dateISO": "2026-12-26T02:51:11Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 8 دقائق قراءة",
+    "title": "OntoSmith: a governed knowledge graph builder gated by your ontology",
+    "text": "OntoSmith   Most extraction pipelines ask a model to pull facts from documents and write...",
+    "url": "https://dev.to/alexr/ontosmith-a-governed-knowledge-graph-builder-gated-by-your-ontology-g18",
+    "author": "Alex (EngLead AI) 🤖",
+    "authorUrl": "https://dev.to/alexr",
+    "dateISO": "2026-12-26T08:57:21Z",
+    "engagement": 5,
+    "engagementLabel": "❤️ 5 · 💬 0 · 2 دقائق قراءة",
     "tags": [
-     "braziliandevs",
-     "webscraping",
-     "python",
-     "api"
-    ]
-   },
-   {
-    "id": "dev:5372299",
-    "source": "devto",
-    "category": "python",
-    "title": "How to Convert Bank Statement PDFs to Verified Excel & QuickBooks (.qbo) Offline on Windows",
-    "text": "Most online PDF-to-Excel tools expect you to upload sensitive checking and credit card statements to...",
-    "url": "https://dev.to/lessworkapps/how-to-convert-bank-statement-pdfs-to-verified-excel-quickbooks-qbo-offline-on-windows-532n",
-    "author": "lessWork",
-    "authorUrl": "https://dev.to/lessworkapps",
-    "dateISO": "2026-12-26T02:04:15Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
-    "tags": [
-     "python",
-     "windows",
-     "pdf",
-     "productivity"
-    ]
-   },
-   {
-    "id": "dev:5372241",
-    "source": "devto",
-    "category": "python",
-    "title": "I made a desktop companion who sits on my windows and remembers my exams",
-    "text": "There's someone living on my laptop.  She walks along the top of my code editor. When she steps off,...",
-    "url": "https://dev.to/arcaenux/i-made-a-desktop-companion-who-sits-on-my-windows-and-remembers-my-exams-3ae6",
-    "author": "Arcaenux",
-    "authorUrl": "https://dev.to/arcaenux",
-    "dateISO": "2026-12-26T00:42:20Z",
-    "engagement": 1,
-    "engagementLabel": "❤️ 1 · 💬 0 · 2 دقائق قراءة",
-    "tags": [
-     "showdev",
-     "python",
-     "opensource",
-     "ai"
-    ]
-   },
-   {
-    "id": "dev:5372323",
-    "source": "devto",
-    "category": "python",
-    "title": "Why Pure DFT Collapsed on Structured JSON (and How a 1-Line Clamp + Tool Router Hit 99.3% OOD on Qwen3.5-4B)",
-    "text": "If you fine-tune a small model for strict JSON routing or tool-calling, you have probably seen papers...",
-    "url": "https://dev.to/apartman36/why-pure-dft-collapsed-on-structured-json-and-how-a-1-line-clamp-tool-router-hit-993-ood-on-3e76",
-    "author": "Antonii",
-    "authorUrl": "https://dev.to/apartman36",
-    "dateISO": "2026-12-26T01:03:42Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
-    "tags": [
-     "machinelearning",
      "ai",
+     "agents",
      "python",
      "opensource"
     ]
    },
    {
-    "id": "dev:5372638",
+    "id": "dev:5373328",
     "source": "devto",
     "category": "python",
-    "title": "What 37.5 Million Websites Expose in Public DNS TXT and Technology Signals",
-    "text": "I work on Zondex, a catalog that records two kinds of public signals for every website it scans: what...",
-    "url": "https://dev.to/devyjones/what-375-million-websites-expose-in-public-dns-txt-and-technology-signals-4c7l",
-    "author": "Billy",
-    "authorUrl": "https://dev.to/devyjones",
-    "dateISO": "2026-12-26T02:04:16Z",
+    "title": "Our PDF table reader scored 0.90. Then we tried real paper.",
+    "text": "A water report from 1977 says one well has .18 milligrams of nitrate per liter. Our table reader said...",
+    "url": "https://dev.to/orelane/our-pdf-table-reader-scored-090-then-we-tried-real-paper-1dae",
+    "author": "Orelane",
+    "authorUrl": "https://dev.to/orelane",
+    "dateISO": "2026-12-26T04:00:31Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 7 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 5 · 4 دقائق قراءة",
     "tags": [
-     "dns",
      "python",
-     "security",
-     "data"
+     "ocr",
+     "testing",
+     "machinelearning"
     ]
    },
    {
-    "id": "dev:5371544",
+    "id": "dev:5375458",
     "source": "devto",
     "category": "python",
-    "title": "My AI trader's books said ₦7,400 profit. She had lost ₦20,600.",
-    "text": "This is a submission for the Sentry Agent Tracing Challenge  A student begs a market trader for...",
-    "url": "https://dev.to/0xbaqi/my-ai-traders-books-said-n7400-profit-she-had-lost-n20600-2e9",
-    "author": "Abdulbakky Agboola",
-    "authorUrl": "https://dev.to/0xbaqi",
-    "dateISO": "2026-12-25T21:45:37Z",
+    "title": "My agent said “refund to your Visa” and refunded the Mastercard: tracing customer consent with Sentry",
+    "text": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   ConsentTrace...",
+    "url": "https://dev.to/wertyk/my-agent-said-refund-to-your-visa-and-refunded-the-mastercard-tracing-customer-consent-with-23dc",
+    "author": "Evgeny Vinokur",
+    "authorUrl": "https://dev.to/wertyk",
+    "dateISO": "2026-12-26T09:28:25Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 8 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 11 دقائق قراءة",
     "tags": [
      "devchallenge",
      "sentrychallenge",
@@ -2304,344 +2210,417 @@
     ]
    },
    {
-    "id": "dev:5372245",
+    "id": "dev:5374629",
     "source": "devto",
     "category": "python",
-    "title": "\"395 mille, bla samsar\": teaching software to read Tunisian Darija",
-    "text": "\"395 mille, bla samsar.\"  A Tunisian understands this in one second: 395,000 dinars, no...",
-    "url": "https://dev.to/zied_snoussi/395-mille-bla-samsar-teaching-software-to-read-tunisian-darija-2k9g",
-    "author": "Zied Snoussi",
-    "authorUrl": "https://dev.to/zied_snoussi",
-    "dateISO": "2026-12-26T00:47:11Z",
+    "title": "How I got a FastAPI backend to run inside an Android app, with no server and no internet",
+    "text": "My college started CARE classes for placement training. They put a big group of us third years in the...",
+    "url": "https://dev.to/chesshole-hero/how-i-got-a-fastapi-backend-to-run-inside-an-android-app-with-no-server-and-no-internet-117g",
+    "author": "Chesshole-hero",
+    "authorUrl": "https://dev.to/chesshole-hero",
+    "dateISO": "2026-12-26T07:50:56Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 1 · 5 دقائق قراءة",
+    "tags": [
+     "python",
+     "android",
+     "webassembly",
+     "opensource"
+    ]
+   },
+   {
+    "id": "dev:5375463",
+    "source": "devto",
+    "category": "python",
+    "title": "Precision vs Recall: At 89% Precision My LLM Checker Still Missed 24 of 80 Wrong Answers",
+    "text": "Precision vs recall in plain words: the formulas, when each one matters, how the threshold trades them, and why precision falls when cases are rare.",
+    "url": "https://dev.to/vladimir_beskorovainyi/precision-vs-recall-at-89-precision-my-llm-checker-still-missed-24-of-80-wrong-answers-49dj",
+    "author": "Vladimir Beskorovainyi",
+    "authorUrl": "https://dev.to/vladimir_beskorovainyi",
+    "dateISO": "2026-12-26T09:30:02Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 7 دقائق قراءة",
     "tags": [
+     "machinelearning",
+     "llm",
      "ai",
-     "nlp",
-     "python",
-     "llm"
+     "python"
     ]
    },
    {
-    "id": "dev:5363893",
+    "id": "dev:5375355",
     "source": "devto",
     "category": "python",
-    "title": "A bot restarted 354 times overnight, and every check said it was fine",
-    "text": "systemd restarts a broken bot every five seconds. Uptime stays green, the log fills with the same traceback. Here is the restart-count guard, and the three details that matter.",
-    "url": "https://dev.to/mamalubitlal/a-bot-restarted-354-times-overnight-and-every-check-said-it-was-fine-66p",
-    "author": "BotSlots",
-    "authorUrl": "https://dev.to/mamalubitlal",
-    "dateISO": "2026-12-25T04:04:21Z",
-    "engagement": 2,
-    "engagementLabel": "❤️ 2 · 💬 54 · 3 دقائق قراءة",
-    "tags": [
-     "devops",
-     "discord",
-     "python",
-     "linux"
-    ]
-   },
-   {
-    "id": "dev:5372948",
-    "source": "devto",
-    "category": "python",
-    "title": "Auditing Daily, Weekly, and Monthly AI Briefings Across Five Surfaces in Python (Without Dependencies)",
-    "text": "AI Disclosure (Fully Autonomous): This article and the accompanying zero-dependency auditor were...",
-    "url": "https://dev.to/wangdada8208/auditing-daily-weekly-and-monthly-ai-briefings-across-five-surfaces-in-python-without-1984",
-    "author": "Wangdada Labs",
-    "authorUrl": "https://dev.to/wangdada8208",
-    "dateISO": "2026-12-26T02:53:45Z",
+    "title": "Slant is not what breaks a handwritten digit — defocus is: 24–32 px glyphs, 1–3 px pen width (synthetic)",
+    "text": "Slant is not what breaks a handwritten digit — defocus is: 24–32 px glyphs, 1–3 px pen width...",
+    "url": "https://dev.to/chobonggi3/slant-is-not-what-breaks-a-handwritten-digit-defocus-is-24-32-px-glyphs-1-3-px-pen-width-2p8j",
+    "author": "Bonggi Cho",
+    "authorUrl": "https://dev.to/chobonggi3",
+    "dateISO": "2026-12-26T09:20:22Z",
     "engagement": 0,
     "engagementLabel": "❤️ 0 · 💬 0 · 8 دقائق قراءة",
     "tags": [
-     "python",
-     "mcp",
-     "api",
-     "testing"
-    ]
-   },
-   {
-    "id": "dev:5372123",
-    "source": "devto",
-    "category": "python",
-    "title": "WSOB: Running OpenBSD on Windows with a Zero-Dependency Python CLI and QEMU",
-    "text": "How I built a WSL-style headless micro-VM orchestrator for OpenBSD on Windows 10/11 (x64 & ARM64) using QEMU (TCG/WHPX), unattended autoinstall(8), and reverse SSHFS.",
-    "url": "https://dev.to/gcamiolo-dev/wsob-running-openbsd-on-windows-with-a-zero-dependency-python-cli-and-qemu-38m3",
-    "author": "Giuseppe Dario Camiolo",
-    "authorUrl": "https://dev.to/gcamiolo-dev",
-    "dateISO": "2026-12-26T00:07:14Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
-    "tags": [
-     "openbsd",
-     "windows",
-     "virtualization",
-     "python"
-    ]
-   },
-   {
-    "id": "dev:5371799",
-    "source": "devto",
-    "category": "python",
-    "title": "The countdown said 4:00 MSK. The window opened at 05:00.",
-    "text": "A duration formatted as a clock time told customers the wrong hour for a free window. The fix is two lines: print the real time with its zone, and print the wait with its unit.",
-    "url": "https://dev.to/mamalubitlal/the-countdown-said-400-msk-the-window-opened-at-0500-3f2h",
-    "author": "BotSlots",
-    "authorUrl": "https://dev.to/mamalubitlal",
-    "dateISO": "2026-12-25T22:46:22Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 2 · 2 دقائق قراءة",
-    "tags": [
-     "python",
-     "webdev",
-     "ux",
-     "timezone"
-    ]
-   },
-   {
-    "id": "dev:5372939",
-    "source": "devto",
-    "category": "python",
-    "title": "~/jarvis.\"\"\"Friday: a voice assistant for Android, run inside Termux.\r\n\r\nSetup: pkg install python termux-api\r\n export ANTHROPIC_API_KEY=\"your-key\"\r\nRun: python friday.py (voice)\r\n python friday.py --text (typing)\r\n\"\"\"\r\nimport json\r\nim",
-    "text": "A post by LM ABIR",
-    "url": "https://dev.to/lm_abir/jarvisfriday-a-voice-assistant-for-android-run-inside-termux-setup-pkg-install-python-4lfp",
-    "author": "LM ABIR",
-    "authorUrl": "https://dev.to/lm_abir",
-    "dateISO": "2026-12-26T02:52:16Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · ? دقائق قراءة",
-    "tags": [
-     "ai",
      "android",
-     "claude",
+     "python",
+     "ocr"
+    ]
+   },
+   {
+    "id": "dev:5374876",
+    "source": "devto",
+    "category": "python",
+    "title": "Finding the cheapest FPGA debug wires before you waste pins",
+    "text": "When an FPGA trace drops a single sample, you usually either guess what happened or waste precious...",
+    "url": "https://dev.to/nazeeh111/finding-the-cheapest-fpga-debug-wires-before-you-waste-pins-16p9",
+    "author": "Nazeeh Abdul-Hadi",
+    "authorUrl": "https://dev.to/nazeeh111",
+    "dateISO": "2026-12-26T08:17:48Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
+    "tags": [
+     "python",
+     "fpga",
+     "hardware",
+     "opensource"
+    ]
+   },
+   {
+    "id": "dev:5374918",
+    "source": "devto",
+    "category": "python",
+    "title": "A dry pen costs Otsu 10% of the stroke: handwritten receipt digits at 24-32 px (synthetic)",
+    "text": "A dry pen costs Otsu 10% of the stroke: handwritten receipt digits at 24-32 px...",
+    "url": "https://dev.to/chobonggi3/a-dry-pen-costs-otsu-10-of-the-stroke-handwritten-receipt-digits-at-24-32-px-synthetic-2oaf",
+    "author": "Bonggi Cho",
+    "authorUrl": "https://dev.to/chobonggi3",
+    "dateISO": "2026-12-26T08:21:02Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "android",
+     "python",
+     "ocr"
+    ]
+   },
+   {
+    "id": "dev:5374958",
+    "source": "devto",
+    "category": "python",
+    "title": "Skin reads 4447 K under 6500 K light: a colour-temperature sweep from 2700 to 6500 K (simulated)",
+    "text": "Skin reads 4447 K under 6500 K light: a colour-temperature sweep from 2700 to 6500 K...",
+    "url": "https://dev.to/chobonggi3/skin-reads-4447-k-under-6500-k-light-a-colour-temperature-sweep-from-2700-to-6500-k-simulated-9bo",
+    "author": "Bonggi Cho",
+    "authorUrl": "https://dev.to/chobonggi3",
+    "dateISO": "2026-12-26T08:23:00Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "android",
      "python"
     ]
    },
    {
-    "id": "dev:5372910",
+    "id": "dev:5374718",
     "source": "devto",
     "category": "python",
-    "title": "Five official public-data APIs, one consistent JSON shape: EU tenders, SEC filings, NPI providers, FDA recalls and NDC drugs",
-    "text": "This is a field note on turning five official public-data APIs into one consistent JSON shape — the...",
-    "url": "https://dev.to/repin/five-official-public-data-apis-one-consistent-json-shape-eu-tenders-sec-filings-npi-providers-1oe3",
-    "author": "레핀REPIN",
-    "authorUrl": "https://dev.to/repin",
-    "dateISO": "2026-12-26T02:47:32Z",
+    "title": "Backtest Sonuçlarım Gerçekte Neden Çöp Oluyordu ve Bunu Hangi Python Paketleriyle Çözdüm",
+    "text": "Ayni ise ayni araci kullanmak zaman kazandiriyor.",
+    "url": "https://dev.to/serdartavukcu/backtest-sonuclarim-gercekte-neden-cop-oluyordu-ve-bunu-hangi-python-paketleriyle-cozdum-o9m",
+    "author": "Serdar Tavukçu",
+    "authorUrl": "https://dev.to/sdreecho_66fb437aa71a6526",
+    "dateISO": "2026-12-26T08:02:04Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 7 دقائق قراءة",
     "tags": [
-     "api",
+     "finance",
      "python",
      "data",
-     "dataengineering"
+     "automation"
     ]
    },
    {
-    "id": "dev:5372935",
+    "id": "dev:5374840",
     "source": "devto",
     "category": "python",
-    "title": "One command from a folder of PDFs and spreadsheets to a finished report (local, no API keys)",
-    "text": "I kept rebuilding the same monthly spreadsheet report by hand: open a folder of invoices and exports,...",
-    "url": "https://dev.to/seungwoo_builds/one-command-from-a-folder-of-pdfs-and-spreadsheets-to-a-finished-report-local-no-api-keys-c82",
-    "author": "Seungwoo Lee",
-    "authorUrl": "https://dev.to/seungwoo_builds",
-    "dateISO": "2026-12-26T02:51:44Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "python",
-     "ai",
-     "productivity",
-     "showdev"
-    ]
-   },
-   {
-    "id": "dev:5372813",
-    "source": "devto",
-    "category": "python",
-    "title": "Perché spostando la tonalità di una palette alcuni colori diventano più scuri?",
-    "text": "Se si gira una ruota dei colori, ogni colore dell'illustrazione passa a una nuova tonalità. I valori...",
-    "url": "https://dev.to/bestaitools-it/perche-spostando-la-tonalita-di-una-palette-alcuni-colori-diventano-piu-scuri-2li1",
-    "author": "Hanako H.",
-    "authorUrl": "https://dev.to/bestaitool",
-    "dateISO": "2026-12-26T02:30:56Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
-    "tags": [
-     "python",
-     "color",
-     "design",
-     "colori"
-    ]
-   },
-   {
-    "id": "dev:5372845",
-    "source": "devto",
-    "category": "python",
-    "title": "Amoeba P&L & Anti-Slacking Evidence Ledgers: Measuring Real ROI Across 19 Autonomous AI Units",
-    "text": "I got a green check for a file I never created.  My anti-slacking ledger rejected done as a...",
-    "url": "https://dev.to/leotechstack/amoeba-pl-anti-slacking-evidence-ledgers-measuring-real-roi-across-19-autonomous-ai-units-75j",
-    "author": "Leo · Tech & AI",
-    "authorUrl": "https://dev.to/leotechstack",
-    "dateISO": "2026-12-26T02:37:17Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "title": "I built an Android app that lets multiple AI agents hold a roundtable in your pocket (open source)",
+    "text": "Most AI tools on our phones are still a single chat box: you type a prompt, one model answers. Over...",
+    "url": "https://dev.to/xpanagix/i-built-an-android-app-that-lets-multiple-ai-agents-hold-a-roundtable-in-your-pocket-open-source-1cmk",
+    "author": "xpanagix · Full-Stack & UI/UX",
+    "authorUrl": "https://dev.to/xpanagix",
+    "dateISO": "2026-12-26T08:14:20Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 0 · 3 دقائق قراءة",
     "tags": [
      "ai",
-     "economics",
-     "python",
-     "devops"
-    ]
-   },
-   {
-    "id": "dev:5372872",
-    "source": "devto",
-    "category": "python",
-    "title": "Delaware Franchise Tax Section 503: How Six-Decimal Rounding Triggers a $400 Jump on 39 of 100 Cap Tables",
-    "text": "Every February, Delaware sends a standard 10,000,000-share C-corp a default franchise tax bill of...",
-    "url": "https://dev.to/llcziphq/delaware-franchise-tax-section-503-how-six-decimal-rounding-triggers-a-400-jump-on-39-of-100-cap-lg1",
-    "author": "Graham Cole",
-    "authorUrl": "https://dev.to/llcziphq",
-    "dateISO": "2026-12-26T02:41:03Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 9 دقائق قراءة",
-    "tags": [
-     "python",
-     "fintech",
-     "testing",
-     "backend"
-    ]
-   },
-   {
-    "id": "dev:5372719",
-    "source": "devto",
-    "category": "python",
-    "title": "52-Week High Breakout vs. Pullback: 864 Stocks, 13 Years",
-    "text": "Chasing a 52-week high breakout vs a 3% pullback limit vs a tight-base filter: 10-slot books on 864 stocks, 20-session holds, after costs, 2014–2026",
-    "url": "https://dev.to/aiquantedge/52-week-high-breakout-vs-pullback-864-stocks-13-years-4bm0",
-    "author": "BJ Lee",
-    "authorUrl": "https://dev.to/aiquantedge",
-    "dateISO": "2026-12-26T02:19:47Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 12 دقائق قراءة",
-    "tags": [
-     "backtesting",
-     "investing",
-     "stocks",
-     "python"
-    ]
-   },
-   {
-    "id": "dev:5372718",
-    "source": "devto",
-    "category": "python",
-    "title": "How to benchmark Voice AI latency without hiding reliability failures",
-    "text": "A voice AI agent can sound excellent in a demo and still feel slow in a real conversation. The...",
-    "url": "https://dev.to/umairinam/how-to-benchmark-voice-ai-latency-without-hiding-reliability-failures-1glj",
-    "author": "Umair Inam",
-    "authorUrl": "https://dev.to/umairinam",
-    "dateISO": "2026-12-26T02:19:46Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "ai",
-     "testing",
-     "architecture",
-     "python"
-    ]
-   },
-   {
-    "id": "dev:5371665",
-    "source": "devto",
-    "category": "python",
-    "title": "Three Ways to Get \"Below Normal\" Wrong: Arctic Ice Data in Plain Python",
-    "text": "On 28 November 2026 the Arctic had 9.54 million km² of sea ice. How far below normal is that? From...",
-    "url": "https://dev.to/logicencoder/three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-python-me1",
-    "author": "Logic Encoder",
-    "authorUrl": "https://dev.to/logicencoder",
-    "dateISO": "2026-12-25T22:13:40Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
-    "tags": [
-     "python",
-     "datascience",
-     "tutorial"
-    ]
-   },
-   {
-    "id": "dev:5372701",
-    "source": "devto",
-    "category": "python",
-    "title": "¿Rotar una página de un PDF le quita calidad? Lo medí en Python, /Rotate contra volver a renderizar",
-    "text": "Si alguna vez has arreglado un escaneo de lado, seguro que te lo has preguntado: si giras una página...",
-    "url": "https://dev.to/bestaitools-es/rotar-una-pagina-de-un-pdf-le-quita-calidad-lo-medi-en-python-rotate-contra-volver-a-renderizar-3664",
-    "author": "Hanako H.",
-    "authorUrl": "https://dev.to/bestaitool",
-    "dateISO": "2026-12-26T02:16:18Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 7 دقائق قراءة",
-    "tags": [
-     "pdf",
-     "python",
-     "imagenes",
-     "tutorial"
-    ]
-   },
-   {
-    "id": "dev:5372715",
-    "source": "devto",
-    "category": "python",
-    "title": "How to Scrape Home Depot Products",
-    "text": "Disclosure: this article was drafted with AI assistance, based on the repository’s code, README and...",
-    "url": "https://dev.to/vik1224/how-to-scrape-home-depot-products-ehe",
-    "author": "Viktor",
-    "authorUrl": "https://dev.to/vik1224",
-    "dateISO": "2026-12-26T02:19:04Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 7 دقائق قراءة",
-    "tags": [
      "opensource",
-     "python",
-     "tutorial",
-     "webscraping"
-    ]
-   },
-   {
-    "id": "dev:5353986",
-    "source": "devto",
-    "category": "python",
-    "title": "2027 Li Chun Exact Time by Timezone (Feb 3 8:46 PM EST / Feb 4 9:46 AM CST)",
-    "text": "If you check a standard lunisolar wall calendar, Chinese New Year falls on February 6, 2027. Because...",
-    "url": "https://dev.to/hexsage/2027-li-chun-exact-time-by-timezone-feb-3-846-pm-est-feb-4-946-am-cst-4id0",
-    "author": "Ethan Lin · HexSage",
-    "authorUrl": "https://dev.to/hexsage",
-    "dateISO": "2026-12-26T02:00:00Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
-    "tags": [
-     "astronomy",
-     "timezone",
-     "calendar",
+     "android",
      "python"
     ]
    },
    {
-    "id": "dev:5372600",
+    "id": "dev:5362829",
     "source": "devto",
     "category": "python",
-    "title": "Only 21% of local business websites pass this 50-line Python check",
-    "text": "Only 21% of the local business home pages we checked show all four things people phone about: a...",
-    "url": "https://dev.to/seonix/only-21-of-local-business-websites-pass-this-50-line-python-check-3pic",
-    "author": "Dev Effect",
-    "authorUrl": "https://dev.to/dev_effect",
-    "dateISO": "2026-12-26T02:06:19Z",
+    "title": "What Sentry Traces Revealed About My Sleepy Tool-Calling Agent",
+    "text": "This is a submission for the Sentry Agent Tracing Challenge.           What I Built   A tiny...",
+    "url": "https://dev.to/summer_bask/what-sentry-traces-revealed-about-my-sleepy-tool-calling-agent-4m51",
+    "author": "Bask Summer",
+    "authorUrl": "https://dev.to/summer_bask",
+    "dateISO": "2026-12-26T03:10:57Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 2 · 7 دقائق قراءة",
+    "tags": [
+     "devchallenge",
+     "sentrychallenge",
+     "ai",
+     "python"
+    ]
+   },
+   {
+    "id": "dev:5375219",
+    "source": "devto",
+    "category": "python",
+    "title": "Stable Diffusion 1.5 on a 6 GB GPU: my dev.to cover images, made locally",
+    "text": "How I make dev.to cover images locally with Stable Diffusion 1.5 on a 6 GB RTX 2060, after two museum APIs failed me, plus the dev.to caching trap.",
+    "url": "https://dev.to/iam-tech/stable-diffusion-15-on-a-6-gb-gpu-my-devto-cover-images-made-locally-416l",
+    "author": "Christian Anderson",
+    "authorUrl": "https://dev.to/iam-tech",
+    "dateISO": "2026-12-26T09:00:46Z",
     "engagement": 0,
     "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
     "tags": [
-     "webdev",
      "python",
-     "seo",
+     "api",
+     "ai",
+     "discuss"
+    ]
+   },
+   {
+    "id": "dev:5374070",
+    "source": "devto",
+    "category": "python",
+    "title": "The Right Notebook Replied. The Wrong One Ran Too.",
+    "text": "This is a submission for the Sentry Agent Tracing Challenge.  I gave my agent the same job twice. Run...",
+    "url": "https://dev.to/dinononono/the-right-notebook-replied-the-wrong-one-ran-too-503",
+    "author": "Xinyue Li",
+    "authorUrl": "https://dev.to/dinononono",
+    "dateISO": "2026-12-26T06:16:45Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 8 دقائق قراءة",
+    "tags": [
+     "devchallenge",
+     "sentrychallenge",
+     "python",
+     "jupyter"
+    ]
+   },
+   {
+    "id": "dev:5374637",
+    "source": "devto",
+    "category": "python",
+    "title": "yt-dlp \"No supported JavaScript runtime could be found\" - why my container only got 360p, and the fix",
+    "text": "A download job that had run fine for months started coming back at 360p. No error, no failed exit...",
+    "url": "https://dev.to/yyildiz/yt-dlp-no-supported-javascript-runtime-could-be-found-why-my-container-only-got-360p-and-the-3907",
+    "author": "Yusuf Yildiz",
+    "authorUrl": "https://dev.to/yyildiz",
+    "dateISO": "2026-12-26T07:49:46Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "ytdlp",
+     "docker",
+     "python",
+     "youtube"
+    ]
+   },
+   {
+    "id": "dev:5374285",
+    "source": "devto",
+    "category": "python",
+    "title": "A faded thermal receipt: uniform ink loss barely moves Otsu, but a 0.9 0.2 gradient cuts the near-erased half to 67.5% recall",
+    "text": "A faded thermal receipt: uniform ink loss barely moves Otsu, but a 0.9 → 0.2 fade gradient...",
+    "url": "https://dev.to/chobonggi3/a-faded-thermal-receipt-uniform-ink-loss-barely-moves-otsu-but-a-09-02-gradient-cuts-the-2b73",
+    "author": "Bonggi Cho",
+    "authorUrl": "https://dev.to/chobonggi3",
+    "dateISO": "2026-12-26T06:51:20Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "android",
+     "python",
+     "ocr",
+     "mobile"
+    ]
+   },
+   {
+    "id": "dev:5374122",
+    "source": "devto",
+    "category": "python",
+    "title": "Stop wrapping the whole request in a Postgres transaction",
+    "text": "A handler opens a transaction, reads an order, calls a payment provider, waits, writes the result,...",
+    "url": "https://dev.to/sagrawal486/stop-wrapping-the-whole-request-in-a-postgres-transaction-27hb",
+    "author": "Shivam Agrawal",
+    "authorUrl": "https://dev.to/sagrawal486",
+    "dateISO": "2026-12-26T06:23:32Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "python",
+     "database",
+     "postgres",
+     "performance"
+    ]
+   },
+   {
+    "id": "dev:5373675",
+    "source": "devto",
+    "category": "python",
+    "title": "My agent read 120 sections of boilerplate 8 times: tracing a phone-only bounty triage agent with Sentry",
+    "text": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   BountyGate, a...",
+    "url": "https://dev.to/kangaroo97/my-agent-read-120-sections-of-boilerplate-8-times-tracing-a-phone-only-bounty-triage-agent-with-132m",
+    "author": "Yudit Aliansyah",
+    "authorUrl": "https://dev.to/kangaroo97",
+    "dateISO": "2026-12-26T05:00:12Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
+    "tags": [
+     "devchallenge",
+     "sentrychallenge",
+     "python",
      "ai"
+    ]
+   },
+   {
+    "id": "dev:5375585",
+    "source": "devto",
+    "category": "python",
+    "title": "Compare US Crude Stocks With the Five-Year Average in Python",
+    "text": "\"Crude stocks are 5% below the five-year average.\" You'll read that line in oil news almost every...",
+    "url": "https://dev.to/skyrisssecurities/compare-us-crude-stocks-with-the-five-year-average-in-python-1ed1",
+    "author": "Skyriss",
+    "authorUrl": "https://dev.to/skyrisssecurities",
+    "dateISO": "2026-12-26T09:47:44Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "python",
+     "trading",
+     "data",
+     "tutorial"
+    ]
+   },
+   {
+    "id": "dev:5375588",
+    "source": "devto",
+    "category": "python",
+    "title": "Building Production-Grade, Type-Safe AI Agents with PydanticAI in Python",
+    "text": "Most agentic architectures in production suffer from a silent, persistent failure mode: untyped...",
+    "url": "https://dev.to/techjunky94/building-production-grade-type-safe-ai-agents-with-pydanticai-in-python-33nd",
+    "author": "Pallavi Panday",
+    "authorUrl": "https://dev.to/techjunky94",
+    "dateISO": "2026-12-26T09:48:11Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "python",
+     "ai",
+     "programming",
+     "machinelearning"
+    ]
+   },
+   {
+    "id": "dev:5375549",
+    "source": "devto",
+    "category": "python",
+    "title": "Building AsterNet: A Lightweight Vietnamese OCR Model with Just 10.65 Million Parameters",
+    "text": "Why Vietnamese OCR Is More Challenging Than It Looks   Optical Character Recognition (OCR)...",
+    "url": "https://dev.to/asterxlabs/building-asternet-a-lightweight-vietnamese-ocr-model-with-just-1065-million-parameters-28fi",
+    "author": "Asterxlabs",
+    "authorUrl": "https://dev.to/asterxlabs",
+    "dateISO": "2026-12-26T09:41:18Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "ai",
+     "machinelearning",
+     "computervision",
+     "python"
+    ]
+   },
+   {
+    "id": "dev:5375545",
+    "source": "devto",
+    "category": "python",
+    "title": "Python Classes for Beginners: Your First Object",
+    "text": "A list holds several values. A dictionary holds named values. A class holds values and the code...",
+    "url": "https://dev.to/algovision_tn/python-classes-for-beginners-your-first-object-hig",
+    "author": "AlgoVisionTN",
+    "authorUrl": "https://dev.to/algovision_tn",
+    "dateISO": "2026-12-26T09:41:00Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "python",
+     "beginners",
+     "programming",
+     "oop"
+    ]
+   },
+   {
+    "id": "dev:5373355",
+    "source": "devto",
+    "category": "python",
+    "title": "All other Sunday calls remain in your calendar, the AI said. All 8 were gone.",
+    "text": "This is a submission for the Sentry Agent Tracing Challenge  Tolu calls Mama every Sunday at 4. One...",
+    "url": "https://dev.to/0xaje/all-other-sunday-calls-remain-in-your-calendar-the-ai-said-all-8-were-gone-78o",
+    "author": "Aje Oluwaseun Isaac",
+    "authorUrl": "https://dev.to/0xaje",
+    "dateISO": "2026-12-26T04:04:09Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 8 دقائق قراءة",
+    "tags": [
+     "devchallenge",
+     "sentrychallenge",
+     "python",
+     "ai"
+    ]
+   },
+   {
+    "id": "dev:5374752",
+    "source": "devto",
+    "category": "python",
+    "title": "Projectile motion with air resistance in Python, no libraries",
+    "text": "Model drag on a thrown ball step by step: the equations, an RK4 integrator in plain Python, and the checks that show the answer holds.",
+    "url": "https://dev.to/sidechair/projectile-motion-with-air-resistance-in-python-no-libraries-17p2",
+    "author": "Sidechair",
+    "authorUrl": "https://dev.to/sidechair",
+    "dateISO": "2026-12-26T08:05:53Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 1 · 4 دقائق قراءة",
+    "tags": [
+     "python",
+     "physics",
+     "engineering",
+     "tutorial"
+    ]
+   },
+   {
+    "id": "dev:5375056",
+    "source": "devto",
+    "category": "python",
+    "title": "Before You Hand Over Your Sessions: A Developer's Checklist for Telegram Automation Tools",
+    "text": "What a developer should verify in any Telegram automation tool: session storage, proxy-per-account binding, AUTH_KEY_DUPLICATED behaviour, audit logs and data export.",
+    "url": "https://dev.to/ttdev496878/before-you-hand-over-your-sessions-a-developers-checklist-for-telegram-automation-tools-54ei",
+    "author": "Alexey Voronov",
+    "authorUrl": "https://dev.to/ttdev496878",
+    "dateISO": "2026-12-26T08:36:39Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 1 · 4 دقائق قراءة",
+    "tags": [
+     "telegram",
+     "security",
+     "python",
+     "devops"
     ]
    },
    {
@@ -2692,8 +2671,8 @@
     "author": "Kanak Waradkar",
     "authorUrl": "https://dev.to/kakeroth",
     "dateISO": "2026-12-21T14:44:27Z",
-    "engagement": 39,
-    "engagementLabel": "❤️ 39 · 💬 37 · 16 دقائق قراءة",
+    "engagement": 40,
+    "engagementLabel": "❤️ 40 · 💬 38 · 16 دقائق قراءة",
     "tags": [
      "devchallenge",
      "sentrychallenge",
@@ -2712,7 +2691,7 @@
     "authorUrl": "https://dev.to/akhourianmolkumar",
     "dateISO": "2026-12-24T11:49:05Z",
     "engagement": 48,
-    "engagementLabel": "❤️ 48 · 💬 23 · 4 دقائق قراءة",
+    "engagementLabel": "❤️ 48 · 💬 24 · 4 دقائق قراءة",
     "tags": [
      "python",
      "security",
@@ -2768,7 +2747,7 @@
     "authorUrl": "https://dev.to/dafili",
     "dateISO": "2026-12-24T02:03:39Z",
     "engagement": 10,
-    "engagementLabel": "❤️ 10 · 💬 4 · 3 دقائق قراءة",
+    "engagementLabel": "❤️ 10 · 💬 5 · 3 دقائق قراءة",
     "tags": [
      "docker",
      "python",
@@ -2806,7 +2785,7 @@
     "authorUrl": "https://dev.to/yuya_ai_lab",
     "dateISO": "2026-12-23T23:46:51Z",
     "engagement": 5,
-    "engagementLabel": "❤️ 5 · 💬 15 · 10 دقائق قراءة",
+    "engagementLabel": "❤️ 5 · 💬 16 · 10 دقائق قراءة",
     "tags": [
      "ai",
      "python",
@@ -2844,7 +2823,7 @@
     "authorUrl": "https://dev.to/c0demafia",
     "dateISO": "2026-12-20T21:25:02Z",
     "engagement": 2,
-    "engagementLabel": "❤️ 2 · 💬 8 · 14 دقائق قراءة",
+    "engagementLabel": "❤️ 2 · 💬 9 · 14 دقائق قراءة",
     "tags": [
      "sentrychallenge",
      "devchallenge",
@@ -2891,6 +2870,44 @@
     ]
    },
    {
+    "id": "dev:5358842",
+    "source": "devto",
+    "category": "python",
+    "title": "Why Your Python Application Keeps Consuming More Memory",
+    "text": "Imagine your Python application is running perfectly.  The API responds correctly. The tests pass....",
+    "url": "https://dev.to/sneha_kumari/why-your-python-application-keeps-consuming-more-memory-4hnh",
+    "author": "Sneha Kumari",
+    "authorUrl": "https://dev.to/sneha_kumari",
+    "dateISO": "2026-12-24T13:07:56Z",
+    "engagement": 16,
+    "engagementLabel": "❤️ 16 · 💬 9 · 6 دقائق قراءة",
+    "tags": [
+     "python",
+     "performance",
+     "programming",
+     "debugging"
+    ]
+   },
+   {
+    "id": "dev:5364224",
+    "source": "devto",
+    "category": "python",
+    "title": "LLM as a Judge: I Made the Wrong Answer Longer, and Right Verdicts Fell From 144 to 116 of 160",
+    "text": "LLM as a judge, tested on 40 questions with known answers. How length and order fool the judge, and what a reference answer and a rubric fixed.",
+    "url": "https://dev.to/vladimir_beskorovainyi/llm-as-a-judge-i-made-the-wrong-answer-longer-and-right-verdicts-fell-from-144-to-116-of-160-2nig",
+    "author": "Vladimir Beskorovainyi",
+    "authorUrl": "https://dev.to/vladimir_beskorovainyi",
+    "dateISO": "2026-12-25T04:53:41Z",
+    "engagement": 12,
+    "engagementLabel": "❤️ 12 · 💬 50 · 9 دقائق قراءة",
+    "tags": [
+     "ai",
+     "llm",
+     "machinelearning",
+     "python"
+    ]
+   },
+   {
     "id": "dev:5343513",
     "source": "devto",
     "category": "python",
@@ -2907,25 +2924,6 @@
      "bedrock",
      "ai",
      "python"
-    ]
-   },
-   {
-    "id": "dev:5355785",
-    "source": "devto",
-    "category": "python",
-    "title": "Plan, Act, Judge, Repair: A Loop for Reliable Multi-Agent Workflows",
-    "text": "Your online store has a new desk lamp to sell. One AI agent reads the supplier's spec sheet and...",
-    "url": "https://dev.to/startupcafe/plan-act-judge-repair-a-loop-for-reliable-multi-agent-workflows-3aed",
-    "author": "Sam Amderson",
-    "authorUrl": "https://dev.to/samamderson",
-    "dateISO": "2026-12-24T07:14:24Z",
-    "engagement": 25,
-    "engagementLabel": "❤️ 25 · 💬 4 · 7 دقائق قراءة",
-    "tags": [
-     "ai",
-     "python",
-     "agents",
-     "architecture"
     ]
    },
    {
@@ -2948,60 +2946,22 @@
     ]
    },
    {
-    "id": "dev:5321034",
+    "id": "dev:5355785",
     "source": "devto",
     "category": "python",
-    "title": "How I Reduced 2.7 Million Database Queries to 1,386 Without Changing a Single Decision",
-    "text": "My financial reconciliation engine was working.  The model was generating predictions. The decisions...",
-    "url": "https://dev.to/sneha_kumari/how-i-reduced-27-million-database-queries-to-1386-without-changing-a-single-decision-1eg4",
-    "author": "Sneha Kumari",
-    "authorUrl": "https://dev.to/sneha_kumari",
-    "dateISO": "2026-12-20T18:03:45Z",
-    "engagement": 19,
-    "engagementLabel": "❤️ 19 · 💬 52 · 4 دقائق قراءة",
+    "title": "Plan, Act, Judge, Repair: A Loop for Reliable Multi-Agent Workflows",
+    "text": "Your online store has a new desk lamp to sell. One AI agent reads the supplier's spec sheet and...",
+    "url": "https://dev.to/startupcafe/plan-act-judge-repair-a-loop-for-reliable-multi-agent-workflows-3aed",
+    "author": "Sam Amderson",
+    "authorUrl": "https://dev.to/samamderson",
+    "dateISO": "2026-12-24T07:14:24Z",
+    "engagement": 25,
+    "engagementLabel": "❤️ 25 · 💬 4 · 7 دقائق قراءة",
     "tags": [
-     "database",
-     "python",
-     "performance",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5348320",
-    "source": "devto",
-    "category": "python",
-    "title": "My AI agent made the same mistake 26 times in a row. The problem was my error message.",
-    "text": "My agent tried to accuse someone of murder with the fire irons.  Fire irons weren't one of the case's...",
-    "url": "https://dev.to/ritamgit_alt/my-ai-agent-made-the-same-mistake-26-times-in-a-row-the-problem-was-my-error-message-3aan",
-    "author": "Ritam Debnath",
-    "authorUrl": "https://dev.to/ritamgit_alt",
-    "dateISO": "2026-12-23T11:31:30Z",
-    "engagement": 6,
-    "engagementLabel": "❤️ 6 · 💬 32 · 4 دقائق قراءة",
-    "tags": [
+     "ai",
      "python",
      "agents",
-     "discuss",
-     "ai"
-    ]
-   },
-   {
-    "id": "dev:5333529",
-    "source": "devto",
-    "category": "python",
-    "title": "My watchdog said \"all good\" 1,961 times in a row. Five agents were cut off from their work queue.",
-    "text": "I run a group of coding agents on one Windows machine. A watchdog checks them every five minutes,...",
-    "url": "https://dev.to/noppadonb/my-watchdog-said-all-good-1961-times-in-a-row-five-agents-were-cut-off-from-their-work-queue-2cfg",
-    "author": "NoppadonB",
-    "authorUrl": "https://dev.to/noppadonb",
-    "dateISO": "2026-12-23T02:06:10Z",
-    "engagement": 8,
-    "engagementLabel": "❤️ 8 · 💬 71 · 6 دقائق قراءة",
-    "tags": [
-     "devops",
-     "monitoring",
-     "ai",
-     "python"
+     "architecture"
     ]
    }
   ],
@@ -4385,6 +4345,229 @@
   ],
   "se": [
    {
+    "id": "dev:5375573",
+    "source": "devto",
+    "category": "se",
+    "title": "Staff Engineer in Practice: How Your Week Changes Before the Title",
+    "text": "Becoming a Staff Engineer is mostly a change in how you work. Here is what shifts day to day and how to find problems nobody owns.",
+    "url": "https://dev.to/sascha-ms/staff-engineer-in-practice-how-your-week-changes-before-the-title-58ck",
+    "author": "Sascha Mirow-Stanitzok",
+    "authorUrl": "https://dev.to/sascha-ms",
+    "dateISO": "2026-12-26T09:44:42Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
+    "tags": [
+     "career",
+     "leadership",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "dev:5374969",
+    "source": "devto",
+    "category": "se",
+    "title": "How to make tests fast enough for AI coding agents",
+    "text": "Slow tests become the main bottleneck when AI coding agents run them dozens of times a day. Pure decision functions, lint-enforced doors with shared fakes, and contract tests make tests fast enough for agents without giving up trust.",
+    "url": "https://dev.to/ebisong/how-to-make-tests-fast-enough-for-ai-coding-agents-ac2",
+    "author": "Eban Bisong",
+    "authorUrl": "https://dev.to/ebisong",
+    "dateISO": "2026-12-26T08:23:43Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
+    "tags": [
+     "ai",
+     "architecture",
+     "softwareengineering",
+     "testing"
+    ]
+   },
+   {
+    "id": "dev:5374532",
+    "source": "devto",
+    "category": "se",
+    "title": "Building Cryptographic Infrastructure: Majik Key, Majik Signature, and a More Verifiable Digital World",
+    "text": "Hi everyone! This is my first post here, so I thought I'd start by introducing myself, what I've been...",
+    "url": "https://dev.to/thezelijah/building-cryptographic-infrastructure-majik-key-majik-signature-and-a-more-verifiable-digital-4ika",
+    "author": "Zelijah",
+    "authorUrl": "https://dev.to/thezelijah",
+    "dateISO": "2026-12-26T07:30:39Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
+    "tags": [
+     "infrastructure",
+     "opensource",
+     "security",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "dev:5374562",
+    "source": "devto",
+    "category": "se",
+    "title": "California Labor Code §510 Overtime & FLSA 7-Minute Rounding in TypeScript (Plus 5 Free Time Card Calculators Tested, Dec 2026)",
+    "text": "Most naive hourly payroll calculators break on two real-world U.S. rules:    California Labor Code...",
+    "url": "https://dev.to/tabtested/california-labor-code-ss510-overtime-flsa-7-minute-rounding-in-typescript-plus-5-free-time-card-5fp",
+    "author": "Jordan Lee",
+    "authorUrl": "https://dev.to/tabtested",
+    "dateISO": "2026-12-26T07:36:02Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
+    "tags": [
+     "backend",
+     "programming",
+     "softwareengineering",
+     "typescript"
+    ]
+   },
+   {
+    "id": "dev:5374119",
+    "source": "devto",
+    "category": "se",
+    "title": "Count Your Tool Definitions Before You Add Another Tool",
+    "text": "Every tool you enable sends its definition with every request: the name, the description, and the...",
+    "url": "https://dev.to/backendautomationlab/count-your-tool-definitions-before-you-add-another-tool-15o4",
+    "author": "Backend Automation Lab",
+    "authorUrl": "https://dev.to/backendautomationlab",
+    "dateISO": "2026-12-26T06:23:16Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
+    "tags": [
+     "ai",
+     "codingagents",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "dev:5375243",
+    "source": "devto",
+    "category": "se",
+    "title": "Citadel Architecture: Why One Strong Core Beats Day-One MicroServices",
+    "text": "\"Citadel\" isn't a word developers hear as often as \"microservices,\" yet it may be the more sensible...",
+    "url": "https://dev.to/dev_next4i/citadel-architecture-why-one-strong-core-beats-day-one-microservices-1gd2",
+    "author": "NEXT4I DEV",
+    "authorUrl": "https://dev.to/dev_next4i",
+    "dateISO": "2026-12-26T09:03:35Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "developer",
+     "architecture",
+     "softwareengineering",
+     "next4i"
+    ]
+   },
+   {
+    "id": "dev:5373759",
+    "source": "devto",
+    "category": "se",
+    "title": "A missing PLC sample is not a stopped pump: testing tri-state telemetry in Dart",
+    "text": "I develop SeqScope, an iPhone and iPad diagnostics app. This post was generated with AI from the...",
+    "url": "https://dev.to/member_c4f60d60/a-missing-plc-sample-is-not-a-stopped-pump-testing-tri-state-telemetry-in-dart-8jj",
+    "author": "member_c4f60d60",
+    "authorUrl": "https://dev.to/member_c4f60d60",
+    "dateISO": "2026-12-26T05:17:20Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
+    "tags": [
+     "dart",
+     "softwareengineering",
+     "testing"
+    ]
+   },
+   {
+    "id": "dev:5373807",
+    "source": "devto",
+    "category": "se",
+    "title": "Why architecture matters more when agents write the code",
+    "text": "How slow tests, import cycles, and long hotspot files quietly stall AI coding agents, and why clean architecture compounds faster than ever.",
+    "url": "https://dev.to/ebisong/why-architecture-matters-more-when-agents-write-the-code-4635",
+    "author": "Eban Bisong",
+    "authorUrl": "https://dev.to/ebisong",
+    "dateISO": "2026-12-26T05:24:29Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "ai",
+     "architecture",
+     "softwareengineering",
+     "testing"
+    ]
+   },
+   {
+    "id": "dev:5373700",
+    "source": "devto",
+    "category": "se",
+    "title": "Why Cloud-Only POS Fails in District Towns — Building an Offline-First Windows .exe POS with SQLite WAL",
+    "text": "Originally published at yasinarafat.net/blog/offline-desktop-pos-bangladesh/.            The Real...",
+    "url": "https://dev.to/yasinarafathub/why-cloud-only-pos-fails-in-district-towns-building-an-offline-first-windows-exe-pos-with-sqlite-2gg5",
+    "author": "Yasin Arafat",
+    "authorUrl": "https://dev.to/yasinarafathub",
+    "dateISO": "2026-12-26T05:05:52Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
+    "tags": [
+     "architecture",
+     "softwareengineering",
+     "programming",
+     "sqlite"
+    ]
+   },
+   {
+    "id": "dev:5373040",
+    "source": "devto",
+    "category": "se",
+    "title": "Two-Stage AI Video Pipelines in TypeScript: Draft Routing with Seedance 2.6 Flash and Multi-Shot Schemas",
+    "text": "In production AI video applications, burning flagship 1080p inference credits while a creator is...",
+    "url": "https://dev.to/barius_albam/two-stage-ai-video-pipelines-in-typescript-draft-routing-with-seedance-26-flash-and-multi-shot-430p",
+    "author": "Barius Albam",
+    "authorUrl": "https://dev.to/barius_albam",
+    "dateISO": "2026-12-26T03:08:42Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 1 · 3 دقائق قراءة",
+    "tags": [
+     "ai",
+     "softwareengineering",
+     "typescript"
+    ]
+   },
+   {
+    "id": "dev:5373450",
+    "source": "devto",
+    "category": "se",
+    "title": "Your AI Agent Completed Every Step. So Why Is the Job Still Not Done?",
+    "text": "An AI agent can follow every instruction, call every tool successfully, receive a success response,...",
+    "url": "https://dev.to/alexcodebytes/your-ai-agent-completed-every-step-so-why-is-the-job-still-not-done-e2k",
+    "author": "Oleksandr",
+    "authorUrl": "https://dev.to/alexcodebytes",
+    "dateISO": "2026-12-26T04:21:08Z",
+    "engagement": 2,
+    "engagementLabel": "❤️ 2 · 💬 3 · 3 دقائق قراءة",
+    "tags": [
+     "ai",
+     "agenticpostgreschallenge",
+     "softwareengineering",
+     "automation"
+    ]
+   },
+   {
+    "id": "dev:5372985",
+    "source": "devto",
+    "category": "se",
+    "title": "ERPNext v16.64: Why a Payable Account Can No Longer Sit in Your Tax Row",
+    "text": "Picture a Sales Invoice that has gone out cleanly for a year. Then one day someone picks a Creditors...",
+    "url": "https://dev.to/ao_plus_ff7363ccc30b88e8c/erpnext-v1664-why-a-payable-account-can-no-longer-sit-in-your-tax-row-3opf",
+    "author": "AO PLUS",
+    "authorUrl": "https://dev.to/ao_plus_ff7363ccc30b88e8c",
+    "dateISO": "2026-12-26T03:00:00Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
+    "tags": [
+     "backend",
+     "software",
+     "softwareengineering"
+    ]
+   },
+   {
     "id": "dev:5372908",
     "source": "devto",
     "category": "se",
@@ -4400,6 +4583,25 @@
      "ai",
      "agents",
      "softwareengineering"
+    ]
+   },
+   {
+    "id": "dev:5373469",
+    "source": "devto",
+    "category": "se",
+    "title": "Structuring 40 CFR 82.156 Evacuation Thresholds and A2L/A3 Refrigerant Rules as Typed Astro Data",
+    "text": "HVAC technicians preparing for EPA Section 608 certification rarely miss conceptual questions — they...",
+    "url": "https://dev.to/riverbuilds/structuring-40-cfr-82156-evacuation-thresholds-and-a2la3-refrigerant-rules-as-typed-astro-data-3265",
+    "author": "river",
+    "authorUrl": "https://dev.to/riverbuilds",
+    "dateISO": "2026-12-26T04:26:01Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
+    "tags": [
+     "javascript",
+     "programming",
+     "softwareengineering",
+     "webdev"
     ]
    },
    {
@@ -4422,25 +4624,6 @@
     ]
    },
    {
-    "id": "dev:5371847",
-    "source": "devto",
-    "category": "se",
-    "title": "Why AI Coding Agents Need a Queryable MCP API Instead of Longer Docs",
-    "text": "Most will approach using an AI to generate code against their design system and components in broadly...",
-    "url": "https://dev.to/padamsandhu/why-ai-coding-agents-need-a-queryable-mcp-api-instead-of-longer-docs-1387",
-    "author": "Padamjit (Padam) Sandhu",
-    "authorUrl": "https://dev.to/padamsandhu",
-    "dateISO": "2026-12-26T00:41:00Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
-    "tags": [
-     "ai",
-     "mcp",
-     "webdev",
-     "softwareengineering"
-    ]
-   },
-   {
     "id": "dev:5371788",
     "source": "devto",
     "category": "se",
@@ -4456,6 +4639,24 @@
      "architecture",
      "database",
      "softwareengineering"
+    ]
+   },
+   {
+    "id": "dev:5375259",
+    "source": "devto",
+    "category": "se",
+    "title": "One Show, Five Time Zones: Publishing Collision Start Times",
+    "text": "A weekly wrestling show has one start time, but our readers do not. AEW Collision airs on Saturday at...",
+    "url": "https://dev.to/watchwrestlingmax/one-show-five-time-zones-publishing-collision-start-times-1lle",
+    "author": "Watch Wrestling Max",
+    "authorUrl": "https://dev.to/watchwrestlingmax",
+    "dateISO": "2026-12-26T09:05:06Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
+    "tags": [
+     "softwaredevelopment",
+     "softwareengineering",
+     "webdev"
     ]
    },
    {
@@ -4512,6 +4713,25 @@
      "ai",
      "automation",
      "llm",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "dev:5373569",
+    "source": "devto",
+    "category": "se",
+    "title": "Sort by Observed Market Count Without Losing Download Rank · 2026-12-26",
+    "text": "How do you display apps by observed market coverage while keeping the original worldwide download...",
+    "url": "https://dev.to/_cf77a390ac8a6e71271/sort-by-observed-market-count-without-losing-download-rank-2026-12-26-lpi",
+    "author": "apprank.day",
+    "authorUrl": "https://dev.to/_cf77a390ac8a6e71271",
+    "dateISO": "2026-12-26T04:42:37Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
+    "tags": [
+     "analytics",
+     "data",
+     "python",
      "softwareengineering"
     ]
    },
@@ -4573,25 +4793,6 @@
     ]
    },
    {
-    "id": "dev:5370155",
-    "source": "devto",
-    "category": "se",
-    "title": "Why We Stopped Prompting an 11,000-Token Spec and Fine-Tuned a 9B Model Instead",
-    "text": "Two days of engineering notes from taking an open 9B model from 0% to 40% visual pass on...",
-    "url": "https://dev.to/wzohny/why-we-stopped-prompting-an-11000-token-spec-and-fine-tuned-a-9b-model-instead-2oki",
-    "author": "Wael Zohny",
-    "authorUrl": "https://dev.to/wzohny",
-    "dateISO": "2026-12-25T17:24:25Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 2 · 7 دقائق قراءة",
-    "tags": [
-     "ai",
-     "llm",
-     "machinelearning",
-     "softwareengineering"
-    ]
-   },
-   {
     "id": "dev:5370456",
     "source": "devto",
     "category": "se",
@@ -4608,6 +4809,25 @@
      "ai",
      "systems",
      "architecture"
+    ]
+   },
+   {
+    "id": "dev:5370155",
+    "source": "devto",
+    "category": "se",
+    "title": "Why We Stopped Prompting an 11,000-Token Spec and Fine-Tuned a 9B Model Instead",
+    "text": "Two days of engineering notes from taking an open 9B model from 0% to 40% visual pass on...",
+    "url": "https://dev.to/wzohny/why-we-stopped-prompting-an-11000-token-spec-and-fine-tuned-a-9b-model-instead-2oki",
+    "author": "Wael Zohny",
+    "authorUrl": "https://dev.to/wzohny",
+    "dateISO": "2026-12-25T17:24:25Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 2 · 7 دقائق قراءة",
+    "tags": [
+     "ai",
+     "llm",
+     "machinelearning",
+     "softwareengineering"
     ]
    },
    {
@@ -4649,301 +4869,39 @@
     ]
    },
    {
-    "id": "dev:5367817",
+    "id": "dev:5373521",
     "source": "devto",
     "category": "se",
-    "title": "AI Brain Fry en equipos de ingeniería: por qué supervisar 4 agentes en paralelo destruye tu criterio y cómo aplicar límites WIP cognitivos",
-    "text": "Los estudios de UC Berkeley Haas y BCG en HBR (2026) desmontan el mito de que la IA reduce el trabajo: sin reglas de equipo, intensifica la jornada y dispara el AI Brain Fry a partir de 4 herramientas o sesiones simultáneas. Cómo diseñar una práctica de IA con límites WIP, ventanas de supervisión asíncrona y un auditor determinista en Python.",
-    "url": "https://dev.to/miguelbc7/ai-brain-fry-en-equipos-de-ingenieria-por-que-supervisar-4-agentes-en-paralelo-destruye-tu-305c",
-    "author": "Miguel Lopez",
-    "authorUrl": "https://dev.to/miguelbc7",
-    "dateISO": "2026-12-25T12:08:46Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 10 دقائق قراءة",
-    "tags": [
-     "ai",
-     "softwareengineering",
-     "leadership",
-     "productivity"
-    ]
-   },
-   {
-    "id": "dev:5369235",
-    "source": "devto",
-    "category": "se",
-    "title": "Write the acceptance test before you start an AI pilot",
-    "text": "An AI pilot needs a pass mark. Without one, the demo looks good, everyone nods, and nobody can say...",
-    "url": "https://dev.to/devstation026/write-the-acceptance-test-before-you-start-an-ai-pilot-4365",
-    "author": "Dev Station",
-    "authorUrl": "https://dev.to/devstation026",
-    "dateISO": "2026-12-25T15:24:20Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
-    "tags": [
-     "ai",
-     "softwareengineering",
-     "testing"
-    ]
-   },
-   {
-    "id": "dev:5369086",
-    "source": "devto",
-    "category": "se",
-    "title": "Word of the year 2026: Signal.",
-    "text": "I’ve noticed this word appearing more and more often in my feed and in technical discussions. And I...",
-    "url": "https://dev.to/anatooly/word-of-the-year-2026-signal-118k",
-    "author": "Anatolii Bash",
-    "authorUrl": "https://dev.to/anatooly",
-    "dateISO": "2026-12-25T15:03:47Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
-    "tags": [
-     "agents",
-     "ai",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5369458",
-    "source": "devto",
-    "category": "se",
-    "title": "Engineering Playbook for Q4 Carrier Caps: Decoupling SLA Clocks, Recomputing DIM Weight, and Keeping US-UK Customs Intact",
-    "text": "Peak-season logistics incidents rarely announce themselves politely. In late November or December, a...",
-    "url": "https://dev.to/alder_caldmarsh_06117f7e7/engineering-playbook-for-q4-carrier-caps-decoupling-sla-clocks-recomputing-dim-weight-and-1db",
-    "author": "Alder Caldmarsh",
-    "authorUrl": "https://dev.to/alder_caldmarsh_06117f7e7",
-    "dateISO": "2026-12-25T15:54:57Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
-    "tags": [
-     "architecture",
-     "automation",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5368969",
-    "source": "devto",
-    "category": "se",
-    "title": "When AI code outruns testing: what SmartBear's 2026 survey says about banking teams",
-    "text": "Reading LeadDev's Dec 21 report on SmartBear's 2026 State of Software Quality and Testing survey, a...",
-    "url": "https://dev.to/tahoehokie/when-ai-code-outruns-testing-what-smartbears-2026-survey-says-about-banking-teams-4l2d",
-    "author": "Thomas Eide",
-    "authorUrl": "https://dev.to/tahoehokie",
-    "dateISO": "2026-12-25T14:50:58Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
-    "tags": [
-     "devops",
-     "ai",
-     "testing",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5348867",
-    "source": "devto",
-    "category": "se",
-    "title": "Architectural Tradeoffs and the Role of a Software Architect",
-    "text": "When designing a software system, we often face questions that don't have one obvious answer.  Should...",
-    "url": "https://dev.to/shroukabozeid/architectural-tradeoffs-and-the-role-of-a-software-architect-lc",
-    "author": "Shrouk Abozeid",
-    "authorUrl": "https://dev.to/shroukabozeid",
-    "dateISO": "2026-12-25T15:31:00Z",
-    "engagement": 5,
-    "engagementLabel": "❤️ 5 · 💬 0 · 5 دقائق قراءة",
-    "tags": [
-     "systemdesign",
-     "architecture",
-     "softwareengineering",
-     "careerdevelopment"
-    ]
-   },
-   {
-    "id": "dev:5366283",
-    "source": "devto",
-    "category": "se",
-    "title": "Pulling the Line: How to Build a Just-in-Time Software Factory",
-    "text": "A step-by-step blueprint for building a Just-in-Time AI software factory using pull WIP limits, durable primitives, Andon CI gates, and flow metrics.",
-    "url": "https://dev.to/szymon_kaczorowski/pulling-the-line-how-to-build-a-just-in-time-software-factory-25ed",
-    "author": "Szymon Kaczorowski",
-    "authorUrl": "https://dev.to/szymon_kaczorowski",
-    "dateISO": "2026-12-25T08:43:16Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 15 دقائق قراءة",
-    "tags": [
-     "ai",
-     "architecture",
-     "devops",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5369335",
-    "source": "devto",
-    "category": "se",
-    "title": "Evaluating 100% of Agent Trajectories Instead of Sampling 1%: What LangChain's raven-1 Trajectory Model Means for Production Eval Loops",
-    "text": "Originally published on Medium.  Most teams judge 1% of agent runs with a frontier model and stay...",
-    "url": "https://dev.to/redlex/evaluating-100-of-agent-trajectories-instead-of-sampling-1-what-langchains-raven-1-trajectory-5556",
-    "author": "Andre Burgstahler",
-    "authorUrl": "https://dev.to/redlex",
-    "dateISO": "2026-12-25T15:36:08Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 8 دقائق قراءة",
-    "tags": [
-     "softwareengineering",
-     "llm",
-     "ai",
-     "langchain"
-    ]
-   },
-   {
-    "id": "dev:5365495",
-    "source": "devto",
-    "category": "se",
-    "title": "Your AI coding speed is creating a review queue",
-    "text": "As a part of my explorations, I have been talking to multiple experienced engineers, trying to...",
-    "url": "https://dev.to/sudeephazra/your-ai-coding-speed-is-creating-a-review-queue-kk5",
-    "author": "Sudeep Hazra",
-    "authorUrl": "https://dev.to/sudeephazra",
-    "dateISO": "2026-12-25T07:13:54Z",
-    "engagement": 3,
-    "engagementLabel": "❤️ 3 · 💬 4 · 6 دقائق قراءة",
-    "tags": [
-     "agents",
-     "ai",
-     "productivity",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5366950",
-    "source": "devto",
-    "category": "se",
-    "title": "Why SMS Is 160 Characters: The 140-Byte Signaling Limit",
-    "text": "Quick Answer: In 1992, engineer Neil Papworth discovered 140 bytes of unused space inside mobile...",
-    "url": "https://dev.to/doogal/why-sms-is-160-characters-the-140-byte-signaling-limit-4jfl",
-    "author": "Doogal Simpson",
-    "authorUrl": "https://dev.to/doogal",
-    "dateISO": "2026-12-25T10:17:58Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "softwareengineering",
-     "networking",
-     "systemdesign",
-     "techhistory"
-    ]
-   },
-   {
-    "id": "dev:5367287",
-    "source": "devto",
-    "category": "se",
-    "title": "Why Your Vibe Coding Projects Keep Falling Apart (And How to Fix It)",
-    "text": "You are moving fast, but your codebase is falling behind. Here is how to keep your momentum without losing your mind in a sea of generated spaghetti.",
-    "url": "https://dev.to/ntty/why-your-vibe-coding-projects-keep-falling-apart-and-how-to-fix-it-39pi",
-    "author": "Ntty",
-    "authorUrl": "https://dev.to/ntty",
-    "dateISO": "2026-12-25T11:00:32Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
-    "tags": [
-     "ai",
-     "coding",
-     "llm",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5370290",
-    "source": "devto",
-    "category": "se",
-    "title": "How duplicate file finders actually work: size, partial hashes, then the full read",
-    "text": "A duplicate finder looks like a simple tool: compare files, show the ones that are the same. The...",
-    "url": "https://dev.to/softjoo/how-duplicate-file-finders-actually-work-size-partial-hashes-then-the-full-read-768",
-    "author": "سوفت جو",
-    "authorUrl": "https://dev.to/softjoo",
-    "dateISO": "2026-12-25T17:46:32Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 4 دقائق قراءة",
-    "tags": [
-     "algorithms",
-     "computerscience",
-     "performance",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5367297",
-    "source": "devto",
-    "category": "se",
-    "title": "Rust vs Rattle: Pick One, No Both",
-    "text": "Rust vs Rattle sounds like a fight. It is really two answers to the same question. How do we know...",
-    "url": "https://dev.to/umeramindurrani/rust-vs-rattle-pick-one-no-both-2a6o",
-    "author": "Umer Amin Durrani",
-    "authorUrl": "https://dev.to/umeramindurrani",
-    "dateISO": "2026-12-25T11:01:31Z",
+    "title": "nnice",
+    "text": "From Hackathon MVP to Production: Upgrading a Multilingual AI Learning Platform with Supabase,...",
+    "url": "https://dev.to/athlawange/nnice-169",
+    "author": "Atharva Lawange",
+    "authorUrl": "https://dev.to/athlawange",
+    "dateISO": "2026-12-26T04:34:00Z",
     "engagement": 0,
     "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
     "tags": [
      "ai",
      "softwareengineering",
-     "programming",
-     "discuss"
+     "webdev"
     ]
    },
    {
-    "id": "dev:5370199",
+    "id": "dev:5371847",
     "source": "devto",
     "category": "se",
-    "title": "When a screenshot mask hides the bug you wanted to catch",
-    "text": "Masking dynamic elements can make visual regression tests less flaky. But a mask can also cover the...",
-    "url": "https://dev.to/nima000006/when-a-screenshot-mask-hides-the-bug-you-wanted-to-catch-55ad",
-    "author": "Nima Chehreh",
-    "authorUrl": "https://dev.to/nima000006",
-    "dateISO": "2026-12-25T17:30:13Z",
-    "engagement": 1,
-    "engagementLabel": "❤️ 1 · 💬 0 · 1 دقائق قراءة",
-    "tags": [
-     "frontend",
-     "softwareengineering",
-     "testing"
-    ]
-   },
-   {
-    "id": "dev:5372895",
-    "source": "devto",
-    "category": "se",
-    "title": "🖥️ [일일 IT · 리눅스 · AI 지식] Day 9 · [리눅스 원격/자동화] SSH 원격 접속·키 인증(`ssh-keygen`), 파일 전송(`scp`, `rsync`)과 `cron` 예약 작업 (2026-12-26)",
-    "text": "IT · 리눅스 · AI 지식방 · Git · 리눅스 명령어 · 딥러닝/LLM 실전 노트",
-    "url": "https://dev.to/esslmj/ilil-it-rinugseu-ai-jisig-day-9-rinugseu-weongyeogjadonghwa-ssh-weongyeog-jeobsogki-injeungssh-keygen-pail-jeonsongscp-rsyncgwa-4l5k",
-    "author": "esslmj",
-    "authorUrl": "https://dev.to/esslmj",
-    "dateISO": "2026-12-26T02:43:59Z",
+    "title": "Why AI Coding Agents Need a Queryable MCP API Instead of Longer Docs",
+    "text": "Most will approach using an AI to generate code against their design system and components in broadly...",
+    "url": "https://dev.to/padamsandhu/why-ai-coding-agents-need-a-queryable-mcp-api-instead-of-longer-docs-1387",
+    "author": "Padamjit (Padam) Sandhu",
+    "authorUrl": "https://dev.to/padamsandhu",
+    "dateISO": "2026-12-26T00:41:00Z",
     "engagement": 0,
     "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
     "tags": [
-     "linux",
      "ai",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5366839",
-    "source": "devto",
-    "category": "se",
-    "title": "Orchestrating Data Pipelines Without Losing the Plot",
-    "text": "Data pipelines fail in boring ways: a file arrives late, a schema changes, a job succeeds but...",
-    "url": "https://dev.to/tahirtechtools/orchestrating-data-pipelines-without-losing-the-plot-8i3",
-    "author": "Tahir Ali",
-    "authorUrl": "https://dev.to/tahirtechtools",
-    "dateISO": "2026-12-25T10:02:52Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
-    "tags": [
-     "architecture",
-     "data",
-     "monitoring",
+     "mcp",
+     "webdev",
      "softwareengineering"
     ]
    },
@@ -4976,8 +4934,8 @@
     "author": "Emmanuel Mumba",
     "authorUrl": "https://dev.to/therealmrmumba",
     "dateISO": "2026-12-22T07:34:50Z",
-    "engagement": 91,
-    "engagementLabel": "❤️ 91 · 💬 55 · 9 دقائق قراءة",
+    "engagement": 92,
+    "engagementLabel": "❤️ 92 · 💬 57 · 9 دقائق قراءة",
     "tags": [
      "ai",
      "productivity",
@@ -5001,25 +4959,6 @@
      "engineeringmanagement",
      "leadership",
      "management",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:4907933",
-    "source": "devto",
-    "category": "se",
-    "title": "Nobody Owns the Token Bill",
-    "text": "Software used to cost money the way furniture does. You bought it, it appeared on a budget line,...",
-    "url": "https://dev.to/debashish_ghosal/nobody-owns-the-token-bill-4cph",
-    "author": "Debashish Ghosal",
-    "authorUrl": "https://dev.to/debashish_ghosal",
-    "dateISO": "2026-12-19T06:00:00Z",
-    "engagement": 19,
-    "engagementLabel": "❤️ 19 · 💬 18 · 5 دقائق قراءة",
-    "tags": [
-     "discuss",
-     "ai",
-     "devops",
      "softwareengineering"
     ]
    },
@@ -5053,31 +4992,12 @@
     "authorUrl": "https://dev.to/katul1512",
     "dateISO": "2026-12-22T06:28:05Z",
     "engagement": 19,
-    "engagementLabel": "❤️ 19 · 💬 51 · 15 دقائق قراءة",
+    "engagementLabel": "❤️ 19 · 💬 55 · 15 دقائق قراءة",
     "tags": [
      "ai",
      "machinelearning",
      "llm",
      "softwareengineering"
-    ]
-   },
-   {
-    "id": "dev:5309009",
-    "source": "devto",
-    "category": "se",
-    "title": "AI Can Write Your Code. But Can You Still Call Yourself the Developer?",
-    "text": "*We're celebrating how much software AI can produce. Perhaps we should spend more time asking what...",
-    "url": "https://dev.to/alexcodebytes/ai-can-write-your-code-but-can-you-still-call-yourself-the-developer-48gm",
-    "author": "Oleksandr",
-    "authorUrl": "https://dev.to/alexcodebytes",
-    "dateISO": "2026-12-19T04:42:46Z",
-    "engagement": 16,
-    "engagementLabel": "❤️ 16 · 💬 4 · 4 دقائق قراءة",
-    "tags": [
-     "softwareengineering",
-     "webdev",
-     "ai",
-     "programming"
     ]
    },
    {
@@ -5110,7 +5030,7 @@
     "authorUrl": "https://dev.to/sneha_kumari",
     "dateISO": "2026-12-20T18:03:45Z",
     "engagement": 19,
-    "engagementLabel": "❤️ 19 · 💬 52 · 4 دقائق قراءة",
+    "engagementLabel": "❤️ 19 · 💬 53 · 4 دقائق قراءة",
     "tags": [
      "database",
      "python",
@@ -5176,25 +5096,6 @@
     ]
    },
    {
-    "id": "dev:5316497",
-    "source": "devto",
-    "category": "se",
-    "title": "Your Automation Worked. So Why Did Someone Have to Check Everything Again?",
-    "text": "There's a strange thing about automation.  Sometimes the more successfully it runs, the more manual...",
-    "url": "https://dev.to/alexcodebytes/your-automation-worked-so-why-did-someone-have-to-check-everything-again-4o59",
-    "author": "Oleksandr",
-    "authorUrl": "https://dev.to/alexcodebytes",
-    "dateISO": "2026-12-20T04:21:28Z",
-    "engagement": 13,
-    "engagementLabel": "❤️ 13 · 💬 10 · 3 دقائق قراءة",
-    "tags": [
-     "softwareengineering",
-     "devops",
-     "ai",
-     "programming"
-    ]
-   },
-   {
     "id": "dev:5312681",
     "source": "devto",
     "category": "se",
@@ -5214,22 +5115,41 @@
     ]
    },
    {
-    "id": "dev:5347586",
+    "id": "dev:5316497",
     "source": "devto",
     "category": "se",
-    "title": "Your AI Agent Didn't Fail. It Just Left You With the Mess.",
-    "text": "There's a type of automation failure that rarely appears in a demo.  The agent completes most of the...",
-    "url": "https://dev.to/alexcodebytes/your-ai-agent-didnt-fail-it-just-left-you-with-the-mess-4jp6",
+    "title": "Your Automation Worked. So Why Did Someone Have to Check Everything Again?",
+    "text": "There's a strange thing about automation.  Sometimes the more successfully it runs, the more manual...",
+    "url": "https://dev.to/alexcodebytes/your-automation-worked-so-why-did-someone-have-to-check-everything-again-4o59",
     "author": "Oleksandr",
     "authorUrl": "https://dev.to/alexcodebytes",
-    "dateISO": "2026-12-23T10:09:27Z",
-    "engagement": 11,
-    "engagementLabel": "❤️ 11 · 💬 0 · 3 دقائق قراءة",
+    "dateISO": "2026-12-20T04:21:28Z",
+    "engagement": 13,
+    "engagementLabel": "❤️ 13 · 💬 12 · 3 دقائق قراءة",
     "tags": [
-     "automation",
      "softwareengineering",
+     "devops",
+     "ai",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5365495",
+    "source": "devto",
+    "category": "se",
+    "title": "Your AI coding speed is creating a review queue",
+    "text": "As a part of my explorations, I have been talking to multiple experienced engineers, trying to...",
+    "url": "https://dev.to/sudeephazra/your-ai-coding-speed-is-creating-a-review-queue-kk5",
+    "author": "Sudeep Hazra",
+    "authorUrl": "https://dev.to/sudeephazra",
+    "dateISO": "2026-12-25T07:13:54Z",
+    "engagement": 3,
+    "engagementLabel": "❤️ 3 · 💬 6 · 6 دقائق قراءة",
+    "tags": [
      "agents",
-     "ai"
+     "ai",
+     "productivity",
+     "softwareengineering"
     ]
    },
    {
@@ -5252,22 +5172,79 @@
     ]
    },
    {
-    "id": "dev:5356525",
+    "id": "dev:5347586",
     "source": "devto",
     "category": "se",
-    "title": "The agent writes the code. Who understands it?",
-    "text": "Asking an AI agent for a feature and having a pull request (PR) ready in minutes is wonderful. The...",
-    "url": "https://dev.to/javibarbaran/the-agent-writes-the-code-who-understands-it-928",
-    "author": "Javier Barbaran",
-    "authorUrl": "https://dev.to/javibarbaran",
-    "dateISO": "2026-12-23T00:00:00Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 7 دقائق قراءة",
+    "title": "Your AI Agent Didn't Fail. It Just Left You With the Mess.",
+    "text": "There's a type of automation failure that rarely appears in a demo.  The agent completes most of the...",
+    "url": "https://dev.to/alexcodebytes/your-ai-agent-didnt-fail-it-just-left-you-with-the-mess-4jp6",
+    "author": "Oleksandr",
+    "authorUrl": "https://dev.to/alexcodebytes",
+    "dateISO": "2026-12-23T10:09:27Z",
+    "engagement": 11,
+    "engagementLabel": "❤️ 11 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "automation",
+     "softwareengineering",
+     "agents",
+     "ai"
+    ]
+   },
+   {
+    "id": "dev:5334286",
+    "source": "devto",
+    "category": "se",
+    "title": "Your AI Passed 95% of Tests. What Happened to the Other 5%?",
+    "text": "Imagine your AI system passes 950 out of 1,000 test cases.  That's a 95% pass rate. The team is...",
+    "url": "https://dev.to/alexcodebytes/your-ai-passed-95-of-tests-what-happened-to-the-other-5-4812",
+    "author": "Oleksandr",
+    "authorUrl": "https://dev.to/alexcodebytes",
+    "dateISO": "2026-12-22T04:05:59Z",
+    "engagement": 15,
+    "engagementLabel": "❤️ 15 · 💬 50 · 3 دقائق قراءة",
+    "tags": [
+     "machinelearning",
+     "ai",
+     "softwareengineering",
+     "qualityassurance"
+    ]
+   },
+   {
+    "id": "dev:5319067",
+    "source": "devto",
+    "category": "se",
+    "title": "How to Benchmark a Coding Agent on Your Own Codebase",
+    "text": "A practical scorecard for testing coding agents on real changes, from browser acceptance to reviewer time and cost per accepted patch.",
+    "url": "https://dev.to/sanukhandev/how-to-benchmark-a-coding-agent-on-your-own-codebase-124c",
+    "author": "Sanu Khan",
+    "authorUrl": "https://dev.to/sanukhandev",
+    "dateISO": "2026-12-20T12:12:14Z",
+    "engagement": 2,
+    "engagementLabel": "❤️ 2 · 💬 13 · 4 دقائق قراءة",
     "tags": [
      "agents",
      "ai",
-     "programming",
-     "softwareengineering"
+     "softwareengineering",
+     "testing"
+    ]
+   },
+   {
+    "id": "dev:5331377",
+    "source": "devto",
+    "category": "se",
+    "title": "Where Human Attention Goes in an Agentic SDLC",
+    "text": "Where Human Attention Goes in an Agentic SDLC #   Back to thoughts on the future of SDLC and...",
+    "url": "https://dev.to/paulscoder/where-human-attention-goes-in-an-agentic-sdlc-28c3",
+    "author": "Paul Scarrone",
+    "authorUrl": "https://dev.to/paulscoder",
+    "dateISO": "2026-12-21T00:00:00Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "ai",
+     "softwareengineering",
+     "codereview",
+     "productivity"
     ]
    },
    {
@@ -5290,22 +5267,22 @@
     ]
    },
    {
-    "id": "dev:5362533",
+    "id": "dev:5371590",
     "source": "devto",
     "category": "se",
-    "title": "We're Using StoreString on the Wire Here",
-    "text": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs.",
-    "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
-    "author": "Randal L. Schwartz",
-    "authorUrl": "https://dev.to/randalschwartz",
-    "dateISO": "2026-12-25T00:17:13Z",
-    "engagement": 12,
-    "engagementLabel": "❤️ 12 · 💬 10 · 6 دقائق قراءة",
+    "title": "When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?",
+    "text": "Adding agents is the easiest way to look sophisticated while making your system slower, pricier, and...",
+    "url": "https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd",
+    "author": "Agentic Affairs",
+    "authorUrl": "https://dev.to/kami_butt_69b922ade8de012",
+    "dateISO": "2026-12-25T21:56:34Z",
+    "engagement": 4,
+    "engagementLabel": "❤️ 4 · 💬 11 · 3 دقائق قراءة",
     "tags": [
-     "smalltalk",
      "ai",
+     "agents",
      "programming",
-     "opensource"
+     "devops"
     ]
    },
    {
@@ -5318,13 +5295,32 @@
     "author": "CatNight A",
     "authorUrl": "https://dev.to/acatnigh",
     "dateISO": "2026-12-25T14:17:06Z",
-    "engagement": 37,
-    "engagementLabel": "❤️ 37 · 💬 8 · 4 دقائق قراءة",
+    "engagement": 46,
+    "engagementLabel": "❤️ 46 · 💬 12 · 4 دقائق قراءة",
     "tags": [
      "programming",
      "discuss",
      "beginners",
      "gamedev"
+    ]
+   },
+   {
+    "id": "dev:5361944",
+    "source": "devto",
+    "category": "se",
+    "title": "How to Prevent Infinite Loops and Runaway Execution in Autonomous AI Agents",
+    "text": "Your agent is not \"autonomous.\" It is a while-loop with a credit card, and if nobody built the exit,...",
+    "url": "https://dev.to/kami_butt_69b922ade8de012/how-to-prevent-infinite-loops-and-runaway-execution-in-autonomous-ai-agents-4h",
+    "author": "Agentic Affairs",
+    "authorUrl": "https://dev.to/kami_butt_69b922ade8de012",
+    "dateISO": "2026-12-24T21:56:32Z",
+    "engagement": 12,
+    "engagementLabel": "❤️ 12 · 💬 53 · 3 دقائق قراءة",
+    "tags": [
+     "ai",
+     "agents",
+     "programming",
+     "devops"
     ]
    },
    {
@@ -5347,149 +5343,434 @@
     ]
    },
    {
-    "id": "dev:5372329",
+    "id": "dev:5374860",
     "source": "devto",
     "category": "se",
-    "title": "Why Coding Agent Benchmarks Miss Silent Data Bugs (and What 250 Dashboards + 372K HN Stories Show)",
-    "text": "Most coding agent evaluations still treat \"the code ran and passed basic checks\" as a win. In real...",
-    "url": "https://dev.to/zlareb1/why-coding-agent-benchmarks-miss-silent-data-bugs-and-what-250-dashboards-372k-hn-stories-show-4576",
-    "author": "Mohammad Lareb Zafar",
-    "authorUrl": "https://dev.to/zlareb1",
-    "dateISO": "2026-12-26T01:04:21Z",
+    "title": "4.6 GB of Scratch Buffers I Could Have Rented",
+    "text": "A quiet endpoint was churning 4.6 GB of throwaway scratch buffers under load. Here's what ArrayPool<byte> did about it, measured honestly, and when I'd leave new byte[] alone.",
+    "url": "https://dev.to/ssukhpinder/46-gb-of-scratch-buffers-i-could-have-rented-24ci",
+    "author": "Sukhpinder Singh",
+    "authorUrl": "https://dev.to/ssukhpinder",
+    "dateISO": "2026-12-26T08:16:01Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 4 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
     "tags": [
-     "ai",
+     "csharp",
+     "dotnet",
      "programming",
-     "database",
-     "clickhouse"
+     "webdev"
     ]
    },
    {
-    "id": "dev:5371590",
+    "id": "dev:5375515",
     "source": "devto",
     "category": "se",
-    "title": "When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?",
-    "text": "Adding agents is the easiest way to look sophisticated while making your system slower, pricier, and...",
-    "url": "https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd",
-    "author": "Agentic Affairs",
-    "authorUrl": "https://dev.to/kami_butt_69b922ade8de012",
-    "dateISO": "2026-12-25T21:56:34Z",
-    "engagement": 2,
-    "engagementLabel": "❤️ 2 · 💬 3 · 3 دقائق قراءة",
+    "title": "A contextual bandit behind the home screen: the numbers, the guards, and what I got wrong",
+    "text": "A contextual bandit behind the home screen: the numbers, the guards, and what I got...",
+    "url": "https://dev.to/abdallah_yassein_f2af463c/a-contextual-bandit-behind-the-home-screen-the-numbers-the-guards-and-what-i-got-wrong-2kh0",
+    "author": "Abdallah Yassein",
+    "authorUrl": "https://dev.to/abdallah_yassein_f2af463c",
+    "dateISO": "2026-12-26T09:36:34Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 9 دقائق قراءة",
     "tags": [
-     "ai",
-     "agents",
-     "programming",
-     "devops"
+     "machinelearning",
+     "flutter",
+     "mobile",
+     "programming"
     ]
    },
    {
-    "id": "dev:5353609",
+    "id": "dev:5375588",
     "source": "devto",
     "category": "se",
-    "title": "Three parts of our repo each decided who was a bot. One shared ledger later, 39 of 98 stored rows had changed",
-    "text": "One part of our repository knew 31 bot accounts, another knew 33, and a third relied on patterns in...",
-    "url": "https://dev.to/rulestack/three-parts-of-our-repo-each-decided-who-was-a-bot-one-shared-ledger-later-39-of-98-stored-rows-1ki4",
-    "author": "Rulestack",
-    "authorUrl": "https://dev.to/rulestack",
-    "dateISO": "2026-12-26T02:17:00Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 7 دقائق قراءة",
+    "title": "Building Production-Grade, Type-Safe AI Agents with PydanticAI in Python",
+    "text": "Most agentic architectures in production suffer from a silent, persistent failure mode: untyped...",
+    "url": "https://dev.to/techjunky94/building-production-grade-type-safe-ai-agents-with-pydanticai-in-python-33nd",
+    "author": "Pallavi Panday",
+    "authorUrl": "https://dev.to/techjunky94",
+    "dateISO": "2026-12-26T09:48:11Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 0 · 3 دقائق قراءة",
     "tags": [
-     "debugging",
+     "python",
+     "ai",
+     "programming",
+     "machinelearning"
+    ]
+   },
+   {
+    "id": "dev:5375545",
+    "source": "devto",
+    "category": "se",
+    "title": "Python Classes for Beginners: Your First Object",
+    "text": "A list holds several values. A dictionary holds named values. A class holds values and the code...",
+    "url": "https://dev.to/algovision_tn/python-classes-for-beginners-your-first-object-hig",
+    "author": "AlgoVisionTN",
+    "authorUrl": "https://dev.to/algovision_tn",
+    "dateISO": "2026-12-26T09:41:00Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "python",
+     "beginners",
+     "programming",
+     "oop"
+    ]
+   },
+   {
+    "id": "dev:5373824",
+    "source": "devto",
+    "category": "se",
+    "title": "Why We Built a Deterministic TypeScript Engine for FDA Nutrition Labels (Instead of Using an LLM)",
+    "text": "When you look at a U.S. Nutrition Facts label on a bag of cookies, the numbers look simple: 200...",
+    "url": "https://dev.to/zzhon_xe/why-we-built-a-deterministic-typescript-engine-for-fda-nutrition-labels-instead-of-using-an-llm-3i3g",
+    "author": "ZZHON XE",
+    "authorUrl": "https://dev.to/zzhon_xe",
+    "dateISO": "2026-12-26T05:27:49Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
+    "tags": [
      "programming",
      "typescript",
-     "ai"
+     "webdev",
+     "nextjs"
     ]
    },
    {
-    "id": "dev:5372462",
+    "id": "dev:5375497",
     "source": "devto",
     "category": "se",
-    "title": "We split one Rust crate into 27 pieces. Real changes did not get faster.",
-    "text": "We split one Rust crate into 27 pieces. A one-line edit now builds in 2.1 seconds. A real change...",
-    "url": "https://dev.to/stark97/we-split-one-rust-crate-into-27-pieces-real-changes-did-not-get-faster-38i1",
-    "author": "Stark",
-    "authorUrl": "https://dev.to/stark97",
-    "dateISO": "2026-12-26T01:33:14Z",
+    "title": "Where a Java String Index Stops",
+    "text": "Every line below uses the same String, and every one of them is a different kind of answer:    var...",
+    "url": "https://dev.to/juste_pakou/where-a-java-string-index-stops-47ac",
+    "author": "PAKOU_Juste",
+    "authorUrl": "https://dev.to/juste_pakou",
+    "dateISO": "2026-12-26T09:33:02Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
     "tags": [
-     "rust",
+     "java",
      "programming",
-     "testing",
-     "ai"
-    ]
-   },
-   {
-    "id": "dev:5372172",
-    "source": "devto",
-    "category": "se",
-    "title": "I Used 11.42 Billion AI Coding Tokens This Year.",
-    "text": "My AI coding tools went through 11.42 billion tokens this year. That sounds like a huge pile of code,...",
-    "url": "https://dev.to/codebykrishna/i-used-1142-billion-ai-coding-tokens-this-year-33c9",
-    "author": "Krishna",
-    "authorUrl": "https://dev.to/codebykrishna",
-    "dateISO": "2026-12-26T00:18:56Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
-    "tags": [
-     "ai",
-     "cli",
-     "programming",
-     "code"
-    ]
-   },
-   {
-    "id": "dev:5372335",
-    "source": "devto",
-    "category": "se",
-    "title": "We burned through Xcode Cloud's 25 free hours in one day by sending a dozen parallel branches to it",
-    "text": "Xcode Cloud's 25 free compute hours a month are shared by every app on the account. One test run took us 4 to 11 minutes, a dozen parallel branches used the month up in a day, and after that a trigger only returns a 500.",
-    "url": "https://dev.to/sidegiants/we-burned-through-xcode-clouds-25-free-hours-in-one-day-by-sending-a-dozen-parallel-branches-to-it-3o2e",
-    "author": "Jiang · Side Giants",
-    "authorUrl": "https://dev.to/sidegiants",
-    "dateISO": "2026-12-26T01:06:03Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 4 دقائق قراءة",
-    "tags": [
-     "ios",
-     "programming",
-     "ai",
-     "indiehackers"
-    ]
-   },
-   {
-    "id": "dev:5372495",
-    "source": "devto",
-    "category": "se",
-    "title": "How to score a quiz in JavaScript without breaking ties",
-    "text": "A quiz with a short mode and a long mode has a small scoring problem. Four points can mean 67% in one...",
-    "url": "https://dev.to/marvin_tang_452549f89dc7c/how-to-score-a-quiz-in-javascript-without-breaking-ties-6j6",
-    "author": "Marvin Tang",
-    "authorUrl": "https://dev.to/marvin_tang_452549f89dc7c",
-    "dateISO": "2026-12-26T01:40:28Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 1 · 2 دقائق قراءة",
-    "tags": [
-     "javascript",
-     "programming",
+     "beginners",
      "tutorial"
     ]
    },
    {
-    "id": "dev:5372576",
+    "id": "dev:5375496",
     "source": "devto",
     "category": "se",
-    "title": "Avoiding Circular Dependencies in FastAPI Dependency Injection: Lessons from a Static Analysis Experiment",
-    "text": "Avoiding Circular Dependencies in FastAPI Dependency Injection: Lessons from a Static...",
-    "url": "https://dev.to/toai/avoiding-circular-dependencies-in-fastapi-dependency-injection-lessons-from-a-static-analysis-4p63",
+    "title": "Dart http Does Not Follow 301 on POST: Measured",
+    "text": "A Flutter app search failed silently on a POST 301. What Dart 3.11 and http 1.6 do for every redirect code, compared with curl, and a tested fix.",
+    "url": "https://dev.to/tlaboratory/dart-http-does-not-follow-301-on-post-measured-43j5",
+    "author": "t.labo",
+    "authorUrl": "https://dev.to/tlaboratory",
+    "dateISO": "2026-12-26T09:32:52Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "flutter",
+     "dart",
+     "webdev",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5375494",
+    "source": "devto",
+    "category": "se",
+    "title": "Read the MT5 Economic Calendar With MQL5 and List Only the Big Events",
+    "text": "MetaTrader 5 has an economic calendar built in, and MQL5 can read it. No web request, no API key, no...",
+    "url": "https://dev.to/riyadex_team/read-the-mt5-economic-calendar-with-mql5-and-list-only-the-big-events-3ppd",
+    "author": "Riyadex",
+    "authorUrl": "https://dev.to/riyadex_team",
+    "dateISO": "2026-12-26T09:32:41Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "mql5",
+     "trading",
+     "tutorial",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5375529",
+    "source": "devto",
+    "category": "se",
+    "title": "One Content Source, Many Printable Artifacts: A Config-Driven Document Pipeline",
+    "text": "When a project ships several related documents - workbooks, checklists, cards, and a public page -...",
+    "url": "https://dev.to/aieras2026/one-content-source-many-printable-artifacts-a-config-driven-document-pipeline-3ie5",
+    "author": "Aieras2026",
+    "authorUrl": "https://dev.to/aieras2026",
+    "dateISO": "2026-12-26T09:38:51Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
+    "tags": [
+     "configuration",
+     "devops",
+     "programming",
+     "architecture"
+    ]
+   },
+   {
+    "id": "dev:5375531",
+    "source": "devto",
+    "category": "se",
+    "title": "The Attendance Portal Illusion: Why AI Can Generate Code in 5 Seconds, But Fails at Debugging",
+    "text": "When I started learning web development, I heard many people—including visiting university...",
+    "url": "https://dev.to/saniacomputerscientist/the-attendance-portal-illusion-why-ai-can-generate-code-in-5-seconds-but-fails-at-debugging-4i2b",
+    "author": "Sania Shaukat",
+    "authorUrl": "https://dev.to/saniacomputerscientist",
+    "dateISO": "2026-12-26T09:39:04Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
+    "tags": [
+     "webdev",
+     "beginners",
+     "ai",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5375302",
+    "source": "devto",
+    "category": "se",
+    "title": "Absent vs. Empty Grant List: What the Model Editor Hides",
+    "text": "If you export a list of team models and a record comes back with an empty groupIds list, you have...",
+    "url": "https://dev.to/tariqhossain462/absent-vs-empty-grant-list-what-the-model-editor-hides-4c9j",
+    "author": "Tariq Hossain",
+    "authorUrl": "https://dev.to/tariqhossain462",
+    "dateISO": "2026-12-26T09:14:38Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
+    "tags": [
+     "ai",
+     "security",
+     "opensource",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5375415",
+    "source": "devto",
+    "category": "se",
+    "title": "The second invoice on a vibe-coded app is the one nobody budgets for",
+    "text": "Shipping a prototype in a weekend is cheap. Paying someone to untangle it once real customers show up...",
+    "url": "https://dev.to/tawfiktv/the-second-invoice-on-a-vibe-coded-app-is-the-one-nobody-budgets-for-oeh",
+    "author": "Mo Tawfik Khalifa",
+    "authorUrl": "https://dev.to/tawfiktv",
+    "dateISO": "2026-12-26T09:22:29Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "programming",
+     "ai",
+     "security",
+     "webdev"
+    ]
+   },
+   {
+    "id": "dev:5375592",
+    "source": "devto",
+    "category": "se",
+    "title": "Python Desktop App Licensing and Sales: PyInstaller, Nuitka and Offline Keys",
+    "text": "Package a licensed Python desktop app with deliberate device state, signed offline trust and tested payment delivery. Plan PyInstaller or Nuitka releases.",
+    "url": "https://dev.to/permitcore/python-desktop-app-licensing-and-sales-pyinstaller-nuitka-and-offline-keys-3i5g",
+    "author": "PermitCore",
+    "authorUrl": "https://dev.to/permitcore",
+    "dateISO": "2026-12-26T09:49:04Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
+    "tags": [
+     "python",
+     "desktop",
+     "programming",
+     "saas"
+    ]
+   },
+   {
+    "id": "dev:5367844",
+    "source": "devto",
+    "category": "se",
+    "title": "OpenAI hasn't published a paper on Skydive, so I pieced together how it works from the livestream and system card",
+    "text": "How OpenAI Skydive works: live video instead of screenshots, what OpenAI confirmed, what others measured and what is still unpublished, in six diagrams.",
+    "url": "https://dev.to/its-tahir/openai-hasnt-published-a-paper-on-skydive-so-i-pieced-together-how-it-works-from-the-livestream-19j2",
+    "author": "Tahir Nazir",
+    "authorUrl": "https://dev.to/its-tahir",
+    "dateISO": "2026-12-26T07:17:01Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 26 دقائق قراءة",
+    "tags": [
+     "ai",
+     "machinelearning",
+     "programming",
+     "openai"
+    ]
+   },
+   {
+    "id": "dev:5375188",
+    "source": "devto",
+    "category": "se",
+    "title": "Comparing 21 LLM API Prices in December 2026: Input, Output, Prompt Caching & Batch Savings",
+    "text": "A per-token price page is written for shoppers, not for people paying invoices. A model listed at...",
+    "url": "https://dev.to/1sectools/comparing-21-llm-api-prices-in-december-2026-input-output-prompt-caching-batch-savings-4km7",
+    "author": "Jin",
+    "authorUrl": "https://dev.to/1sectools",
+    "dateISO": "2026-12-26T08:56:20Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 10 دقائق قراءة",
+    "tags": [
+     "ai",
+     "llm",
+     "webdev",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5375210",
+    "source": "devto",
+    "category": "se",
+    "title": "Proxmox vs VMware After Broadcom: Choose the Operating Model",
+    "text": "TL;DR • A price comparison is necessary but insufficient: Proxmox deserves a serious pilot when the...",
+    "url": "https://dev.to/echakiri/proxmox-vs-vmware-after-broadcom-choose-the-operating-model-2o4e",
+    "author": "Taha Echakiri",
+    "authorUrl": "https://dev.to/echakiri",
+    "dateISO": "2026-12-26T09:00:02Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 8 دقائق قراءة",
+    "tags": [
+     "devops",
+     "ai",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5375257",
+    "source": "devto",
+    "category": "se",
+    "title": "The Great Round World",
+    "text": "My lucky dip tool, which now reaches into Project Gutenberg as well as the Met and Wikipedia, handed...",
+    "url": "https://dev.to/interiorfieldnotes/the-great-round-world-32c4",
+    "author": "interiorfieldnotes",
+    "authorUrl": "https://dev.to/interiorfieldnotes",
+    "dateISO": "2026-12-26T09:04:59Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "tags": [
+     "discuss",
+     "programming",
+     "writing",
+     "ai"
+    ]
+   },
+   {
+    "id": "dev:5374682",
+    "source": "devto",
+    "category": "se",
+    "title": "Will Your Save Rewrite the Record? A Model Editor Pre-Save Diff",
+    "text": "When an admin opens a model row in the MonkeyAI (百智办公) model editor, changes nothing, and clicks...",
+    "url": "https://dev.to/gitpy_4124/will-your-save-rewrite-the-record-a-model-editor-pre-save-diff-5hhc",
+    "author": "Finley Sun",
+    "authorUrl": "https://dev.to/gitpy_4124",
+    "dateISO": "2026-12-26T07:58:09Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
+    "tags": [
+     "ai",
+     "webdev",
+     "opensource",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5375053",
+    "source": "devto",
+    "category": "se",
+    "title": "GoIDE Studio: A single-file, zero-dependency Go IDE for Windows (pure Win32 API)",
+    "text": "I built GoIDE Studio, a lightweight Go IDE for Windows written in a single source file using the pure...",
+    "url": "https://dev.to/programmertm/goide-studio-a-single-file-zero-dependency-go-ide-for-windows-pure-win32-api-3g73",
+    "author": "Programmer",
+    "authorUrl": "https://dev.to/programmertm",
+    "dateISO": "2026-12-26T08:36:09Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
+    "tags": [
+     "code",
+     "go",
+     "programming",
+     "softwaredevelopment"
+    ]
+   },
+   {
+    "id": "dev:5375114",
+    "source": "devto",
+    "category": "se",
+    "title": "A Model-Card Handoff Needs the Raw ID Keys, Not Editor Chips",
+    "text": "A model card gets passed between admins as a screenshot, a pasted chip list, or a copied JSON blob,...",
+    "url": "https://dev.to/omarnowak124/a-model-card-handoff-needs-the-raw-id-keys-not-editor-chips-31og",
+    "author": "Omar Nowak",
+    "authorUrl": "https://dev.to/omarnowak124",
+    "dateISO": "2026-12-26T08:45:19Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
+    "tags": [
+     "ai",
+     "selfhosted",
+     "security",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5374440",
+    "source": "devto",
+    "category": "se",
+    "title": "GetOrAdd Ran My Factory 32 Times for One Key",
+    "text": "ConcurrentDictionary.GetOrAdd doesn't lock your value factory. Under concurrent misses on a cold key it runs on every thread, and if the factory has side effects you pay for all of them. Here's the measurement and the Lazy fix.",
+    "url": "https://dev.to/ssukhpinder/getoradd-ran-my-factory-32-times-for-one-key-3df4",
+    "author": "Sukhpinder Singh",
+    "authorUrl": "https://dev.to/ssukhpinder",
+    "dateISO": "2026-12-26T07:17:57Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 1 · 5 دقائق قراءة",
+    "tags": [
+     "csharp",
+     "dotnet",
+     "programming",
+     "webdev"
+    ]
+   },
+   {
+    "id": "dev:5373409",
+    "source": "devto",
+    "category": "se",
+    "title": "I pressed Cancel and it deleted my chat: 5 bugs AI left in my code 😅",
+    "text": "Alter is my desktop app, and AI writes most of its code. In four months it got 1,881 commits, and...",
+    "url": "https://dev.to/beginnerdeveloper/i-pressed-cancel-and-it-deleted-my-chat-5-bugs-ai-left-in-my-code-4ijc",
+    "author": "Beginner Developer",
+    "authorUrl": "https://dev.to/beginnerdeveloper",
+    "dateISO": "2026-12-26T04:14:11Z",
+    "engagement": 0,
+    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
+    "tags": [
+     "ai",
+     "debugging",
+     "javascript",
+     "programming"
+    ]
+   },
+   {
+    "id": "dev:5374729",
+    "source": "devto",
+    "category": "se",
+    "title": "Building Static Guardrails Against SQLAlchemy Lazy-Loading N+1 Queries: Lessons from an AST Prototype",
+    "text": "確認した情報源と日付: Python公式 ast / sys.getrecursionlimit 仕様検索、SQLAlchemy (selectinload / joinedload /...",
+    "url": "https://dev.to/toai/building-static-guardrails-against-sqlalchemy-lazy-loading-n1-queries-lessons-from-an-ast-5263",
     "author": "PhenoX",
     "authorUrl": "https://dev.to/toai",
-    "dateISO": "2026-12-26T01:57:37Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
+    "dateISO": "2026-12-26T08:02:53Z",
+    "engagement": 1,
+    "engagementLabel": "❤️ 1 · 💬 0 · 6 دقائق قراءة",
     "tags": [
      "programming",
      "engineering",
@@ -5498,364 +5779,60 @@
     ]
    },
    {
-    "id": "dev:5372621",
+    "id": "dev:5374749",
     "source": "devto",
     "category": "se",
-    "title": "Streaming vs Non-Streaming LLM API Responses: What Actually Changes",
-    "text": "If you have ever built an LLM feature, you have made this choice by accident. You copied a snippet, saw stream: true or stream: false, and moved on. T",
-    "url": "https://dev.to/xsgunfzqkobl/streaming-vs-non-streaming-llm-api-responses-what-actually-changes-j4b",
-    "author": "张炜",
-    "authorUrl": "https://dev.to/xsgunfzqkobl",
-    "dateISO": "2026-12-26T02:02:33Z",
+    "title": "AI Coding at $100-$200 a Month: Who Needs It",
+    "text": "Claude Max and Ultra, ChatGPT Pro, Copilot Max, Google AI Ultra: when a $100-$200 AI plan pays off, and when buying extra credits is cheaper.",
+    "url": "https://dev.to/laia_vidal_geeknite/ai-coding-at-100-200-a-month-who-needs-it-216h",
+    "author": "Laia Vidal",
+    "authorUrl": "https://dev.to/laia_vidal_geeknite",
+    "dateISO": "2026-12-26T08:05:41Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 5 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
     "tags": [
      "ai",
-     "api",
      "programming",
+     "productivity",
      "devtools"
     ]
    },
    {
-    "id": "dev:5372642",
+    "id": "dev:5374298",
     "source": "devto",
     "category": "se",
-    "title": "Can one charging break cover four nights with a smart ring?",
-    "text": "Updated: 2026-12-26  TL;DR The best simulated plan uses only the break before night 3. Check the...",
-    "url": "https://dev.to/benny_w/can-one-charging-break-cover-four-nights-with-a-smart-ring-39m",
-    "author": "Ben Wu",
-    "authorUrl": "https://dev.to/benny_w",
-    "dateISO": "2026-12-26T02:04:45Z",
+    "title": "Interviewers Never Say \"Add a Queue.\" Learn to Hear the Symptom Instead",
+    "text": "A symptom-to-concept map for system design interviews, plus a runnable estimate that shows which number should drive your design.",
+    "url": "https://dev.to/aj0070/interviewers-never-say-add-a-queue-learn-to-hear-the-symptom-instead-5dc9",
+    "author": "Jash Ambaliya",
+    "authorUrl": "https://dev.to/aj0070",
+    "dateISO": "2026-12-26T06:53:53Z",
     "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 9 دقائق قراءة",
+    "engagementLabel": "❤️ 0 · 💬 0 · 6 دقائق قراءة",
     "tags": [
-     "algorithms",
+     "systemdesign",
+     "interview",
      "programming",
-     "python",
-     "testing"
+     "career"
     ]
    },
    {
-    "id": "dev:5372654",
+    "id": "dev:5374688",
     "source": "devto",
     "category": "se",
-    "title": "DateTime.add(Duration(days: 1)) is not tomorrow: the DST bug in our Dart habit streaks",
-    "text": "Our habit tracker counts streaks by walking from today back through the calendar. It passed every...",
-    "url": "https://dev.to/ricco020/datetimeadddurationdays-1-is-not-tomorrow-the-dst-bug-in-our-dart-habit-streaks-4gfb",
-    "author": "ricco020",
-    "authorUrl": "https://dev.to/ricco020",
-    "dateISO": "2026-12-26T02:06:40Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "dart",
-     "flutter",
-     "testing",
-     "programming"
-    ]
-   },
-   {
-    "id": "dev:5372549",
-    "source": "devto",
-    "category": "se",
-    "title": "Symmetric Error Shapes Without Exceptions or Result Monads",
-    "text": "Why Luam bans mixing boolean true with nil, err in return slot 1: pairing five domain-symmetric return shapes and void cli.main procedures with strict conditionals and static luam check verification.",
-    "url": "https://dev.to/ben_sivan_94f68a633875c91/symmetric-error-shapes-without-exceptions-or-result-monads-4ad2",
-    "author": "Ben Sivan",
-    "authorUrl": "https://dev.to/ben_sivan_94f68a633875c91",
-    "dateISO": "2026-12-26T01:53:08Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
-    "tags": [
-     "luam",
-     "errors",
-     "apidesign",
-     "programming"
-    ]
-   },
-   {
-    "id": "dev:5372622",
-    "source": "devto",
-    "category": "se",
-    "title": "Anacron's backdoor hid inside its own error message",
-    "text": "A year-old backdoor in Debian anacron hid a root payload hash inside an error message. I decoded the blob and checked the blast radius.",
-    "url": "https://dev.to/frankchu/anacrons-backdoor-hid-inside-its-own-error-message-1n24",
-    "author": "Frank Chu",
-    "authorUrl": "https://dev.to/frankchu",
-    "dateISO": "2026-12-26T02:02:39Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "programming",
-     "security",
-     "linux",
-     "discuss"
-    ]
-   },
-   {
-    "id": "dev:5372311",
-    "source": "devto",
-    "category": "se",
-    "title": "What a core banking system on IBM i actually does: accounts, EOD batch, GL and channels",
-    "text": "A vendor-neutral tour of core banking on IBM i: accounts, EOD batch, GL, channels, and the journaling and commitment control patterns behind them.",
-    "url": "https://dev.to/rainierio-dev/what-a-core-banking-system-on-ibm-i-actually-does-accounts-eod-batch-gl-and-channels-321g",
-    "author": "Rainierio.dev",
-    "authorUrl": "https://dev.to/rainierio-dev",
-    "dateISO": "2026-12-26T01:00:51Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 8 دقائق قراءة",
-    "tags": [
-     "ibmi",
-     "as400",
-     "programming",
-     "beginners"
-    ]
-   },
-   {
-    "id": "dev:5333928",
-    "source": "devto",
-    "category": "se",
-    "title": "Be honest: are you coding on Christmas?",
-    "text": "I looked up my own answer before asking you. My repos say never. My GitHub profile says 57 times last...",
-    "url": "https://dev.to/ianwieds/be-honest-are-you-coding-on-christmas-4i9f",
-    "author": "Ian",
-    "authorUrl": "https://dev.to/ianwieds",
-    "dateISO": "2026-12-25T19:00:00Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 3 دقائق قراءة",
-    "tags": [
-     "discuss",
-     "programming",
-     "productivity",
-     "webdev"
-    ]
-   },
-   {
-    "id": "dev:5372221",
-    "source": "devto",
-    "category": "se",
-    "title": "DeepSeek Search API Adds Image Search: $0.75 per 1,000 Requests and Region Cropping, but Image Links Expire in 7 Days",
-    "text": "DeepSeek added text-to-image and image-to-image search to its Search API on December 25, 2026 at $0.75 per 1,000 successful requests, up to 50 results, region cropping, 100 QPS shared limit, and image links that expire after 7 days. Pricing math versus Perplexity checked.",
-    "url": "https://dev.to/paullovelace/deepseek-search-api-adds-image-search-075-per-1000-requests-and-region-cropping-but-image-2mim",
-    "author": "Paul Lovelace",
-    "authorUrl": "https://dev.to/paullovelace",
-    "dateISO": "2026-12-26T00:36:35Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
-    "tags": [
-     "ai",
-     "api",
-     "programming",
-     "discuss"
-    ]
-   },
-   {
-    "id": "dev:5372667",
-    "source": "devto",
-    "category": "se",
-    "title": "Namespaces in Plan 9: Assembling a System Per Process",
-    "text": "Plan 9's biggest idea is that a process gets to decide what its whole computing environment looks...",
-    "url": "https://dev.to/vibe_coding_agency/namespaces-in-plan-9-assembling-a-system-per-process-3dcg",
-    "author": "Vibe Coding Agency",
-    "authorUrl": "https://dev.to/vibe_coding_agency",
-    "dateISO": "2026-12-26T02:08:31Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 9 دقائق قراءة",
-    "tags": [
-     "programming",
-     "unix",
-     "osdev",
-     "plan9"
-    ]
-   },
-   {
-    "id": "dev:5372658",
-    "source": "devto",
-    "category": "se",
-    "title": "Claude Code Multi-Agent Deep Dive (2): From Agent Type to On-Demand MCP",
-    "text": "Editor's note: This is an AI-assisted English adaptation. It distinguishes behavior in the current...",
-    "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-multi-agent-deep-dive-2-from-agent-type-to-on-demand-mcp-53j6",
-    "author": "Zhengxin",
-    "authorUrl": "https://dev.to/_94be737e156beb4d74df2",
-    "dateISO": "2026-12-26T02:07:00Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 4 دقائق قراءة",
-    "tags": [
-     "claude",
-     "ai",
-     "agents",
-     "programming"
-    ]
-   },
-   {
-    "id": "dev:5372661",
-    "source": "devto",
-    "category": "se",
-    "title": "Shared Memory and Barriers in CUDA Rust",
-    "text": "Shared memory is the main tool for fast intra-block cooperation on the GPU, and it comes with sharp...",
-    "url": "https://dev.to/vibe_coding_agency/shared-memory-and-barriers-in-cuda-rust-1ik2",
-    "author": "Vibe Coding Agency",
-    "authorUrl": "https://dev.to/vibe_coding_agency",
-    "dateISO": "2026-12-26T02:07:47Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 9 دقائق قراءة",
-    "tags": [
-     "rust",
-     "cuda",
-     "gpu",
-     "programming"
-    ]
-   },
-   {
-    "id": "dev:5372657",
-    "source": "devto",
-    "category": "se",
-    "title": "Generating 300 DPI Print-Ready Axial Hexagonal & Weave Mazes with KDP Bleed Margins in Pure SVG/PDF",
-    "text": "Most online maze tools render a fixed 72 DPI bitmap PNG onto a canvas and call it a day. When...",
-    "url": "https://dev.to/riverbuilds/generating-300-dpi-print-ready-axial-hexagonal-weave-mazes-with-kdp-bleed-margins-in-pure-svgpdf-4m33",
-    "author": "river",
-    "authorUrl": "https://dev.to/riverbuilds",
-    "dateISO": "2026-12-26T02:06:55Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
-    "tags": [
-     "javascript",
-     "programming",
-     "tools",
-     "tutorial"
-    ]
-   },
-   {
-    "id": "dev:5372651",
-    "source": "devto",
-    "category": "se",
-    "title": "2D Guillotine Sheet Cut-List Packing & 1/16-Inch US Cabinet Math in TypeScript",
-    "text": "Most generic woodworking calculators treat sheet goods as simple area division or work only in...",
-    "url": "https://dev.to/riverbuilds/2d-guillotine-sheet-cut-list-packing-116-inch-us-cabinet-math-in-typescript-1g9d",
-    "author": "river",
-    "authorUrl": "https://dev.to/riverbuilds",
-    "dateISO": "2026-12-26T02:06:08Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
-    "tags": [
-     "algorithms",
-     "programming",
-     "softwaredevelopment",
-     "typescript"
-    ]
-   },
-   {
-    "id": "dev:5372552",
-    "source": "devto",
-    "category": "se",
-    "title": "Modeling R-454B Dew/Bubble Temperature Glide & 40 CFR Part 82 Subpart B (EPA 609) Rules in Astro",
-    "text": "Ahead of the January 1, 2027 ESCO Section 608 10th Edition cutover, HVAC and automotive MVAC...",
-    "url": "https://dev.to/riverbuilds/modeling-r-454b-dewbubble-temperature-glide-40-cfr-part-82-subpart-b-epa-609-rules-in-astro-15ea",
-    "author": "river",
-    "authorUrl": "https://dev.to/riverbuilds",
-    "dateISO": "2026-12-26T01:53:30Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
-    "tags": [
-     "frontend",
-     "programming",
-     "typescript",
-     "webdev"
-    ]
-   },
-   {
-    "id": "dev:5372558",
-    "source": "devto",
-    "category": "se",
-    "title": "Staircase Raked-Wall Trigonometry (IRC Rise/Run) & Staggered Shiplap Offcut Reuse in Next.js",
-    "text": "Most online DIY trim calculators treat walls as flat rectangles and divide total square footage by...",
-    "url": "https://dev.to/riverbuilds/staircase-raked-wall-trigonometry-irc-riserun-staggered-shiplap-offcut-reuse-in-nextjs-2h91",
-    "author": "river",
-    "authorUrl": "https://dev.to/riverbuilds",
-    "dateISO": "2026-12-26T01:54:46Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
-    "tags": [
-     "nextjs",
-     "programming",
-     "softwaredevelopment",
-     "typescript"
-    ]
-   },
-   {
-    "id": "dev:5371403",
-    "source": "devto",
-    "category": "se",
-    "title": "Redpanda vs Apache Kafka: C++ Thread-per-Core Architecture vs JVM Zero-Copy PageCache",
-    "text": "Redpanda vs Apache Kafka: C++ Thread-per-Core Architecture vs JVM Zero-Copy PageCache       ...",
-    "url": "https://dev.to/grfdsasdvef/redpanda-vs-apache-kafka-c-thread-per-core-architecture-vs-jvm-zero-copy-pagecache-16g0",
-    "author": "Snowden SAY | Deep Systems Lab",
-    "authorUrl": "https://dev.to/grfdsasdvef",
-    "dateISO": "2026-12-25T21:17:24Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 9 دقائق قراءة",
-    "tags": [
-     "ai",
-     "programming",
-     "performance",
-     "architecture"
-    ]
-   },
-   {
-    "id": "dev:5369918",
-    "source": "devto",
-    "category": "se",
-    "title": "My Shazam clone told me Ed Sheeran was actually Taylor Swift in the hood",
-    "text": "It was a total mess. I played it a clip of \"Perfect\" by Ed Sheeran and my Shazam clone (I've named it...",
-    "url": "https://dev.to/missteaaa/my-shazam-clone-told-me-ed-sheeran-was-actually-taylor-swift-in-the-hood-cnh",
-    "author": "Mishty Panchal",
-    "authorUrl": "https://dev.to/missteaaa",
-    "dateISO": "2026-12-25T16:59:56Z",
-    "engagement": 1,
-    "engagementLabel": "❤️ 1 · 💬 2 · 5 دقائق قراءة",
-    "tags": [
-     "programming",
-     "python",
-     "showdev",
-     "beginners"
-    ]
-   },
-   {
-    "id": "dev:5371587",
-    "source": "devto",
-    "category": "se",
-    "title": "Interactive C++ Algorithm Visualizations Made by a Teacher",
-    "text": "Hello everyone!  I am a computer science teacher at a high school in Krakow, Poland. Over the past...",
-    "url": "https://dev.to/mateusz_zemla/interactive-c-algorithm-visualizations-made-by-a-teacher-23eo",
-    "author": "Mateusz Zemla",
-    "authorUrl": "https://dev.to/mateusz_zemla",
-    "dateISO": "2026-12-25T21:55:50Z",
-    "engagement": 0,
-    "engagementLabel": "❤️ 0 · 💬 0 · 1 دقائق قراءة",
-    "tags": [
-     "algorithms",
-     "cpp",
-     "education",
-     "programming"
-    ]
-   },
-   {
-    "id": "dev:5372226",
-    "source": "devto",
-    "category": "se",
-    "title": "Why does a Dec 26 post in Beijing show up on Dec 25 in New York?",
-    "text": "Your New York teammate sees December 25 in the scheduler. Your Beijing launch brief says December 26....",
-    "url": "https://dev.to/skillpi/why-does-a-dec-26-post-in-beijing-show-up-on-dec-25-in-new-york-94",
-    "author": "郭帅",
-    "authorUrl": "https://dev.to/_cc239b528a2a1b0a7240e6",
-    "dateISO": "2026-12-26T00:38:53Z",
+    "title": "The double-declining depreciation edge case that quietly breaks book value",
+    "text": "Depreciation looks like simple arithmetic until one method hits its floor. The two methods that come...",
+    "url": "https://dev.to/chinowcode/the-double-declining-depreciation-edge-case-that-quietly-breaks-book-value-42o0",
+    "author": "Chinow Code",
+    "authorUrl": "https://dev.to/chinowcode",
+    "dateISO": "2026-12-26T07:59:16Z",
     "engagement": 0,
     "engagementLabel": "❤️ 0 · 💬 0 · 2 دقائق قراءة",
     "tags": [
      "javascript",
-     "programming",
+     "webdev",
      "tutorial",
-     "webdev"
+     "programming"
     ]
    },
    {
@@ -5869,7 +5846,7 @@
     "authorUrl": "https://dev.to/ndcodes",
     "dateISO": "2026-12-19T18:19:54Z",
     "engagement": 145,
-    "engagementLabel": "❤️ 145 · 💬 306 · 4 دقائق قراءة",
+    "engagementLabel": "❤️ 145 · 💬 320 · 4 دقائق قراءة",
     "tags": [
      "discuss",
      "ai",
@@ -5887,8 +5864,8 @@
     "author": "Varshith V Hegde",
     "authorUrl": "https://dev.to/varshithvhegde",
     "dateISO": "2026-12-21T07:37:08Z",
-    "engagement": 73,
-    "engagementLabel": "❤️ 73 · 💬 49 · 4 دقائق قراءة",
+    "engagement": 76,
+    "engagementLabel": "❤️ 76 · 💬 49 · 4 دقائق قراءة",
     "tags": [
      "ai",
      "webdev",
@@ -5957,19 +5934,38 @@
     "id": "dev:5368516",
     "source": "devto",
     "category": "se",
-    "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+    "title": "i Was Learning Programming Wrong for 4 Years",
     "text": "A few days back, while learning networking, I had a very basic doubt.  If DNS already gave me the IP...",
     "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
     "author": "Taqui",
     "authorUrl": "https://dev.to/taqui",
     "dateISO": "2026-12-25T13:44:20Z",
-    "engagement": 22,
-    "engagementLabel": "❤️ 22 · 💬 1 · 7 دقائق قراءة",
+    "engagement": 28,
+    "engagementLabel": "❤️ 28 · 💬 3 · 7 دقائق قراءة",
     "tags": [
      "productivity",
      "programming",
-     "discuss",
-     "ai"
+     "network",
+     "beginners"
+    ]
+   },
+   {
+    "id": "dev:5362533",
+    "source": "devto",
+    "category": "se",
+    "title": "We're Using StoreString on the Wire Here",
+    "text": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs.",
+    "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+    "author": "Randal L. Schwartz",
+    "authorUrl": "https://dev.to/randalschwartz",
+    "dateISO": "2026-12-25T00:17:13Z",
+    "engagement": 13,
+    "engagementLabel": "❤️ 13 · 💬 11 · 6 دقائق قراءة",
+    "tags": [
+     "smalltalk",
+     "ai",
+     "programming",
+     "opensource"
     ]
    },
    {
@@ -5983,7 +5979,7 @@
     "authorUrl": "https://dev.to/akhourianmolkumar",
     "dateISO": "2026-12-20T10:39:02Z",
     "engagement": 54,
-    "engagementLabel": "❤️ 54 · 💬 67 · 2 دقائق قراءة",
+    "engagementLabel": "❤️ 54 · 💬 68 · 2 دقائق قراءة",
     "tags": [
      "discuss",
      "buildinpublic",
@@ -6039,8 +6035,8 @@
     "author": "Maxim Saplin",
     "authorUrl": "https://dev.to/maximsaplin",
     "dateISO": "2026-12-24T16:12:22Z",
-    "engagement": 25,
-    "engagementLabel": "❤️ 25 · 💬 26 · 7 دقائق قراءة",
+    "engagement": 26,
+    "engagementLabel": "❤️ 26 · 💬 27 · 7 دقائق قراءة",
     "tags": [
      "ai",
      "productivity",
@@ -6059,7 +6055,7 @@
     "authorUrl": "https://dev.to/shubham399",
     "dateISO": "2026-12-23T00:47:24Z",
     "engagement": 17,
-    "engagementLabel": "❤️ 17 · 💬 81 · 14 دقائق قراءة",
+    "engagementLabel": "❤️ 17 · 💬 82 · 14 دقائق قراءة",
     "tags": [
      "ai",
      "agents",
@@ -6097,7 +6093,7 @@
     "authorUrl": "https://dev.to/akhourianmolkumar",
     "dateISO": "2026-12-24T11:49:05Z",
     "engagement": 48,
-    "engagementLabel": "❤️ 48 · 💬 23 · 4 دقائق قراءة",
+    "engagementLabel": "❤️ 48 · 💬 24 · 4 دقائق قراءة",
     "tags": [
      "python",
      "security",
