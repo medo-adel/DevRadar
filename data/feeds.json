@@ -1,8 +1,26 @@
 {
- "fetchedAt": "2026-12-26T20:51:19.676Z",
+ "fetchedAt": "2026-12-27T00:42:55.507Z",
  "source": "feeds-snapshot",
  "categories": {
   "dotnet": [
+   {
+    "id": "feed:https://furry.engineer/@Flaky/117855071952134254",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "Been working on moving a project of mine from Spectre.Console to Avalonia. Got a bit annoying to deal with the console. Had Claude plop out ",
+    "text": "Been working on moving a project of mine from Spectre.Console to Avalonia. Got a bit annoying to deal with the console. Had Claude plop out the property printing code since Google didn't help, but the UI's all me. # dotnet # Avalonia # csharp",
+    "url": "https://furry.engineer/@Flaky/117855071952134254",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T22:54:42.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet",
+     "avalonia",
+     "csharp"
+    ]
+   },
    {
     "id": "feed:https://zhub.link/@habr/117852703113954570",
     "source": "feeds",
@@ -378,29 +396,6 @@
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@official_aptivi/117842188275478296",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "Our projects have finally reached a new level of stability! We are now building the foundations of our projects' future! # Aptivi # Nitrocid",
-    "text": "Our projects have finally reached a new level of stability! We are now building the foundations of our projects' future! # Aptivi # Nitrocid # NitrocidKS # KernelSimulator # csharp # programming # dotnet # TechNews # TechUpdates https:// officialaptivi.wordpress.com/2 026/12/24/building-the-foundations-for-our-projects-future/",
-    "url": "https://mastodon.social/@official_aptivi/117842188275478296",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-24T16:18:13.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "aptivi",
-     "nitrocid",
-     "nitrocidKs",
-     "KernelSimulator",
-     "csharp",
-     "programming",
-     "dotnet",
-     "technews"
-    ]
-   },
-   {
     "id": "feed:https://khalidabuhakmeh.com/posts/fix-cs0618-member-is-obsolete/",
     "source": "feeds",
     "category": "dotnet",
@@ -701,24 +696,6 @@
      "razor",
      "csharp",
      "static"
-    ]
-   },
-   {
-    "id": "feed:https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "C# Nullable Reference Types and #nullable enable Explained",
-    "text": "How C# nullable reference types work, what #nullable enable does, how to fix CS8618 without null!, and how to guide the compiler with attributes.",
-    "url": "https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/",
-    "author": "Khalid Abuhakmeh",
-    "authorUrl": "",
-    "dateISO": "2026-11-27T00:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Khalid Abuhakmeh",
-    "tags": [
-     "csharp",
-     "dotnet",
-     "tips"
     ]
    }
   ],
@@ -1101,6 +1078,321 @@
   ],
   "python": [
    {
+    "id": "feed:https://mastodon.social/@nearskill/117855414295317274",
+    "source": "feeds",
+    "category": "python",
+    "title": "120–250 USD/hr Remote | AFSIM Engineer Contract work with periodic Washington, D.C. sessions ✅ Python and C# simulation scripts in AFSIM ✅ C",
+    "text": "120–250 USD/hr Remote | AFSIM Engineer Contract work with periodic Washington, D.C. sessions ✅ Python and C# simulation scripts in AFSIM ✅ CI/CD practices for simulation projects ✅ Finding AI-agent failure modes beyond automated tests How do you surface edge cases in simulation work? 👉 Apply here: https:// nearskill.in/jobs/afsim-engine er-1bb4fe?utm_source=mastodon&utm_medium=social # WorkFromHome # Cicd # Python # RemoteJobs",
+    "url": "https://mastodon.social/@nearskill/117855414295317274",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-27T00:21:46.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "workfromhome",
+     "cicd",
+     "python",
+     "remotejobs"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.world/@jobsfordevelopers/117855351879108743",
+    "source": "feeds",
+    "category": "python",
+    "title": "Nuro is hiring Software Engineer, Performance Tooling and Infrastructure 🔧 # cplusplus # python # cicd # gcp # kubernetes # sql 🌎 Mountain",
+    "text": "Nuro is hiring Software Engineer, Performance Tooling and Infrastructure 🔧 # cplusplus # python # cicd # gcp # kubernetes # sql 🌎 Mountain View, California ⏰ Full-time 🏢 Nuro Job details https:// jobsfordevelopers.com/jobs/sof tware-engineer-performance-tooling-and-infrastructure-at-nuro-ai-apr-7-2026-7a4e48?utm_source=mastodon.world&utm_medium=social&utm_campaign=posting # jobalert # jobsearch # hiring",
+    "url": "https://mastodon.world/@jobsfordevelopers/117855351879108743",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-27T00:05:54.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "cplusplus",
+     "python",
+     "cicd",
+     "gcp",
+     "kubernetes",
+     "sql",
+     "jobalert",
+     "jobsearch"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/bbt-de/warum-belegt-ein-mit-claude-erstellter-veranstaltungsplan-einen-raum-doppelt-obwohl-die-antwort-in-44o1",
+    "source": "feeds",
+    "category": "python",
+    "title": "Warum belegt ein mit Claude erstellter Veranstaltungsplan einen Raum doppelt, obwohl die Antwort in deinen osFoundry-Notizen stand? https://",
+    "text": "Warum belegt ein mit Claude erstellter Veranstaltungsplan einen Raum doppelt, obwohl die Antwort in deinen osFoundry-Notizen stand? https:// dev.to/bbt-de/warum-belegt-ein -mit-claude-erstellter-veranstaltungsplan-einen-raum-doppelt-obwohl-die-antwort-in-44o1",
+    "url": "https://dev.to/bbt-de/warum-belegt-ein-mit-claude-erstellter-veranstaltungsplan-einen-raum-doppelt-obwohl-die-antwort-in-44o1",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T23:05:23.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "claude",
+     "planning",
+     "produktivitaet",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@datascienceplus/117855093333097556",
+    "source": "feeds",
+    "category": "python",
+    "title": "Spark DataFrames: Exploring Chicago Crimes https:// datascienceplus.com/spark-data frames-exploring-chicago-crimes/ # python",
+    "text": "Spark DataFrames: Exploring Chicago Crimes https:// datascienceplus.com/spark-data frames-exploring-chicago-crimes/ # python",
+    "url": "https://mastodon.social/@datascienceplus/117855093333097556",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T23:00:09.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@coatless/117855090717987621",
+    "source": "feeds",
+    "category": "python",
+    "title": "Open a data frame right on the page, sort it and select columns. Then + Code puts the code for that view into your cell. Docs for Python: ht",
+    "text": "Open a data frame right on the page, sort it and select columns. Then + Code puts the code for that view into your cell. Docs for Python: https:// quarto.thecoatlessprofessor.co m/pyodide/qpyodide-code-cell-demo.html#seeing-your-variables Docs for R: https:// quarto-webr.thecoatlessprofess or.com/qwebr-code-cell-demos.html#seeing-your-variables # python # pyodide # rstats # webr # webassembly",
+    "url": "https://mastodon.social/@coatless/117855090717987621",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T22:59:29.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "pyodide",
+     "rstats",
+     "webr",
+     "webassembly"
+    ]
+   },
+   {
+    "id": "feed:https://infosec.exchange/@ChickenPwny/117855011643676856",
+    "source": "feeds",
+    "category": "python",
+    "title": "Two AI agents can both see 1,000 tokens left and each reserve 600. I tested SQLite reservations against synchronized stale reads in 100 offl",
+    "text": "Two AI agents can both see 1,000 tokens left and each reserve 600. I tested SQLite reservations against synchronized stale reads in 100 offline trials. The article includes runnable Python, limitations, and an interactive demo. https:// charlesmcgowen.github.io/blog/ parallel-ai-agent-token-budget-python/ Medium: https:// medium.com/@charlesmcgowen/two -ai-agents-can-spend-the-same-token-budget-heres-how-i-stopped-it-7968b7d0d688 # Python # AIAgents # SQLite",
+    "url": "https://infosec.exchange/@ChickenPwny/117855011643676856",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T22:39:22.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "aiagents",
+     "sqlite"
+    ]
+   },
+   {
+    "id": "feed:https://polymaths.social/@rl_dane/statuses/01MAT5PBFMRFGS9TQ505H72PKX",
+    "source": "feeds",
+    "category": "python",
+    "title": "I seriously forgot how effortless slapping things together in # Python could be. I coded a graphic 5-7-5 breathing mindfulness program for m",
+    "text": "I seriously forgot how effortless slapping things together in # Python could be. I coded a graphic 5-7-5 breathing mindfulness program for my BBC micro:bit in like fifteen minutes, most of which was me fiddling with the ASCII art-ish graphics variables. This is # VibeCoding to me 🤣 (i.e., writing something in Python, rather than C) Source code here, no comments from the peanut gallery, please 😅 https://bin.benjaminhollon.com/nylvesslis.py # MicroBit # BBCMicroBit",
+    "url": "https://polymaths.social/@rl_dane/statuses/01MAT5PBFMRFGS9TQ505H72PKX",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:56:44.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "vibecoding",
+     "microbit",
+     "bbcmicrobit"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@coatless/117854842132633544",
+    "source": "feeds",
+    "category": "python",
+    "title": "An early look at sliders in quarto-webr. Drag one and the number in the R code changes. The plot follows. Docs: https:// quarto-webr.thecoat",
+    "text": "An early look at sliders in quarto-webr. Drag one and the number in the R code changes. The plot follows. Docs: https:// quarto-webr.thecoatlessprofess or.com/qwebr-code-cell-demos.html#sliders # rstats # webr # python # pyodide # wasm",
+    "url": "https://mastodon.social/@coatless/117854842132633544",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:56:16.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "rstats",
+     "webr",
+     "python",
+     "pyodide",
+     "wasm"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@coatless/117854835748249220",
+    "source": "feeds",
+    "category": "python",
+    "title": "You can see some wrong answers coming. Write a message for each one and students get it when they press Check. Docs: https:// quarto.thecoat",
+    "text": "You can see some wrong answers coming. Write a message for each one and students get it when they press Check. Docs: https:// quarto.thecoatlessprofessor.co m/pyodide/qpyodide-exercises.html # rstats # webr # python # pyodide # wasm",
+    "url": "https://mastodon.social/@coatless/117854835748249220",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:54:38.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "rstats",
+     "webr",
+     "python",
+     "pyodide",
+     "wasm"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@coatless/117854830530914161",
+    "source": "feeds",
+    "category": "python",
+    "title": "Press Expand and a cell takes the whole window, with its output next to the code. The list on the left goes to any other section. Docs for R",
+    "text": "Press Expand and a cell takes the whole window, with its output next to the code. The list on the left goes to any other section. Docs for R: https:// quarto-webr.thecoatlessprofess or.com/qwebr-expanded-view.html Docs for Python: https:// quarto.thecoatlessprofessor.co m/pyodide/qpyodide-expanded-view.html # rstats # webr # python # pyodide # wasm",
+    "url": "https://mastodon.social/@coatless/117854830530914161",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:53:19.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "rstats",
+     "webr",
+     "python",
+     "pyodide",
+     "wasm"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@coatless/117854807039674300",
+    "source": "feeds",
+    "category": "python",
+    "title": "New updates for my three Quarto extensions that put live code on a web page. Anyone can change your R or Python code, press Run and see thei",
+    "text": "New updates for my three Quarto extensions that put live code on a web page. Anyone can change your R or Python code, press Run and see their own result, with nothing to install. quarto-webr: https:// quarto-webr.thecoatlessprofess or.com/ quarto-pyodide: https:// quarto.thecoatlessprofessor.co m/pyodide/ panelize: https:// quarto.thecoatlessprofessor.co m/panelize/ Video (YT ~2.5 mins): https:// youtu.be/radkNsa80iw Code on GitHub quarto-webr: https:// github.com/coatless/quarto-webr quarto-pyodide: https:// github.com/coatless-quarto/pyo dide panelize: https:// github.com/coatless-quarto/pan elize # rstats # webr # Python # pyodide",
+    "url": "https://mastodon.social/@coatless/117854807039674300",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:47:20.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "rstats",
+     "python",
+     "webr",
+     "pyodide"
+    ]
+   },
+   {
+    "id": "feed:https://zhub.link/@habr/117854787121917989",
+    "source": "feeds",
+    "category": "python",
+    "title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам У системных интеграторов и в B2B-д",
+    "text": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача. Менеджеру в Telegram падает запрос от заказчика в свободном стиле: «нужен сервер 2U под виртуализацию, два процессора EPYC, 512 ГБ памяти, быстрые NVMe, пара сетевых карт 25GbE SFP28, самый дешевый рабочий вариант из наличия в Москве». Дальше начинается раскопка прайсов крупных дистрибьюторов: проверить сотни строк по нескольким веткам каталога, не перепутать остатки по складам и валюты, прикинуть аналоги, если точной позиции нет, и передать черновик пресейл-инженеру на проверку. Когда я нача",
+    "url": "https://zhub.link/@habr/117854787121917989",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:42:16.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "сезон_back_to_basics",
+     "llm",
+     "postgresql",
+     "b2b",
+     "python",
+     "архитектура",
+     "искусственный_интеллект",
+     "open_source"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh",
+    "source": "feeds",
+    "category": "python",
+    "title": "Why Two Posts an Hour Apart Share One Python Dict Key https:// dev.to/smtasker-official/why-t wo-posts-an-hour-apart-share-one-python-dict-k",
+    "text": "Why Two Posts an Hour Apart Share One Python Dict Key https:// dev.to/smtasker-official/why-t wo-posts-an-hour-apart-share-one-python-dict-key-4nhh",
+    "url": "https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:14:54.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "programming",
+     "testing",
+     "datetime"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/bbt-ko/acim-6sie-hanmadi-bonae-dumyeon-claude-codereul-deo-orae-sseulgga-osfoundryeseo-bol-susjaggaji-ddajyeo-bwassda-2f5p",
+    "source": "feeds",
+    "category": "python",
+    "title": "아침 6시에 한마디 보내 두면 Claude Code를 더 오래 쓸까? osFoundry에서 볼 숫자까지 따져 봤다 https:// dev.to/bbt-ko/acim-6sie-hanmad i-bonae-dumyeon-claude-codereul-deo-",
+    "text": "아침 6시에 한마디 보내 두면 Claude Code를 더 오래 쓸까? osFoundry에서 볼 숫자까지 따져 봤다 https:// dev.to/bbt-ko/acim-6sie-hanmad i-bonae-dumyeon-claude-codereul-deo-orae-sseulgga-osfoundryeseo-bol-susjaggaji-ddajyeo-bwassda-2f5p",
+    "url": "https://dev.to/bbt-ko/acim-6sie-hanmadi-bonae-dumyeon-claude-codereul-deo-orae-sseulgga-osfoundryeseo-bol-susjaggaji-ddajyeo-bwassda-2f5p",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:12:26.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "claude",
+     "AI",
+     "python",
+     "productivity"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@lobsters/117854660579796895",
+    "source": "feeds",
+    "category": "python",
+    "title": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks https:// lobste.rs/s/mgqnsc # ai # hardware # python https://www. mak",
+    "text": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks https:// lobste.rs/s/mgqnsc # ai # hardware # python https://www. makeartwithpython.com/blog/bui lding-a-skateboard-that-talks-trash/",
+    "url": "https://mastodon.social/@lobsters/117854660579796895",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:10:05.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "AI",
+     "hardware",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.online/@speculatrix/117854610736922027",
+    "source": "feeds",
+    "category": "python",
+    "title": "Initial steps to getting my # robot rolling. (Medium sub required.) https:// medium.com/machina-speculatrix /driving-a-dual-motor-controller",
+    "text": "Initial steps to getting my # robot rolling. (Medium sub required.) https:// medium.com/machina-speculatrix /driving-a-dual-motor-controller-with-a-raspberry-pi-pico-and-micropython-6a6a4fa9db80 # robotics # programming # python # micropython # maker # electronics # coding # raspberrypi # technology # tech # computer # homebrew # microcontrollers # hobby",
+    "url": "https://mastodon.online/@speculatrix/117854610736922027",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T20:57:25.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "robot",
+     "robotics",
+     "programming",
+     "python",
+     "micropython",
+     "maker",
+     "electronics",
+     "coding"
+    ]
+   },
+   {
     "id": "feed:https://mastodon.world/@jobsfordevelopers/117854408178599868",
     "source": "feeds",
     "category": "python",
@@ -1141,6 +1433,24 @@
     ]
    },
    {
+    "id": "feed:https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks https://www. makeartwithpython.com/blog/bui lding-a-skateboard-that-t",
+    "text": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks https://www. makeartwithpython.com/blog/bui lding-a-skateboard-that-talks-trash/",
+    "url": "https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T18:56:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "hardware",
+     "AI"
+    ]
+   },
+   {
     "id": "feed:https://mastodon.social/@fitomad/117854037613825125",
     "source": "feeds",
     "category": "python",
@@ -1157,329 +1467,6 @@
      "AI",
      "typescript",
      "python"
-    ]
-   },
-   {
-    "id": "feed:https://fosstodon.org/@ncopa/117854019167256656",
-    "source": "feeds",
-    "category": "python",
-    "title": "python 3.15 has been pushed to # AlpineLinux edge. Things may be a bit broken til everything python related is rebuilt (2722 packages). May ",
-    "text": "python 3.15 has been pushed to # AlpineLinux edge. Things may be a bit broken til everything python related is rebuilt (2722 packages). May take some days. # Python",
-    "url": "https://fosstodon.org/@ncopa/117854019167256656",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T18:26:58.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "alpinelinux",
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@teeeeeeeee/117853788234038325",
-    "source": "feeds",
-    "category": "python",
-    "title": "Native uncertainty quantification for time series with NGBoost https:// thierrymoudiki.github.io/blog/ 2025/10/08/r/python/ngboost-time-seri",
-    "text": "Native uncertainty quantification for time series with NGBoost https:// thierrymoudiki.github.io/blog/ 2025/10/08/r/python/ngboost-time-series # Python # DataScience # MachineLearning # rstats # Techtonique",
-    "url": "https://mastodon.social/@teeeeeeeee/117853788234038325",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T17:28:14.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "datascience",
-     "machinelearning",
-     "rstats",
-     "techtonique"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/mahmudumar/i-built-a-simple-note-taking-app-that-keeps-your-thoughts-private-51mk",
-    "source": "feeds",
-    "category": "python",
-    "title": "I Built a Simple Note-Taking App That Keeps Your Thoughts Private https:// dev.to/mahmudumar/i-built-a-si mple-note-taking-app-that-keeps-yo",
-    "text": "I Built a Simple Note-Taking App That Keeps Your Thoughts Private https:// dev.to/mahmudumar/i-built-a-si mple-note-taking-app-that-keeps-your-thoughts-private-51mk",
-    "url": "https://dev.to/mahmudumar/i-built-a-simple-note-taking-app-that-keeps-your-thoughts-private-51mk",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T17:12:35.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "notetaking",
-     "productivity",
-     "python",
-     "showdev"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/cloro/which-platform-tracks-how-often-chatgpt-mentions-my-brand-and-what-it-cites-5660",
-    "source": "feeds",
-    "category": "python",
-    "title": "Which platform tracks how often ChatGPT mentions my brand and what it cites? https:// dev.to/cloro/which-platform-tr acks-how-often-chatgpt-",
-    "text": "Which platform tracks how often ChatGPT mentions my brand and what it cites? https:// dev.to/cloro/which-platform-tr acks-how-often-chatgpt-mentions-my-brand-and-what-it-cites-5660",
-    "url": "https://dev.to/cloro/which-platform-tracks-how-often-chatgpt-mentions-my-brand-and-what-it-cites-5660",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T17:11:21.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "AI",
-     "API",
-     "seo",
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://igeek.gamer-geek-news.com/@feed/statuses/01MASK4GKWMJ77N3C48YRST5HC",
-    "source": "feeds",
-    "category": "python",
-    "title": "📰 The Best Strategy Release of 2026 Makes War Feel Like Monty Python 📰 Source: Latest Articles Feed 🔗 Link: https://www.dualshockers.com/",
-    "text": "📰 The Best Strategy Release of 2026 Makes War Feel Like Monty Python 📰 Source: Latest Articles Feed 🔗 Link: https://www.dualshockers.com/sea-power-ncma-best-strategy-release-2026-war-monty-python/ # Python",
-    "url": "https://igeek.gamer-geek-news.com/@feed/statuses/01MASK4GKWMJ77N3C48YRST5HC",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T16:32:25.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://fosstodon.org/@Reuven/117853563611078046",
-    "source": "feeds",
-    "category": "python",
-    "title": "We can rewrite yesterday's # Python further: def deco_output(func): def wrapper(*args): return f'func says {func(*args)}' return wrapper def",
-    "text": "We can rewrite yesterday's # Python further: def deco_output(func): def wrapper(*args): return f'func says {func(*args)}' return wrapper def add(x, y): return x + y add = deco_output(add) # redefine add to be wrapper?!? add(10, 20) # 'func says 30'",
-    "url": "https://fosstodon.org/@Reuven/117853563611078046",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T16:31:07.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://flipboard.social/@guiadeti/117853541943208636",
-    "source": "feeds",
-    "category": "python",
-    "title": "Engenheiro(a) de Software Python e Cloud – nível inicial Oportunidade remota nas Américas na Canonical para engenharia de software com Pytho",
-    "text": "Engenheiro(a) de Software Python e Cloud – nível inicial Oportunidade remota nas Américas na Canonical para engenharia de software com Python no Linux, Ubuntu e nuvens públicas. https:// guiadeti.com.br/vagas-emprego/ engenheiroa-de-software-python-e-cloud-nivel-inicial/ # linux # python # ubuntu",
-    "url": "https://flipboard.social/@guiadeti/117853541943208636",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T16:25:36.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "linux",
-     "python",
-     "ubuntu"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@treyhunner/117853456149568664",
-    "source": "feeds",
-    "category": "python",
-    "title": "Python Tip #360 (of 365): Turn dictionaries with fixed keys into a class. Dictionaries are great, but if your dictionaries are meant to have",
-    "text": "Python Tip #360 (of 365): Turn dictionaries with fixed keys into a class. Dictionaries are great, but if your dictionaries are meant to have very specific keys, it might make sense to use a class instead. This code loops over an iterable of rows where each row is represented by a dictionary: for row in rows: print(row[\"Event Name\"], row[\"Maximum Attendees\"]) Every function that uses these rows hard-codes strings that represent specific keys. 🧵 (1/5) # Python # DailyPythonTip",
-    "url": "https://mastodon.social/@treyhunner/117853456149568664",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T16:03:47.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "DailyPythonTip"
-    ]
-   },
-   {
-    "id": "feed:https://techhub.social/@yazad3/117853413722658203",
-    "source": "feeds",
-    "category": "python",
-    "title": "News for # Jetbrains product users, https:// thenewstack.io/jetbrains-agent ic-sdlc-announcement/ # IDE # intelliJ # PyCharm # WebStorm # da",
-    "text": "News for # Jetbrains product users, https:// thenewstack.io/jetbrains-agent ic-sdlc-announcement/ # IDE # intelliJ # PyCharm # WebStorm # datagrip # RubyMine # CLion # GoLand # Java # Python # WebDevelopment # DataEngineering # Ruby # C # Cpp # golang",
-    "url": "https://techhub.social/@yazad3/117853413722658203",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T15:53:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "jetbrains",
-     "ide",
-     "intellij",
-     "pycharm",
-     "webstorm",
-     "datagrip",
-     "rubymine",
-     "clion"
-    ]
-   },
-   {
-    "id": "feed:https://zhub.link/@habr/117853371534404501",
-    "source": "feeds",
-    "category": "python",
-    "title": "Зачем мы написали свой «Стенограф», если сервисов для расшифровки и так полно Задачу с заказчиком точно обсуждали, а в переписке ничего нет.",
-    "text": "Зачем мы написали свой «Стенограф», если сервисов для расшифровки и так полно Задачу с заказчиком точно обсуждали, а в переписке ничего нет. А, ну да, это было на созвоне... Теперь бы найти на каком и вспомнить, чем все закончилось. С этого начался «Стенограф»: сначала скрипт для поиска по записям, потом сервис с короткими итогами и связью с перепиской по проекту. Рассказываем, зачем сделали свой, хотя сервисов для расшифровки и так полно. https:// habr.com/ru/companies/amiga_ru /articles/1125494/ # python # mcp # whisper # транскрибация # расшифровка_созвонов # поиск_по_записям",
-    "url": "https://zhub.link/@habr/117853371534404501",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T15:42:16.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "поиск_по_записям",
-     "расшифровка_созвонов",
-     "транскрибация",
-     "whisper",
-     "mcp",
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://indieweb.social/@GandalfDG/117853349697349559",
-    "source": "feeds",
-    "category": "python",
-    "title": "I haven't been in the # gnome ecosystem for quite some time, but I'm happy with my decision to go with # PyGObject # GTK4 and # LibAdwaita f",
-    "text": "I haven't been in the # gnome ecosystem for quite some time, but I'm happy with my decision to go with # PyGObject # GTK4 and # LibAdwaita for my first real GUI project. With all of the heavy lifting happening in my # Rust backend, a little bit of # Python shouldn't be a problem. Having a UI to develop the library API against should result in an API that can be used for any frontend one could want. Excited to spend some time finally making something usable 😁",
-    "url": "https://indieweb.social/@GandalfDG/117853349697349559",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T15:36:43.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "gnome",
-     "pygobject",
-     "gtk4",
-     "libadwaita",
-     "rust",
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://zhub.link/@habr/117853253533466591",
-    "source": "feeds",
-    "category": "python",
-    "title": "Поверить алгеброй гармонию: ruTS, или зачем считать слоги в эпоху нейросетей «Звуки умертвив, музыку я разъял, как труп. Поверил я алгеброй ",
-    "text": "Поверить алгеброй гармонию: ruTS, или зачем считать слоги в эпоху нейросетей «Звуки умертвив, музыку я разъял, как труп. Поверил я алгеброй гармонию», - говорит пушкинский Сальери, и звучит это как признание в преступлении. С текстом так поступают давно и без угрызений совести: считают слоги, длину предложений, редкие слова, ударения - и получают числа, по которым видно, сложно ли написано, чей это стиль и каким размером написаны стихи Сегодня те же вопросы проще задать нейросети, и она охотно ответит, только во второй раз ответит уже иначе. Формула в этом смысле скучнее и надёжнее: на одном и том же тексте она всегда даёт одно число, и по нему видно, из чего оно сложилось, будь то длинные п",
-    "url": "https://zhub.link/@habr/117853253533466591",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T15:12:16.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "стиховедение",
-     "ruts",
-     "корпусная_лингвистика",
-     "статистика_текста",
-     "nlp",
-     "стилометрия",
-     "mcp",
-     "удобочитаемость"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/athlawange/turning-a-hackathon-build-log-into-a-multi-platform-creator-os-with-fastapi-sqlite-sarvam-ai-1d9p",
-    "source": "feeds",
-    "category": "python",
-    "title": "Turning a Hackathon Build Log into a Multi-Platform Creator OS with FastAPI, SQLite & Sarvam AI https:// dev.to/athlawange/turning-a-ha ckat",
-    "text": "Turning a Hackathon Build Log into a Multi-Platform Creator OS with FastAPI, SQLite & Sarvam AI https:// dev.to/athlawange/turning-a-ha ckathon-build-log-into-a-multi-platform-creator-os-with-fastapi-sqlite-sarvam-ai-1d9p",
-    "url": "https://dev.to/athlawange/turning-a-hackathon-build-log-into-a-multi-platform-creator-os-with-fastapi-sqlite-sarvam-ai-1d9p",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T15:07:19.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "AI",
-     "fastapi",
-     "python",
-     "showdev"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@hugovalters/117853166312395989",
-    "source": "feeds",
-    "category": "python",
-    "title": "Argocd drift reporter, 313 lines. Flags apps OutOfSync with Git, dumps diffs, logs repeated drift. Advanced GitOps debugging on Bluesky? No,",
-    "text": "Argocd drift reporter, 313 lines. Flags apps OutOfSync with Git, dumps diffs, logs repeated drift. Advanced GitOps debugging on Bluesky? No, just a script. # argocd # gitops # python https://www. valtersit.com/python/argocd-ap plication-outofsync-and-drift-reporter/",
-    "url": "https://mastodon.social/@hugovalters/117853166312395989",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T14:50:05.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "Argocd",
-     "gitops",
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@teeeeeeeee/117853109836340209",
-    "source": "feeds",
-    "category": "python",
-    "title": "rtopy (v0.1.1): calling R functions in Python https:// thierrymoudiki.github.io/blog/ 2024/03/04/python/r/rtopyintro # Python # DataScience ",
-    "text": "rtopy (v0.1.1): calling R functions in Python https:// thierrymoudiki.github.io/blog/ 2024/03/04/python/r/rtopyintro # Python # DataScience # MachineLearning # rstats # Techtonique",
-    "url": "https://mastodon.social/@teeeeeeeee/117853109836340209",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T14:35:43.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "datascience",
-     "machinelearning",
-     "rstats",
-     "techtonique"
-    ]
-   },
-   {
-    "id": "feed:https://social.hardlimit.com/@portada_hl/117853099406420991",
-    "source": "feeds",
-    "category": "python",
-    "title": "Clyde Datastruct muestra cómo dejar de usar el control web de FieldStation42 y pasar a un mando infrarrojo físico con la placa de expansión ",
-    "text": "Clyde Datastruct muestra cómo dejar de usar el control web de FieldStation42 y pasar a un mando infrarrojo físico con la placa de expansión del Orange Pi Zero 3. Primero activa el overlay de IR en Armbian y anota los códigos de sus botones con ir-keytable. Luego crea un servicio de systemd para que el receptor se configure solo al arrancar. Después baja su script de Python, le pega los códigos de su mando real y le dice a FieldStatio... # python # linux # systemd -> https:// hardlimit.com/?n=2760",
-    "url": "https://social.hardlimit.com/@portada_hl/117853099406420991",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T14:33:04.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "linux",
-     "systemd"
-    ]
-   },
-   {
-    "id": "feed:https://mathstodon.xyz/@guetto/117853096348608766",
-    "source": "feeds",
-    "category": "python",
-    "title": "@ hosford42 No experience programming in tablets. I would recommend you to buy her a Raspberrypi or equivalent. Turtle module as someone say",
-    "text": "@ hosford42 No experience programming in tablets. I would recommend you to buy her a Raspberrypi or equivalent. Turtle module as someone says is a good start. I'm on a phone now, let me check when I'm at my laptop and send you some links I used with my kids. The # Raspberrypi Foundation had nice starting projects for Python and Scratch useful for any platform. The # RPi is also nice for physical computing, you can put some hats with leds and sensors, that is rewarding for learning # python",
-    "url": "https://mathstodon.xyz/@guetto/117853096348608766",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T14:32:17.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "rpi",
-     "raspberrypi"
     ]
    },
    {
@@ -3002,6 +2989,130 @@
   ],
   "se": [
    {
+    "id": "feed:https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+    "source": "feeds",
+    "category": "se",
+    "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+    "text": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding coding agents with the available evidence. By Bruno Couriol",
+    "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+    "author": "Bruno Couriol",
+    "authorUrl": "",
+    "dateISO": "2026-12-27T00:40:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · InfoQ Architecture",
+    "tags": [
+     "TypeScript",
+     "AI Assisted Coding",
+     "JavaScript",
+     "Rust",
+     "Ruby",
+     "Architecture & Design",
+     "Development",
+     "news"
+    ]
+   },
+   {
+    "id": "feed:https://welley.social/g/hndigest/@best/posts/pt_01matbm0ezeqh8mck8kh61h938",
+    "source": "feeds",
+    "category": "se",
+    "title": "How Coding with AI Made Me a Dumber Software Engineer youtube.com · 10 points · 0 comments · HN thread TL;DR A YouTube video titled \"How Cod",
+    "text": "How Coding with AI Made Me a Dumber Software Engineer youtube.com · 10 points · 0 comments · HN thread TL;DR A YouTube video titled \"How Coding with AI Made Me a Dumber Software Engineer\" argues that relying on AI coding tools weakens the author's own engineering skills. The page as captured contains only YouTube footer text, so the video's actual content could not be read. The video's title claims that coding with AI reduced the speaker's skill as a software engineer. The captured page shows only YouTube site navigation and footer links, with no transcript or description. The story has 10 points on Hacker News and no comments at the time of capture. Discussion The thread has no comments yet",
+    "url": "https://welley.social/g/hndigest/@best/posts/pt_01matbm0ezeqh8mck8kh61h938",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T23:40:18.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "AI",
+     "coding",
+     "skills",
+     "softwareengineering",
+     "youtube"
+    ]
+   },
+   {
+    "id": "feed:https://welley.social/g/hndigest/@best/posts/pt_01matage2ye9rrbvavbzvkvvv1",
+    "source": "feeds",
+    "category": "se",
+    "title": "Embrace the suck arslan.io · 56 points · 55 comments · HN thread TL;DR Armin Ronacher ( arslan.io ) argues that developers should stop writi",
+    "text": "Embrace the suck arslan.io · 56 points · 55 comments · HN thread TL;DR Armin Ronacher ( arslan.io ) argues that developers should stop writing code by hand and adopt coding agents, since they are paid to solve business problems and agents are the best available tool for that. He frames the resulting change as something to accept and even appreciate, using the military phrase \"embrace the suck\". The thread is a split debate: some commenters agree and report gains, while many push back on job loss, the role of AI companies, and the framing itself. Software engineering is defined by constraints like safety, performance, cost and time; writing code is only one part of the job. The author argues ",
+    "url": "https://welley.social/g/hndigest/@best/posts/pt_01matage2ye9rrbvavbzvkvvv1",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T23:20:53.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "agents",
+     "AIcoding",
+     "careers",
+     "futureofwork",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "feed:https://welley.social/g/hndigest/@best30/posts/pt_01mat4sdknejmvtwjj2yx2vy9r",
+    "source": "feeds",
+    "category": "se",
+    "title": "Ask HN: What is with the whole stop reading code posts? 210 points · 200 comments TL;DR A text post by a developer who argues that reading c",
+    "text": "Ask HN: What is with the whole stop reading code posts? 210 points · 200 comments TL;DR A text post by a developer who argues that reading code remains the most precise way to specify and understand a program, and that LLM-generated code still needs to be read, against a trend of posts saying code no longer needs reading. The thread, with about 200 comments, splits between people who still review closely, people who have stopped reading and rely on tests or summaries, and critics who see the trend as marketing or incentive-driven. OP claims reading code is as fast as reading docs for an expert and gives the most precise mental model, since code captures nuances that documentation skips. OP a",
+    "url": "https://welley.social/g/hndigest/@best30/posts/pt_01mat4sdknejmvtwjj2yx2vy9r",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:40:56.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "accountability",
+     "aiprogramming",
+     "codereview",
+     "hype",
+     "LLMs",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@Remotely/117854653430576139",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Senior Software Engineer at Episode Six. ✅ Apply here: https:// jobicy.com/jobs/171980-senior- software-engineer-45 # RemoteJobs # ",
+    "text": "⚡ Remote Senior Software Engineer at Episode Six. ✅ Apply here: https:// jobicy.com/jobs/171980-senior- software-engineer-45 # RemoteJobs # SoftwareJobs # RemoteDeveloper # SoftwareEngineering # SoftwareDeveloper",
+    "url": "https://mastodon.social/@Remotely/117854653430576139",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T21:08:16.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "remotejobs",
+     "softwarejobs",
+     "remotedeveloper",
+     "softwareengineering",
+     "softwaredeveloper"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@Remotely/117854594511120746",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Staff Applied AI Engineer at Playlab. ✅ Apply here: https:// jobicy.com/jobs/171976-staff-a pplied-ai-engineer-3 # RemoteJobs # Tec",
+    "text": "⚡ Remote Staff Applied AI Engineer at Playlab. ✅ Apply here: https:// jobicy.com/jobs/171976-staff-a pplied-ai-engineer-3 # RemoteJobs # TechJobs # SoftwareJobs # DeveloperJobs # SoftwareEngineering",
+    "url": "https://mastodon.social/@Remotely/117854594511120746",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-26T20:53:17.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "remotejobs",
+     "techjobs",
+     "softwarejobs",
+     "developerjobs",
+     "softwareengineering"
+    ]
+   },
+   {
     "id": "feed:https://mastodon.social/@Remotely/117854538648066776",
     "source": "feeds",
     "category": "se",
@@ -3034,14 +3145,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
+     "Model Inference",
      "Kubernetes",
      "Netflix",
      "Large language models",
-     "Model Inference",
      "QCon AI New York 2026",
      "AI Architecture",
-     "AI, ML & Data Engineering",
-     "Architecture & Design"
+     "Architecture & Design",
+     "AI, ML & Data Engineering"
     ]
    },
    {
@@ -3327,104 +3438,6 @@
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@Remotely/117852331134149476",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Engineering Intern – Gen AI for FP&A Platform at Drivetrain. ✅ Apply here: https:// jobicy.com/jobs/171813-enginee ring-intern-gen-",
-    "text": "⚡ Remote Engineering Intern – Gen AI for FP&A Platform at Drivetrain. ✅ Apply here: https:// jobicy.com/jobs/171813-enginee ring-intern-gen-ai-for-fp-a-platform # RemoteJobs # SoftwareJobs # EngineeringJobs # TechJobs # SoftwareEngineering",
-    "url": "https://mastodon.social/@Remotely/117852331134149476",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T11:17:41.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwarejobs",
-     "EngineeringJobs",
-     "techjobs",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@devozone/117852028775861977",
-    "source": "feeds",
-    "category": "se",
-    "title": "Android Engineer II (AI Momentum) - Whoop - Boston, Massachusetts, United States Connecting Developers with Opportunities: Unlock Your Codin",
-    "text": "Android Engineer II (AI Momentum) - Whoop - Boston, Massachusetts, United States Connecting Developers with Opportunities: Unlock Your Coding Potential # DevJobs # DeveloperJobs # TechJobs # SoftwareEngineering # FediHire # GetFediHired https://www. devo.zone/jobs/android-enginee r-ii-ai-momentum-78e7c45d?utm_source=mastodon&utm_medium=devo.zone&utm_campaign=post",
-    "url": "https://mastodon.social/@devozone/117852028775861977",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T10:00:47.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "devjobs",
-     "developerjobs",
-     "techjobs",
-     "softwareengineering",
-     "FediHire",
-     "getfedihired"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117851971914866683",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Staff Engineer – Telematics at Samsara. ✅ Apply here: https:// jobicy.com/jobs/171796-staff-e ngineer-telematics-3 # RemoteJobs # S",
-    "text": "⚡ Remote Staff Engineer – Telematics at Samsara. ✅ Apply here: https:// jobicy.com/jobs/171796-staff-e ngineer-telematics-3 # RemoteJobs # SoftwareJobs # SoftwareEngineering # TechJobs # RemoteDeveloper",
-    "url": "https://mastodon.social/@Remotely/117851971914866683",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T09:46:20.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwarejobs",
-     "softwareengineering",
-     "techjobs",
-     "remotedeveloper"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@nobsagile/117851932938246149",
-    "source": "feeds",
-    "category": "se",
-    "title": "Stop talking about LLMs all day. You backed yourselves into that corner. Use them or don't, it's your call. Just don't let vendors sweet-tal",
-    "text": "Stop talking about LLMs all day. You backed yourselves into that corner. Use them or don't, it's your call. Just don't let vendors sweet-talk you: the savings are smaller than they claim. Imagine you'd spent that time and money on feedback from your users. Or on fixing how your team works. You'd have a much better product. LLM talk is drowning out what agile work is about: ship something small, listen to your users, react. Everything else is tooling. # SoftwareEngineering # LLM",
-    "url": "https://mastodon.social/@nobsagile/117851932938246149",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T09:36:25.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "softwareengineering",
-     "llm"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117851894414979052",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Forward Deployed Engineer – Curveglass at AE Studio. ✅ Apply here: https:// jobicy.com/jobs/171791-forward -deployed-engineer-curve",
-    "text": "⚡ Remote Forward Deployed Engineer – Curveglass at AE Studio. ✅ Apply here: https:// jobicy.com/jobs/171791-forward -deployed-engineer-curveglass # RemoteJobs # SoftwareDeveloper # SoftwareEngineering # DeveloperJobs # RemoteDeveloper",
-    "url": "https://mastodon.social/@Remotely/117851894414979052",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-26T09:26:37.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwaredeveloper",
-     "softwareengineering",
-     "developerjobs",
-     "remotedeveloper"
-    ]
-   },
-   {
     "id": "feed:https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
     "source": "feeds",
     "category": "se",
@@ -3438,10 +3451,10 @@
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
      "Report",
-     "Product Radar",
      "Cloudflare",
-     "Architecture & Design",
+     "Product Radar",
      "Development",
+     "Architecture & Design",
      "news"
     ]
    },
@@ -3458,13 +3471,13 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Elasticity",
-     "Availability",
      "Elastic Block Storage",
-     "FinOps",
+     "Cloud Architecture",
      "AWS",
      "Cloud",
-     "Cloud Architecture",
+     "Elasticity",
+     "Availability",
+     "FinOps",
      "DevOps"
     ]
    },
@@ -3483,12 +3496,12 @@
     "tags": [
      "Management",
      "Transcripts",
-     "Prioritization",
+     "Refactoring",
      "QCon London 2026",
+     "Prioritization",
      "Code Generation",
      "Technical Debt",
-     "Refactoring",
-     "Architecture"
+     "Leadership"
     ]
    },
    {
@@ -3504,14 +3517,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "MySQL",
-     "Amazon RDS",
      "Sharding",
-     "Postgres",
+     "MySQL",
      "AWS",
-     "Relational Databases",
+     "Postgres",
      "Cloud",
-     "AI, ML & Data Engineering"
+     "Amazon RDS",
+     "Relational Databases",
+     "Architecture & Design"
     ]
    },
    {
@@ -3527,14 +3540,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "S3",
+     "Data Lake",
      "Java",
      "AI Coding",
-     "Performance & Scalability",
      "Apache Parquet",
-     "Data Lake",
-     "AI, ML & Data Engineering",
-     "Architecture & Design"
+     "S3",
+     "Performance & Scalability",
+     "Architecture & Design",
+     "Development"
     ]
    },
    {
@@ -3564,14 +3577,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Green Software",
-     "AI Assisted Coding",
-     "Cell-Based Architecture",
-     "Context Engineering",
-     "Spec Driven Development",
-     "Sociotechnical Architecture",
-     "Privacy",
-     "Architecture Decision Records"
+     "InfoQ Trends Report",
+     "Quantum Computing",
+     "Retrieval-Augmented Generation",
+     "Micro Frontends",
+     "Durable Execution",
+     "OpenTelemetry",
+     "InfoQ Trends Report 2026",
+     "Modular Monolith"
     ]
    },
    {
@@ -3589,9 +3602,9 @@
     "tags": [
      "QCon AI New York 2026",
      "Agentic AI Architecture",
-     "AI, ML & Data Engineering",
-     "Development",
      "Architecture & Design",
+     "Development",
+     "AI, ML & Data Engineering",
      "news"
     ]
    },
@@ -3608,14 +3621,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "MacOS",
-     "AI coding agents",
-     "Rust",
      "Cross Platform",
-     "React",
-     "Linux",
+     "MacOS",
+     "Android",
      "Mobile",
-     "Windows"
+     "Windows",
+     "Linux",
+     "iOS",
+     "Rust"
     ]
    },
    {
@@ -3631,14 +3644,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Continuous Integration",
-     "DevSecOps",
-     "Governance",
-     "Compliance",
-     "QCon London 2026",
      "Transcripts",
-     "Software Supply Chain",
-     "Continuous Delivery"
+     "DevSecOps",
+     "Compliance",
+     "Continuous Integration",
+     "QCon London 2026",
+     "Governance",
+     "Continuous Delivery",
+     "Software Supply Chain"
     ]
    },
    {
@@ -3668,12 +3681,12 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
+     "QCon Certification Program",
+     "Domain Driven Design",
+     "Agents",
+     "Architecture ICSAET",
      "Legacy Code",
      "Service Discovery",
-     "Architecture ICSAET",
-     "QCon Certification Program",
-     "Agents",
-     "Domain Driven Design",
      "Architecture",
      "Architecture & Design"
     ]
@@ -3705,14 +3718,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Grails",
-     "Eclipse Conatia",
-     "JDK 28",
      "Jakarta EE",
+     "JDK 28",
      "Java",
+     "Grails",
      "Micronaut",
+     "JDK 29",
      "Eclipse JNoSQL",
-     "EclipseStore"
+     "LangChain4j"
     ]
    },
    {
@@ -3728,14 +3741,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Safety",
+     "Real Time",
      "Apache Flink",
      "Event Driven Architecture",
-     "Event Stream Processing",
-     "Apache",
+     "Safety",
      "Trust",
-     "SQL",
-     "Architecture"
+     "Apache",
+     "Event Stream Processing",
+     "SQL"
     ]
    },
    {
@@ -3753,35 +3766,12 @@
     "tags": [
      "Cloud Native Architecture",
      "Design Systems",
+     "The InfoQ Podcast",
      "Architecture Decision Records",
      "Architecture",
-     "The InfoQ Podcast",
-     "AI, ML & Data Engineering",
      "Architecture & Design",
+     "AI, ML & Data Engineering",
      "podcast"
-    ]
-   },
-   {
-    "id": "feed:https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-    "source": "feeds",
-    "category": "se",
-    "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-    "text": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
-    "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-    "author": "Sergio De Simone",
-    "authorUrl": "",
-    "dateISO": "2026-12-20T18:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · InfoQ Architecture",
-    "tags": [
-     "AI coding agents",
-     "copilot",
-     "Large language models",
-     "github",
-     "AI, ML & Data Engineering",
-     "Architecture & Design",
-     "Development",
-     "news"
     ]
    },
    {
