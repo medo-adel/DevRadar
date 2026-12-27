@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T19:42:51.446Z",
+ "fetchedAt": "2026-12-27T23:49:20.881Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -324,20 +324,6 @@
     "engagement": 4,
     "engagementLabel": "▲ 4 نقطة · 💬 1",
     "tags": []
-   },
-   {
-    "id": "hn:49983139",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "A faster, lighter C# Dev Kit",
-    "text": "",
-    "url": "https://devblogs.microsoft.com/dotnet/faster-lighter-csharp-dev-kit/",
-    "author": "doomroot13",
-    "authorUrl": "https://news.ycombinator.com/user?id=doomroot13",
-    "dateISO": "2026-10-06T19:48:33Z",
-    "engagement": 4,
-    "engagementLabel": "▲ 4 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "angular": [
@@ -536,79 +522,51 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
+   }
+  ],
+  "python": [
    {
-    "id": "hn:49278224",
+    "id": "hn:51078413",
     "source": "hn",
-    "category": "angular",
-    "title": "Show HN: We revived the archived Kubernetes Dashboard (Angular 16 → 22)",
+    "category": "python",
+    "title": "Late-bound argument defaults for Python",
     "text": "",
-    "url": "https://github.com/isms-core-project/kubernetes-dashboard",
-    "author": "isms-core-adm",
-    "authorUrl": "https://news.ycombinator.com/user?id=isms-core-adm",
-    "dateISO": "2026-08-12T20:39:02Z",
+    "url": "https://lwn.net/Articles/1112333/",
+    "author": "PaulHoule",
+    "authorUrl": "https://news.ycombinator.com/user?id=PaulHoule",
+    "dateISO": "2026-12-27T21:30:35Z",
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
    },
    {
-    "id": "hn:49113848",
+    "id": "hn:51077719",
     "source": "hn",
-    "category": "angular",
-    "title": "Show HN: APIgen – Generate Fusio REST APIs and Angular UIs from TypeSchema",
+    "category": "python",
+    "title": "Modernising Speed.python.org",
     "text": "",
-    "url": "https://apigen.app/",
-    "author": "k42b3",
-    "authorUrl": "https://news.ycombinator.com/user?id=k42b3",
-    "dateISO": "2026-07-30T18:35:04Z",
+    "url": "https://blog.python.org/2026/12/spe-refresh/",
+    "author": "ndr",
+    "authorUrl": "https://news.ycombinator.com/user?id=ndr",
+    "dateISO": "2026-12-27T20:15:51Z",
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
    },
    {
-    "id": "hn:48808677",
+    "id": "hn:51077479",
     "source": "hn",
-    "category": "angular",
-    "title": "Threadplane: Angular agent UI framework graded A for supply-chain trust",
+    "category": "python",
+    "title": "Local-first 5-agent hypothesis loop for Obsidian, pure Python stdlib",
     "text": "",
-    "url": "https://threadplane.ai/blog/threadplane-earns-grade-a-hvtrust",
-    "author": "brian_love",
-    "authorUrl": "https://news.ycombinator.com/user?id=brian_love",
-    "dateISO": "2026-07-06T18:37:09Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:48759769",
-    "source": "hn",
-    "category": "angular",
-    "title": "Show HN: Domternal – headless rich-text editor for Angular/React/Vue/Vanilla",
-    "text": "",
-    "url": "https://domternal.dev/",
-    "author": "thomasnowhere",
-    "authorUrl": "https://news.ycombinator.com/user?id=thomasnowhere",
-    "dateISO": "2026-07-02T11:31:19Z",
+    "url": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian",
+    "author": "meitzcraft7",
+    "authorUrl": "https://news.ycombinator.com/user?id=meitzcraft7",
+    "dateISO": "2026-12-27T19:51:43Z",
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
    },
-   {
-    "id": "hn:48700293",
-    "source": "hn",
-    "category": "angular",
-    "title": "NestJS and Angular SaaS Starter Kit (MIT)",
-    "text": "",
-    "url": "https://github.com/sayahweb2-png/saas-starter-lite",
-    "author": "firas_sayah",
-    "authorUrl": "https://news.ycombinator.com/user?id=firas_sayah",
-    "dateISO": "2026-06-27T17:58:24Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   }
-  ],
-  "python": [
    {
     "id": "hn:51077334",
     "source": "hn",
@@ -619,8 +577,8 @@
     "author": "Bluestein",
     "authorUrl": "https://news.ycombinator.com/user?id=Bluestein",
     "dateISO": "2026-12-27T19:37:27Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 1",
     "tags": []
    },
    {
@@ -943,48 +901,6 @@
     "dateISO": "2026-12-20T01:29:09Z",
     "engagement": 5,
     "engagementLabel": "▲ 5 نقطة · 💬 4",
-    "tags": []
-   },
-   {
-    "id": "hn:50969392",
-    "source": "hn",
-    "category": "python",
-    "title": "Securing Python projects from supply-chain attacks",
-    "text": "",
-    "url": "https://astral.sh/blog/securing-from-supply-chain-attacks",
-    "author": "rbanffy",
-    "authorUrl": "https://news.ycombinator.com/user?id=rbanffy",
-    "dateISO": "2026-12-19T19:57:42Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50969244",
-    "source": "hn",
-    "category": "python",
-    "title": "Python projects don't switch libraries. New ones pick FastAPI, httpx and Typer",
-    "text": "",
-    "url": "https://py-code.org/blog/python-library-adoption-pypi/",
-    "author": "rbanffy",
-    "authorUrl": "https://news.ycombinator.com/user?id=rbanffy",
-    "dateISO": "2026-12-19T19:46:29Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 1",
-    "tags": []
-   },
-   {
-    "id": "hn:50966681",
-    "source": "hn",
-    "category": "python",
-    "title": "Zero-Dependency Python Verifier for MCP, Know-Your-Agent and EU CRA SBoM",
-    "text": "",
-    "url": "https://github.com/David-Porto-Baraldes/Viveka_Web",
-    "author": "homouniversalis",
-    "authorUrl": "https://news.ycombinator.com/user?id=homouniversalis",
-    "dateISO": "2026-12-19T16:21:35Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
    }
   ],
