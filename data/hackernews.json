@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T14:30:36.419Z",
+ "fetchedAt": "2026-12-27T19:42:51.446Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -296,6 +296,48 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:50083976",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "TypeScript compiler ported to C# via Codex (as proof of concept)",
+    "text": "",
+    "url": "https://github.com/stepwisehq/typescript-dotnet",
+    "author": "pjmlp",
+    "authorUrl": "https://news.ycombinator.com/user?id=pjmlp",
+    "dateISO": "2026-10-14T07:57:02Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 1",
+    "tags": []
+   },
+   {
+    "id": "hn:50071094",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "Port of the TypeScript compiler, checker and lsp to C#",
+    "text": "",
+    "url": "https://github.com/stepwisehq/typescript-dotnet",
+    "author": "gzapp",
+    "authorUrl": "https://news.ycombinator.com/user?id=gzapp",
+    "dateISO": "2026-10-13T13:07:14Z",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 1",
+    "tags": []
+   },
+   {
+    "id": "hn:49983139",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "A faster, lighter C# Dev Kit",
+    "text": "",
+    "url": "https://devblogs.microsoft.com/dotnet/faster-lighter-csharp-dev-kit/",
+    "author": "doomroot13",
+    "authorUrl": "https://news.ycombinator.com/user?id=doomroot13",
+    "dateISO": "2026-10-06T19:48:33Z",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "angular": [
@@ -550,9 +592,37 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:48700293",
+    "source": "hn",
+    "category": "angular",
+    "title": "NestJS and Angular SaaS Starter Kit (MIT)",
+    "text": "",
+    "url": "https://github.com/sayahweb2-png/saas-starter-lite",
+    "author": "firas_sayah",
+    "authorUrl": "https://news.ycombinator.com/user?id=firas_sayah",
+    "dateISO": "2026-06-27T17:58:24Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51077334",
+    "source": "hn",
+    "category": "python",
+    "title": "trackio is a lightweight, free experiment tracking Python library",
+    "text": "",
+    "url": "https://huggingface.co/docs/trackio/index",
+    "author": "Bluestein",
+    "authorUrl": "https://news.ycombinator.com/user?id=Bluestein",
+    "dateISO": "2026-12-27T19:37:27Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51069868",
     "source": "hn",
@@ -913,34 +983,6 @@
     "author": "homouniversalis",
     "authorUrl": "https://news.ycombinator.com/user?id=homouniversalis",
     "dateISO": "2026-12-19T16:21:35Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50962903",
-    "source": "hn",
-    "category": "python",
-    "title": "Show HN: Purgedcv - Python cross-validation for time series without leakage",
-    "text": "",
-    "url": "https://github.com/eslazarev/purged-cross-validation",
-    "author": "elazarev",
-    "authorUrl": "https://news.ycombinator.com/user?id=elazarev",
-    "dateISO": "2026-12-19T08:17:48Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 1",
-    "tags": []
-   },
-   {
-    "id": "hn:50962705",
-    "source": "hn",
-    "category": "python",
-    "title": "Porting a Python DNS Server to Rattle",
-    "text": "",
-    "url": "https://twitter.com/john_lam/status/2134065894167097598",
-    "author": "kasperni",
-    "authorUrl": "https://news.ycombinator.com/user?id=kasperni",
-    "dateISO": "2026-12-19T07:49:53Z",
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
