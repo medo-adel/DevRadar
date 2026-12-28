@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-27T23:49:20.881Z",
+ "fetchedAt": "2026-12-28T06:17:42.283Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -296,34 +296,6 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:50083976",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "TypeScript compiler ported to C# via Codex (as proof of concept)",
-    "text": "",
-    "url": "https://github.com/stepwisehq/typescript-dotnet",
-    "author": "pjmlp",
-    "authorUrl": "https://news.ycombinator.com/user?id=pjmlp",
-    "dateISO": "2026-10-14T07:57:02Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 1",
-    "tags": []
-   },
-   {
-    "id": "hn:50071094",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "Port of the TypeScript compiler, checker and lsp to C#",
-    "text": "",
-    "url": "https://github.com/stepwisehq/typescript-dotnet",
-    "author": "gzapp",
-    "authorUrl": "https://news.ycombinator.com/user?id=gzapp",
-    "dateISO": "2026-10-13T13:07:14Z",
-    "engagement": 4,
-    "engagementLabel": "▲ 4 نقطة · 💬 1",
-    "tags": []
    }
   ],
   "angular": [
@@ -494,37 +466,37 @@
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
-   },
+   }
+  ],
+  "python": [
    {
-    "id": "hn:49845002",
+    "id": "hn:51081239",
     "source": "hn",
-    "category": "angular",
-    "title": "An update on Angular's TypeScript 7-powered Compiler",
+    "category": "python",
+    "title": "Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI",
     "text": "",
-    "url": "https://blog.angular.dev/an-update-on-angulars-typescript-7-powered-compiler-9619a35e2b0a",
-    "author": "Klaster_1",
-    "authorUrl": "https://news.ycombinator.com/user?id=Klaster_1",
-    "dateISO": "2026-09-25T14:14:42Z",
+    "url": "https://github.com/aw3703/edgar-xray",
+    "author": "EricW888",
+    "authorUrl": "https://news.ycombinator.com/user?id=EricW888",
+    "dateISO": "2026-12-28T03:19:18Z",
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
    },
    {
-    "id": "hn:49572451",
+    "id": "hn:51081090",
     "source": "hn",
-    "category": "angular",
-    "title": "Show HN: Arena, the same design system in React and Angular from one contract",
+    "category": "python",
+    "title": "GrowBikeNet: A Python package to grow urban bicycle networks",
     "text": "",
-    "url": "https://arena.dravensoft.org/web-benches/",
-    "author": "JuanCarlosHidal",
-    "authorUrl": "https://news.ycombinator.com/user?id=JuanCarlosHidal",
-    "dateISO": "2026-09-05T02:16:36Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "url": "https://github.com/BikeNetKit/GrowBikeNet/blob/HEAD/README.md",
+    "author": "surprisetalk",
+    "authorUrl": "https://news.ycombinator.com/user?id=surprisetalk",
+    "dateISO": "2026-12-28T03:01:03Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
-   }
-  ],
-  "python": [
+   },
    {
     "id": "hn:51078413",
     "source": "hn",
@@ -577,8 +549,8 @@
     "author": "Bluestein",
     "authorUrl": "https://news.ycombinator.com/user?id=Bluestein",
     "dateISO": "2026-12-27T19:37:27Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 1",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 1",
     "tags": []
    },
    {
@@ -887,20 +859,6 @@
     "dateISO": "2026-12-20T16:59:16Z",
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50972402",
-    "source": "hn",
-    "category": "python",
-    "title": "New programming language that beats Python and C",
-    "text": "",
-    "url": "https://news.ycombinator.com/item?id=50972402",
-    "author": "obsidiantech",
-    "authorUrl": "https://news.ycombinator.com/user?id=obsidiantech",
-    "dateISO": "2026-12-20T01:29:09Z",
-    "engagement": 5,
-    "engagementLabel": "▲ 5 نقطة · 💬 4",
     "tags": []
    }
   ],
