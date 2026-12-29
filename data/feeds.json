@@ -1,8 +1,146 @@
 {
- "fetchedAt": "2026-12-29T08:18:58.911Z",
+ "fetchedAt": "2026-12-29T17:13:48.211Z",
  "source": "feeds-snapshot",
  "categories": {
   "dotnet": [
+   {
+    "id": "feed:https://mastodon.social/@joche_ojeda/117870510766147548",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "Your Uno Platform app, in a terminal. The whole story in two minutes. Unico is a console head for @ unoplatform . One line, .UseConsole(), s",
+    "text": "Your Uno Platform app, in a terminal. The whole story in two minutes. Unico is a console head for @ unoplatform . One line, .UseConsole(), stock WinUI controls, and it runs over SSH. On NuGet, early preview: dotnet add package Unico --prerelease https:// github.com/egarim/unico Thanks to the Uno Platform team for the great work on the multi-platform architecture. They did the heavy lifting; we just added a new head. # dotnet # tui",
+    "url": "https://mastodon.social/@joche_ojeda/117870510766147548",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T16:21:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet",
+     "tui"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.gamedev.place/@jame_581/117870469653082577",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "I moved my MAUI app Markd to .NET 11, and my grouped list went blank on Windows. The cause: the new CollectionView handler checks for groups",
+    "text": "I moved my MAUI app Markd to .NET 11, and my grouped list went blank on Windows. The cause: the new CollectionView handler checks for groups when the list is bound. Mine was bound empty and filled later. Now I load first, then bind. Did you hit it too? # DotNet # MAUI # OpenSource",
+    "url": "https://mastodon.gamedev.place/@jame_581/117870469653082577",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T16:10:33.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet",
+     "maui",
+     "opensource"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@devdigest/117870430364387431",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "⚡️ Adaptive rate limiting for HttpClient splits a shared API quota using 429s 🏷️ # devdigest # dotnet # net https:// devdigest.today/goto/6",
+    "text": "⚡️ Adaptive rate limiting for HttpClient splits a shared API quota using 429s 🏷️ # devdigest # dotnet # net https:// devdigest.today/goto/6796",
+    "url": "https://mastodon.social/@devdigest/117870430364387431",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T16:00:33.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "devdigest",
+     "dotnet",
+     "net"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@jonsagara/117870395866653878",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "Azure Functions CLI release candidate is available (the replacement for Azure Functions Core Tools) # dotnet https:// techcommunity.microsof",
+    "text": "Azure Functions CLI release candidate is available (the replacement for Azure Functions Core Tools) # dotnet https:// techcommunity.microsoft.com/bl og/appsonazureblog/the-azure-functions-cli-release-candidate-is-here-help-us-validate-it/4584632",
+    "url": "https://mastodon.social/@jonsagara/117870395866653878",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:51:47.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@joche_ojeda/117870055408106943",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "You can SSH into your Uno app. This server has no screen. I logged in with SSH and started an Uno app. Then I used it with the mouse. Unico,",
+    "text": "You can SSH into your Uno app. This server has no screen. I logged in with SSH and started an Uno app. Then I used it with the mouse. Unico, a console head for @ unoplatform . Early preview, open source: https:// github.com/egarim/unico Scripted keys and mouse, real terminal output. Nothing is sped up. # dotnet # tui",
+    "url": "https://mastodon.social/@joche_ojeda/117870055408106943",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:25:12.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet",
+     "tui"
+    ]
+   },
+   {
+    "id": "feed:https://dotnet.social/@MarcelRoozekrans/117870000198223154",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "Validating a valid request should cost nothing. In ZeroAlloc.Validation a valid nested order allocates nothing, where FluentValidation 12.2.",
+    "text": "Validating a valid request should cost nothing. In ZeroAlloc.Validation a valid nested order allocates nothing, where FluentValidation 12.2.0 allocates 1,488 B. An invalid one allocates 16.4x less, because nested validators write into the parent's failure buffer. Which validation rule runs the most often in your API? https:// validation.zeroalloc.net/docs/ nested-validation # DotNet # CSharp # Performance # Validation",
+    "url": "https://dotnet.social/@MarcelRoozekrans/117870000198223154",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:11:09.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet",
+     "csharp",
+     "performance",
+     "validation"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@khalidabuhakmeh/117869877972500643",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "For # dotnet and # aspnet folks, what have you struggled with when building a commercial/public facing website? 🙏Boosts appreciated for rea",
+    "text": "For # dotnet and # aspnet folks, what have you struggled with when building a commercial/public facing website? 🙏Boosts appreciated for reach",
+    "url": "https://mastodon.social/@khalidabuhakmeh/117869877972500643",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T13:40:04.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet",
+     "aspnet"
+    ]
+   },
+   {
+    "id": "feed:https://mstdn.ca/@jonpero/117869472429543539",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "https:// antondevtips.com/blog/top-dotn et-libraries-in-2027 # dotnet",
+    "text": "https:// antondevtips.com/blog/top-dotn et-libraries-in-2027 # dotnet",
+    "url": "https://mstdn.ca/@jonpero/117869472429543539",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T11:56:56.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "dotnet"
+    ]
+   },
    {
     "id": "feed:https://techhub.social/@msicc/117868380969711608",
     "source": "feeds",
@@ -225,155 +363,6 @@
      "dotnet",
      "csharp",
      "gamedev"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@fugahogeds/117860560687044955",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "更新されたよ、見に来てね!→ 今日のさくっとプログラミング言語紹介:Visual Basic https://www. youtube.com/watch?v=-BOqFawga90 # VisualBasic # VBNET # dotnet # プログラミング言語 # プログ",
-    "text": "更新されたよ、見に来てね!→ 今日のさくっとプログラミング言語紹介:Visual Basic https://www. youtube.com/watch?v=-BOqFawga90 # VisualBasic # VBNET # dotnet # プログラミング言語 # プログラミング",
-    "url": "https://mastodon.social/@fugahogeds/117860560687044955",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T22:10:34.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "visualbasic",
-     "vbnet",
-     "dotnet",
-     "プログラミング言語",
-     "プログラミング"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@jonsagara/117859561302647251",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "HttpClient gets QueryAsync in .NET 12 # dotnet https:// steven-giesel.com/blogPost/7bb 2bec5-16b3-4cda-a507-292fd108631f/httpclient-gets-que",
-    "text": "HttpClient gets QueryAsync in .NET 12 # dotnet https:// steven-giesel.com/blogPost/7bb 2bec5-16b3-4cda-a507-292fd108631f/httpclient-gets-queryasync-in-net-12",
-    "url": "https://mastodon.social/@jonsagara/117859561302647251",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T17:56:24.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "dotnet"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/ali_shirazi/why-we-built-zero-upload-browser-mkv-watch-parties-signalr-wasm-20c",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "Why We Built Zero-Upload Browser MKV Watch Parties (SignalR + WASM) https:// dev.to/ali_shirazi/why-we-buil t-zero-upload-browser-mkv-watch-",
-    "text": "Why We Built Zero-Upload Browser MKV Watch Parties (SignalR + WASM) https:// dev.to/ali_shirazi/why-we-buil t-zero-upload-browser-mkv-watch-parties-signalr-wasm-20c",
-    "url": "https://dev.to/ali_shirazi/why-we-built-zero-upload-browser-mkv-watch-parties-signalr-wasm-20c",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T17:01:24.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "architecture",
-     "webdev",
-     "webassembly",
-     "dotnet"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Canonique/117858412720707801",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "Tazel 0.8.4 is out. The build system's daemon now does the work: • build, test and query run in it. With 1,000 sources, a build with nothing",
-    "text": "Tazel 0.8.4 is out. The build system's daemon now does the work: • build, test and query run in it. With 1,000 sources, a build with nothing to do takes about a tenth of the time it took with 0.8.3 • On Linux and macOS, tazel is now a 40 KB program in C that talks to the daemon • Your own machines can run the actions, each in a MicroVM of its own A full comparison with Bazel and Gradle follows. https:// github.com/Canonique/tazel/rel eases/tag/tazel-0.8.4 # cpp # buildsystem # dotnet",
-    "url": "https://mastodon.social/@Canonique/117858412720707801",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T13:04:18.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "cpp",
-     "buildsystem",
-     "dotnet"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.gamedev.place/@jame_581/117858057730570620",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "MAUI's CameraView v9 can scan QR codes on Android and Windows. My day counter syncs with a passphrase you type on each device, so a QR code ",
-    "text": "MAUI's CameraView v9 can scan QR codes on Android and Windows. My day counter syncs with a passphrase you type on each device, so a QR code is tempting. But then a day counter asks for your camera. Would you allow that, or rather type? https:// devblogs.microsoft.com/dotnet/ whats-new-in-cameraview-v9/ # DotNet # MAUI # Privacy",
-    "url": "https://mastodon.gamedev.place/@jame_581/117858057730570620",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T11:34:02.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "dotnet",
-     "maui",
-     "privacy"
-    ]
-   },
-   {
-    "id": "feed:https://techhub.social/@techygeekshome/117857251734485968",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": ".NET 3.5 Offline Installer: Adding the Feature Without Internet You may need the full offline installer for .NET Framework 3.5: commonly req",
-    "text": ".NET 3.5 Offline Installer: Adding the Feature Without Internet You may need the full offline installer for .NET Framework 3.5: commonly required by older applications that target .NET 2.0 or 3.5, or in WSUS environments where you can’t simply enable the feature through Windows Update. Getting the Official Installer Rather than relying on a third-party mirror, download directly from Microsoft’s official .NET Framework download […] https:// techygeekshome.info/dot-net-35 -offline-installers-for/ # DotNet # Evergreen # Guide # Microsoft # Server # Windows",
-    "url": "https://techhub.social/@techygeekshome/117857251734485968",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T08:09:03.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "dotnet",
-     "evergreen",
-     "guide",
-     "microsoft",
-     "server",
-     "windows"
-    ]
-   },
-   {
-    "id": "feed:https://zhub.link/@habr/117856910443927784",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "Современный ООП в C#: records, primary constructors, field и extension‑блоки — все фичи с C# 9 по C# 14 Современное ООП в C#. Новые фишки из",
-    "text": "Современный ООП в C#: records, primary constructors, field и extension‑блоки — все фичи с C# 9 по C# 14 Современное ООП в C#. Новые фишки из C# 9-14. Ключевое слово field, record-классы, with, первичные конструкторы и partial-свойства. Нововведения C# за последние версии https:// habr.com/ru/articles/1125518/ # net # dotnet # c # # c #14 # rdev # rdevit",
-    "url": "https://zhub.link/@habr/117856910443927784",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T06:42:16.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "rdevit",
-     "rdev",
-     "c",
-     "dotnet",
-     "net"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@7faces/117856289853851305",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "\"This game is better than E.T. for the Atari. Barely.\" - Anonymous Feedback I know I'm not supposed to write games in WPF but I can't help i",
-    "text": "\"This game is better than E.T. for the Atari. Barely.\" - Anonymous Feedback I know I'm not supposed to write games in WPF but I can't help it. I did some work in the composition target rendering and it's much smoother and accurate between hardware builds. I cannot focus on performance next release, my daughter tells me the rainbow bird needs to actually shimmer. When the boss says the bird has to shimmer, it's gotta shimmer. https:// apps.microsoft.com/detail/9NG0 JF6275N1?hl=en-us&gl=US&ocid=pdpshare # wpf # dotnet",
-    "url": "https://mastodon.social/@7faces/117856289853851305",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-27T04:04:26.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "wpf",
-     "dotnet"
     ]
    },
    {
@@ -700,6 +689,40 @@
   ],
   "angular": [
    {
+    "id": "feed:https://mastodon.online/@SantoshYadavDev/117870428568240027",
+    "source": "feeds",
+    "category": "angular",
+    "title": "New in ngu-carousel 22.1: virtual mode. virtual: { enabled: true } It renders only the visible items plus a buffer. With 20,000 items, first",
+    "text": "New in ngu-carousel 22.1: virtual mode. virtual: { enabled: true } It renders only the visible items plus a buffer. With 20,000 items, first render dropped from ~229 ms JS + ~105 ms layout to 19 ms + 2.5 ms. It's opt-in: off-screen items aren't in the DOM or in SSR output, so leave it off if you rely on them. Docs: https:// github.com/uiuniversal/ngu-car ousel#large-data-sets ⭐ Stars help the project! # Angular",
+    "url": "https://mastodon.online/@SantoshYadavDev/117870428568240027",
+    "author": "Mastodon #angular",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T16:00:06.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #angular",
+    "tags": [
+     "angular"
+    ]
+   },
+   {
+    "id": "feed:https://phpc.social/@grusp/117869354949943010",
+    "source": "feeds",
+    "category": "angular",
+    "title": "[13 LEZIONI - PARTE 2/4] Oggi si parla di chi scrive codice: come spieghiamo le idee complesse, cosa resta compito nostro quando il codice l",
+    "text": "[13 LEZIONI - PARTE 2/4] Oggi si parla di chi scrive codice: come spieghiamo le idee complesse, cosa resta compito nostro quando il codice lo scrive l'#AI e cosa sanno già fare gli strumenti che abbiamo. Voi che cosa non delegate all'AI? 🐈‍⬛ [#PHP # React # Angular # JavaScript",
+    "url": "https://phpc.social/@grusp/117869354949943010",
+    "author": "Mastodon #angular",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T11:27:04.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #angular",
+    "tags": [
+     "angular",
+     "javascript",
+     "react"
+    ]
+   },
+   {
     "id": "feed:https://flipboard.social/@guiadeti/117867744617152088",
     "source": "feeds",
     "category": "angular",
@@ -1017,39 +1040,6 @@
     ]
    },
    {
-    "id": "feed:https://flipboard.social/@guiadeti/117816077181178442",
-    "source": "feeds",
-    "category": "angular",
-    "title": "Desenvolvedor(a) Java | Angular como diferencial Vaga de Desenvolvedor(a) Java na Insi com foco em J2EE, EJB, SQL, relatórios e manutenção d",
-    "text": "Desenvolvedor(a) Java | Angular como diferencial Vaga de Desenvolvedor(a) Java na Insi com foco em J2EE, EJB, SQL, relatórios e manutenção de sistemas. https:// guiadeti.com.br/vagas-emprego/ desenvolvedora-java-angular-como-diferencial/ # angular",
-    "url": "https://flipboard.social/@guiadeti/117816077181178442",
-    "author": "Mastodon #angular",
-    "authorUrl": "",
-    "dateISO": "2026-12-20T01:37:49.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #angular",
-    "tags": [
-     "angular"
-    ]
-   },
-   {
-    "id": "feed:https://zhub.link/@habr/117813814046855192",
-    "source": "feeds",
-    "category": "angular",
-    "title": "Фронтенд жив или некорректные поведения в Angular Всем привет! Меня зовут Евгений. И сегодня я хочу продемонстрировать неочевидное (на мой в",
-    "text": "Фронтенд жив или некорректные поведения в Angular Всем привет! Меня зовут Евгений. И сегодня я хочу продемонстрировать неочевидное (на мой взгляд некорректное) поведение в популярном фреймворке Angular. Немного предыстории. Лето 2026 года. Я разрабатываю экспериментальную библиотеку Centrifugal ( demo ) . Сложная архитектура, много математики и очень большой контекст модулей и компонентов, которые мне приходилось держать у себя в голове во время разработки этого решения. В один из дней я обнаружил ошибку в поведении иерархически вложенных компонентов. Сперва подумал, что где-то накосячил. Провел ряд тестов и понял, что несоответствие логики вызвали \"не мои руки\". На тот момент я не стал копа",
-    "url": "https://zhub.link/@habr/117813814046855192",
-    "author": "Mastodon #angular",
-    "authorUrl": "",
-    "dateISO": "2026-12-19T16:02:17.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #angular",
-    "tags": [
-     "angular",
-     "разработка"
-    ]
-   },
-   {
     "id": "feed:https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
     "source": "feeds",
     "category": "angular",
@@ -1070,204 +1060,51 @@
   ],
   "python": [
    {
-    "id": "feed:https://rss-mstdn.studiofreesia.com/@qiita/117868594069062455",
+    "id": "feed:https://fosstodon.org/@Reuven/117870551877313312",
     "source": "feeds",
     "category": "python",
-    "title": "引き継いだ古いサーバーの現状を読み取り専用で棚卸しするPythonスクリプト https:// qiita.com/takumi_engineer/item s/193335e7d64794e5cd37?utm_campaign=popular_items&utm_medium=",
-    "text": "引き継いだ古いサーバーの現状を読み取り専用で棚卸しするPythonスクリプト https:// qiita.com/takumi_engineer/item s/193335e7d64794e5cd37?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items # qiita # Python # PHP # WordPress # Security # 運用",
-    "url": "https://rss-mstdn.studiofreesia.com/@qiita/117868594069062455",
+    "title": "@thing before a # Python def applies a decorator — thing: @thing def add(x, y): return x + y In other words: - It's a callable (function or ",
+    "text": "@thing before a # Python def applies a decorator — thing: @thing def add(x, y): return x + y In other words: - It's a callable (function or class) - It takes a callable as an argument - It returns a callable - The returned callable is assigned to the function's name",
+    "url": "https://fosstodon.org/@Reuven/117870551877313312",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T08:13:33.000Z",
+    "dateISO": "2026-12-29T16:31:27.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
-     "qiita",
-     "python",
-     "php",
-     "wordpress",
-     "security",
-     "運用"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@strongthium/117868395134769655",
-    "source": "feeds",
-    "category": "python",
-    "title": "AdalFlow 1.1.5 to 1.1.13 on PyPI, published December 24, 2026 from 21:48 UTC, carry a backdoor that runs on import. Uninstalling leaves the ",
-    "text": "AdalFlow 1.1.5 to 1.1.13 on PyPI, published December 24, 2026 from 21:48 UTC, carry a backdoor that runs on import. Uninstalling leaves the startup file zzzz_adlrt.pth in site-packages, which runs whenever Python starts, so check with shell tools before starting Python. Root installs also get a systemd service, a cron job and PAM lines. Rotate credentials from a clean machine. 1.1.4 is the last clean version. # Python # SupplyChainSecurity https:// strongthium.com/notes/adalflow s-pypi-backdoor-keeps-running-after-pip-uninstall",
-    "url": "https://mastodon.social/@strongthium/117868395134769655",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T07:22:58.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "supplychainsecurity"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/paperorchestra/a-small-python-script-crossref-json-in-bibtex-entry-out-5a3o",
-    "source": "feeds",
-    "category": "python",
-    "title": "A small Python script: Crossref JSON in, BibTeX entry out https:// dev.to/paperorchestra/a-small- python-script-crossref-json-in-bibtex-entr",
-    "text": "A small Python script: Crossref JSON in, BibTeX entry out https:// dev.to/paperorchestra/a-small- python-script-crossref-json-in-bibtex-entry-out-5a3o",
-    "url": "https://dev.to/paperorchestra/a-small-python-script-crossref-json-in-bibtex-entry-out-5a3o",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T07:15:25.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "crossref",
-     "bibtex",
-     "latex"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/sofiarossi26/why-pythons-pathlib-keeps-until-you-call-resolve-421b",
-    "source": "feeds",
-    "category": "python",
-    "title": "Why Python’s pathlib Keeps .. Until You Call resolve() https:// dev.to/sofiarossi26/why-python s-pathlib-keeps-until-you-call-resolve-421b",
-    "text": "Why Python’s pathlib Keeps .. Until You Call resolve() https:// dev.to/sofiarossi26/why-python s-pathlib-keeps-until-you-call-resolve-421b",
-    "url": "https://dev.to/sofiarossi26/why-pythons-pathlib-keeps-until-you-call-resolve-421b",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T07:13:13.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "pathlib",
-     "programming",
-     "backend"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/bbt-de/behalt-eine-codex-oder-claude-code-sitzung-die-einen-neustart-von-osfoundry-uberlebt-ihre-4a1n",
-    "source": "feeds",
-    "category": "python",
-    "title": "Behält eine Codex- oder Claude-Code-Sitzung, die einen Neustart von osFoundry überlebt, ihre gesamte Ausgabe? https:// dev.to/bbt-de/behalt-",
-    "text": "Behält eine Codex- oder Claude-Code-Sitzung, die einen Neustart von osFoundry überlebt, ihre gesamte Ausgabe? https:// dev.to/bbt-de/behalt-eine-code x-oder-claude-code-sitzung-die-einen-neustart-von-osfoundry-uberlebt-ihre-4a1n",
-    "url": "https://dev.to/bbt-de/behalt-eine-codex-oder-claude-code-sitzung-die-einen-neustart-von-osfoundry-uberlebt-ihre-4a1n",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T07:11:48.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "claude",
-     "codex",
-     "python",
-     "terminal"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@architonixlabs/117868325209006435",
-    "source": "feeds",
-    "category": "python",
-    "title": "Your team writes Python, Go and JavaScript; the API docs give exactly one cURL example. We converted a sample refund request into all three ",
-    "text": "Your team writes Python, Go and JavaScript; the API docs give exactly one cURL example. We converted a sample refund request into all three and listed what to check before it ships: requests has no default timeout, a 4xx is not an err in Go, and fetch only rejects on network errors. https:// smartdevutils.com/blog/convert -curl-to-python-go-fetch # Python # Golang # JavaScript # API",
-    "url": "https://mastodon.social/@architonixlabs/117868325209006435",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T07:05:11.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "golang",
-     "javascript",
-     "API"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@nearskill/117868154850494649",
-    "source": "feeds",
-    "category": "python",
-    "title": "🔔 Position Open! | Forward Deployed Engineer USD 80–110/hr, remote ✅ Building AI/LLM apps in secure environments ✅ Integrating APIs and dat",
-    "text": "🔔 Position Open! | Forward Deployed Engineer USD 80–110/hr, remote ✅ Building AI/LLM apps in secure environments ✅ Integrating APIs and data pipelines ✅ Docker, Kubernetes, CI/CD and MLOps experience ✅ Active TS/SCI clearance What rate feels fair for secure AI engineering work? 👉 Apply here: https:// nearskill.in/jobs/forward-depl oyed-engineer-1321c0?utm_source=mastodon&utm_medium=social # DevOps # RemoteJobs # Python # WorkFromHome",
-    "url": "https://mastodon.social/@nearskill/117868154850494649",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T06:21:52.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "devops",
-     "remotejobs",
-     "python",
-     "workfromhome"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@hugovalters/117868108713391231",
-    "source": "feeds",
-    "category": "python",
-    "title": "A 168-line Python script that parses fail2ban logs and reports ban rates plus repeat offenders per jail. Intermediate level, useful for secu",
-    "text": "A 168-line Python script that parses fail2ban logs and reports ban rates plus repeat offenders per jail. Intermediate level, useful for security teams tired of reading raw log lines. # Python # Security # Fail2ban https://www. valtersit.com/python/fail2ban- jail-ban-rate-and-repeat-offender-reporter/",
-    "url": "https://mastodon.social/@hugovalters/117868108713391231",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T06:10:08.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "security",
-     "fail2ban"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@arpansingh9888/117867742297156262",
-    "source": "feeds",
-    "category": "python",
-    "title": "🚀 Python Virtual Environments and Packaging: venv, pip, and uv Learn to manage Python environments with venv, pip, pipx, and uv. Explore de",
-    "text": "🚀 Python Virtual Environments and Packaging: venv, pip, and uv Learn to manage Python environments with venv, pip, pipx, and uv. Explore dependency management, pyproject.toml, lockfiles, package publishing, Docker integration, production workflows, and practical fixes for common Python packaging problems. AI disclosure: Source article was AI-assisted. Read more: https:// zyvop.com/python-virtual-envir onments-and-packaging-venv-pip-and-uv-x7y8s?utm_source=mastodon&utm_medium=social&utm_campaign=crosspost # pip # Python # PythonPackaging # uv",
-    "url": "https://mastodon.social/@arpansingh9888/117867742297156262",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T04:36:56.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "pip",
-     "python",
-     "pythonpackaging",
-     "uv"
-    ]
-   },
-   {
-    "id": "feed:https://fosstodon.org/@owenrlamont/117867640074059026",
-    "source": "feeds",
-    "category": "python",
-    "title": "Codestrand 0.4.0 is out: my Git history visualiser in Rust and Bevy. The big one: repos now reorder by size as they grow, with new animation",
-    "text": "Codestrand 0.4.0 is out: my Git history visualiser in Rust and Bevy. The big one: repos now reorder by size as they grow, with new animations as their tiles swap and slide. Also new: layouts that adapt to tile shapes, GitHub lookup of archived repos and much faster video export. The showcase: nearly 14 years of @ beeware , 80 repos and 15,974 commits in 2 hours. Congrats @ freakboy3742 and all 484 contributors! https:// youtu.be/fNWn7-LiS98 https:// github.com/owenlamont/codestra nd/releases/tag/v0.4.0 # rust # bevy # git # python",
-    "url": "https://fosstodon.org/@owenrlamont/117867640074059026",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T04:10:57.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "rust",
-     "bevy",
-     "git",
      "python"
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@teeeeeeeee/117867637386242283",
+    "id": "feed:https://mastodon.social/@djangonews/117870544557908143",
     "source": "feeds",
     "category": "python",
-    "title": "Machine-learning loss reserving vs Mack Chain-Ladder under settlement speed-up and calendar inflation (Python version) https:// thierrymoudi",
-    "text": "Machine-learning loss reserving vs Mack Chain-Ladder under settlement speed-up and calendar inflation (Python version) https:// thierrymoudiki.github.io/blog/ 2026/10/05/r/python/mlreserving-vs-mack-sweep-v2 # Python # DataScience # MachineLearning # rstats # Techtonique",
-    "url": "https://mastodon.social/@teeeeeeeee/117867637386242283",
+    "title": "💼 [Jobs] Engineering Manager https:// djangojobboard.com/6072/engine ering-manager-vantage/ # Django # Python # Jobs # Hiring # TechIsHirin",
+    "text": "💼 [Jobs] Engineering Manager https:// djangojobboard.com/6072/engine ering-manager-vantage/ # Django # Python # Jobs # Hiring # TechIsHiring",
+    "url": "https://mastodon.social/@djangonews/117870544557908143",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T04:10:16.000Z",
+    "dateISO": "2026-12-29T16:29:36.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "django",
+     "python",
+     "jobs",
+     "hiring",
+     "techishiring"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@teeeeeeeee/117870454592108343",
+    "source": "feeds",
+    "category": "python",
+    "title": "No-Code Machine Learning in Excel with the Techtonique API https:// thierrymoudiki.github.io/blog/ 2026/06/14/techtonique/excel-techtonique ",
+    "text": "No-Code Machine Learning in Excel with the Techtonique API https:// thierrymoudiki.github.io/blog/ 2026/06/14/techtonique/excel-techtonique # Python # DataScience # MachineLearning # rstats # Techtonique",
+    "url": "https://mastodon.social/@teeeeeeeee/117870454592108343",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T16:06:43.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
@@ -1279,170 +1116,519 @@
     ]
    },
    {
-    "id": "feed:https://mastodon.world/@jobsfordevelopers/117867620150995012",
+    "id": "feed:https://mastodon.world/@jobsfordevelopers/117870451411474923",
     "source": "feeds",
     "category": "python",
-    "title": "Shield AI is hiring Engineer II, Future Concepts (R5910) 🔧 # cplusplus # python 🌎 Washington, D.C. ⏰ Full-time 🏢 Shield AI Job details ht",
-    "text": "Shield AI is hiring Engineer II, Future Concepts (R5910) 🔧 # cplusplus # python 🌎 Washington, D.C. ⏰ Full-time 🏢 Shield AI Job details https:// jobsfordevelopers.com/jobs/eng ineer-ii-future-concepts-r-5910-at-shield-ai-sep-9-2026-d957f7?utm_source=mastodon.world&utm_medium=social&utm_campaign=posting # jobalert # jobsearch # hiring",
-    "url": "https://mastodon.world/@jobsfordevelopers/117867620150995012",
+    "title": "ClickHouse is hiring Senior Software Engineer - Postgres 🔧 # c # cplusplus # golang # python # ruby # rust # typescript # cicd # kubernetes",
+    "text": "ClickHouse is hiring Senior Software Engineer - Postgres 🔧 # c # cplusplus # golang # python # ruby # rust # typescript # cicd # kubernetes # postgresql # terraform # seniorengineer 🌎 Remote; Canada ⏰ Full-time 🏢 ClickHouse Job details https:// jobsfordevelopers.com/jobs/sen ior-software-engineer-postgres-at-clickhouse-com-jun-1-2026-0b58ff?utm_source=mastodon.world&utm_medium=social&utm_campaign=posting # jobalert # jobsearch # hiring",
+    "url": "https://mastodon.world/@jobsfordevelopers/117870451411474923",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T04:05:53.000Z",
+    "dateISO": "2026-12-29T16:05:54.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
+     "c",
      "cplusplus",
+     "golang",
      "python",
-     "jobalert",
-     "jobsearch",
-     "hiring"
+     "ruby",
+     "rust",
+     "typescript",
+     "cicd"
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@asyncjobs/117867546140944556",
+    "id": "feed:https://github.com/fastapi/fastapi/releases/tag/0.170.3",
     "source": "feeds",
     "category": "python",
-    "title": "🚀 New Remote Role | 🌍 Remote (Spain, USA) 💼 R&D Engineer @ Ultralytics ✨ Data science & analytics role, built around Python, Data Science",
-    "text": "🚀 New Remote Role | 🌍 Remote (Spain, USA) 💼 R&D Engineer @ Ultralytics ✨ Data science & analytics role, built around Python, Data Science, Git. Role brief & direct application 👇 https:// znexta.com/asyncjobs/job.php?i d=169 # RemoteJobs # TechJobs # Python # Hiring",
-    "url": "https://mastodon.social/@asyncjobs/117867546140944556",
+    "title": "0.170.3",
+    "text": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI . Fixes 🐛 Fix Annotated return types for streaming endpoints. PR #17065 by @tiangolo .",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.3",
+    "author": "github-actions[bot]",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:48:53.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · FastAPI releases",
+    "tags": []
+   },
+   {
+    "id": "feed:https://mastodon.social/@hiddenterps/117870350911114385",
+    "source": "feeds",
+    "category": "python",
+    "title": "Pulled the top 10 Polymarket wallets by 7-day PnL today (Dec 29, data API). 7 had trades; I took their latest 500 fills each, about $74M tra",
+    "text": "Pulled the top 10 Polymarket wallets by 7-day PnL today (Dec 29, data API). 7 had trades; I took their latest 500 fills each, about $74M traded. 92% of those dollars sat in sports and esports. 4 of the 7 were 99-100% games, mostly NFL, NBA, NHL and CS2. One was mostly politics. Copying this crowd means copying live-game timing, where a few seconds move the price. PolyQuant is live and open to everyone: https:// polyquant.vip/?src=mastodon # Polymarket # PredictionMarkets # Python",
+    "url": "https://mastodon.social/@hiddenterps/117870350911114385",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T03:47:03.000Z",
+    "dateISO": "2026-12-29T15:40:21.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
-     "remotejobs",
-     "techjobs",
-     "python",
-     "hiring"
+     "PolyMarket",
+     "predictionmarkets",
+     "python"
     ]
    },
    {
-    "id": "feed:https://app.wafrn.net/fediverse/post/01a2bfe2-408c-7114-ad54-130d312358f5",
+    "id": "feed:https://fosstodon.org/@pyladies/117870335436197179",
     "source": "feeds",
     "category": "python",
-    "title": "📝 Crear RSS de los podcast que sigo 🔗 https://vctrsnts.codeberg.page/posts/2023-07-23-crear-rss-podcast/ #Python #Debian #Docker",
-    "text": "📝 Crear RSS de los podcast que sigo 🔗 https://vctrsnts.codeberg.page/posts/2023-07-23-crear-rss-podcast/ #Python #Debian #Docker",
-    "url": "https://app.wafrn.net/fediverse/post/01a2bfe2-408c-7114-ad54-130d312358f5",
+    "title": "🏆 Outstanding PyLady Award 2027 — Who will be next? 💜🐍 Let's celebrate our amazing 2026 award recipients: ✨ Denny Pérez ✨ Fay Shaw ✨ Hway",
+    "text": "🏆 Outstanding PyLady Award 2027 — Who will be next? 💜🐍 Let's celebrate our amazing 2026 award recipients: ✨ Denny Pérez ✨ Fay Shaw ✨ Hwayoung Cha ✨ María José Molina-Contreras Their contributions inspire our global Python community! ⏳ Only 2 days left to nominate! 📅 Deadline: December 31, 2026 (AOE). 📝 Submit your nomination: https:// docs.google.com/forms/d/e/1FAI pQLSccnm4kYFez8SPWJD7ZfaAojHZE0qoLF_MLarGzzzc3pcY-xA/viewform # OutstandingPyLadyAward # PyLadies # Python",
+    "url": "https://fosstodon.org/@pyladies/117870335436197179",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T03:40:05.000Z",
+    "dateISO": "2026-12-29T15:36:25.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
-     "python",
-     "debian",
-     "docker"
+     "outstandingpyladyaward",
+     "pyladies",
+     "python"
     ]
    },
    {
-    "id": "feed:https://mastodon.online/@vsantos/117867518599185981",
+    "id": "feed:https://mastodon.social/@djangonews/117870324176214864",
     "source": "feeds",
     "category": "python",
-    "title": "📝 Crear RSS de los podcast que sigo 🔗 https:// vctrsnts.codeberg.page/posts/2 023-07-23-crear-rss-podcast/ # Python # Debian # Docker",
-    "text": "📝 Crear RSS de los podcast que sigo 🔗 https:// vctrsnts.codeberg.page/posts/2 023-07-23-crear-rss-podcast/ # Python # Debian # Docker",
-    "url": "https://mastodon.online/@vsantos/117867518599185981",
+    "title": "💼 [Jobs] Staff Software Engineer https:// djangojobboard.com/6076/staff- software-engineer-focus-consulting-llc/ # Django # Python # Jobs #",
+    "text": "💼 [Jobs] Staff Software Engineer https:// djangojobboard.com/6076/staff- software-engineer-focus-consulting-llc/ # Django # Python # Jobs # Hiring # TechIsHiring",
+    "url": "https://mastodon.social/@djangonews/117870324176214864",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T03:40:03.000Z",
+    "dateISO": "2026-12-29T15:33:33.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
+     "django",
      "python",
-     "debian",
-     "docker"
+     "jobs",
+     "hiring",
+     "techishiring"
     ]
    },
    {
-    "id": "feed:https://dev.to/dealerstealer/fuzzy-dedupe-at-85-got-15-of-21-pairs-wrong-and-no-threshold-fixes-it-228f",
+    "id": "feed:https://dev.to/nextcheckersmove/building-a-zero-dependency-web-component-pdn-30-parser-python-svg-3l7l",
     "source": "feeds",
     "category": "python",
-    "title": "Fuzzy dedupe at 85% got 15 of 21 pairs wrong, and no threshold fixes it https:// dev.to/dealerstealer/fuzzy-ded upe-at-85-got-15-of-21-pairs",
-    "text": "Fuzzy dedupe at 85% got 15 of 21 pairs wrong, and no threshold fixes it https:// dev.to/dealerstealer/fuzzy-ded upe-at-85-got-15-of-21-pairs-wrong-and-no-threshold-fixes-it-228f",
-    "url": "https://dev.to/dealerstealer/fuzzy-dedupe-at-85-got-15-of-21-pairs-wrong-and-no-threshold-fixes-it-228f",
+    "title": "Building a Zero-Dependency Web Component, PDN 3.0 Parser & Python SVG Renderer (npm + PyPI) https:// dev.to/nextcheckersmove/buildi ng-a-zer",
+    "text": "Building a Zero-Dependency Web Component, PDN 3.0 Parser & Python SVG Renderer (npm + PyPI) https:// dev.to/nextcheckersmove/buildi ng-a-zero-dependency-web-component-pdn-30-parser-python-svg-3l7l",
+    "url": "https://dev.to/nextcheckersmove/building-a-zero-dependency-web-component-pdn-30-parser-python-svg-3l7l",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T03:16:28.000Z",
+    "dateISO": "2026-12-29T15:14:40.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
-     "datascience",
-     "python",
+     "webdev",
      "javascript",
-     "database"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/bbt_c84feb0f535/does-a-codex-or-claude-code-session-that-survives-an-osfoundry-restart-keep-all-of-its-output-24k1",
-    "source": "feeds",
-    "category": "python",
-    "title": "Does a Codex or Claude Code session that survives an osFoundry restart keep all of its output? https:// dev.to/bbt_c84feb0f535/does-a- codex",
-    "text": "Does a Codex or Claude Code session that survives an osFoundry restart keep all of its output? https:// dev.to/bbt_c84feb0f535/does-a- codex-or-claude-code-session-that-survives-an-osfoundry-restart-keep-all-of-its-output-24k1",
-    "url": "https://dev.to/bbt_c84feb0f535/does-a-codex-or-claude-code-session-that-survives-an-osfoundry-restart-keep-all-of-its-output-24k1",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T03:14:40.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "claude",
-     "codex",
      "python",
-     "terminal"
+     "opensource"
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@hugovalters/117867361733001863",
+    "id": "feed:https://hachyderm.io/@doughellmann/117870249254546416",
     "source": "feeds",
     "category": "python",
-    "title": "OpenVPN client certs expire silently and lock users out. This 211-line Python script audits expiry dates and connected users from your statu",
-    "text": "OpenVPN client certs expire silently and lock users out. This 211-line Python script audits expiry dates and connected users from your status log. Intermediate level. # python # security # openvpn https://www. valtersit.com/python/openvpn-c lient-certificate-expiry-and-connected-user-auditor/",
-    "url": "https://mastodon.social/@hugovalters/117867361733001863",
+    "title": "From my blog: sphinxcontrib-spelling 9.3.1 https:// doughellmann.com/releases/sphi nxcontrib-spelling-9-3-1/ # sphinxcontrib -spelling # rel",
+    "text": "From my blog: sphinxcontrib-spelling 9.3.1 https:// doughellmann.com/releases/sphi nxcontrib-spelling-9-3-1/ # sphinxcontrib -spelling # release # sphinx # python",
+    "url": "https://hachyderm.io/@doughellmann/117870249254546416",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T03:00:10.000Z",
+    "dateISO": "2026-12-29T15:14:30.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
-     "python",
-     "security",
-     "openvpn"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@bkim/117867060703282343",
-    "source": "feeds",
-    "category": "python",
-    "title": "I donated to the # Python Software Foundation! https:// donate.python.org/",
-    "text": "I donated to the # Python Software Foundation! https:// donate.python.org/",
-    "url": "https://mastodon.social/@bkim/117867060703282343",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T01:43:36.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
+     "sphinxcontrib",
+     "release",
+     "sphinx",
      "python"
     ]
    },
    {
-    "id": "feed:https://pynews.com.br/@villares/117867047318273858",
+    "id": "feed:https://dev.to/hexnomai/show-dev-skyfree-an-open-source-macos-desktop-ai-agent-with-a-local-frame-intent-model-3jo4",
     "source": "feeds",
     "category": "python",
-    "title": "The sketch-a-day archives and tip jar are at: https:// abav.lugaralgum.com/sketch-a-d ay Code for this: https:// github.com/villares/sketch-",
-    "text": "The sketch-a-day archives and tip jar are at: https:// abav.lugaralgum.com/sketch-a-d ay Code for this: https:// github.com/villares/sketch-a-d ay/tree/main/2026/sketch_2026_12_29 # Processing # Python # py5 # CreativeCoding",
-    "url": "https://pynews.com.br/@villares/117867047318273858",
+    "title": "Show DEV: SkyFree – an open-source macOS desktop AI agent with a local frame-intent model https:// dev.to/hexnomai/show-dev-skyfr ee-an-open",
+    "text": "Show DEV: SkyFree – an open-source macOS desktop AI agent with a local frame-intent model https:// dev.to/hexnomai/show-dev-skyfr ee-an-open-source-macos-desktop-ai-agent-with-a-local-frame-intent-model-3jo4",
+    "url": "https://dev.to/hexnomai/show-dev-skyfree-an-open-source-macos-desktop-ai-agent-with-a-local-frame-intent-model-3jo4",
     "author": "Mastodon #python",
     "authorUrl": "",
-    "dateISO": "2026-12-29T01:40:12.000Z",
+    "dateISO": "2026-12-29T15:13:46.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #python",
     "tags": [
-     "py5",
-     "creativecoding",
-     "processing",
+     "AI",
+     "opensource",
+     "swift",
      "python"
     ]
+   },
+   {
+    "id": "feed:https://zhub.link/@habr/117870240544116762",
+    "source": "feeds",
+    "category": "python",
+    "title": "Я поменял порядок строк, и Санта улетел из Франции в Португалию Пока искал новогоднее настроение, нашёл у Санты две удалёнки. В 23:34 у Goog",
+    "text": "Я поменял порядок строк, и Санта улетел из Франции в Португалию Пока искал новогоднее настроение, нашёл у Санты две удалёнки. В 23:34 у Google он был во Франции, а у NORAD в Португалии. Я собрал обе версии в один словарь на Python и потерял Португалию. Переставил две строки и потерял Францию. А потом нашёл случай, в котором тест проходит даже без половины данных. Взял восемь записей и проверил все 40 320 перестановок. Проверить маршрут https:// habr.com/ru/articles/1126750/ # python # словари # новый_год # обработка_данных # регрессионное_тестирование # интеграция_данных # порядок_событий",
+    "url": "https://zhub.link/@habr/117870240544116762",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:12:17.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "порядок_событий",
+     "интеграция_данных",
+     "регрессионное_тестирование",
+     "обработка_данных",
+     "новый_год",
+     "словари",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870225917726108",
+    "source": "feeds",
+    "category": "python",
+    "title": "Interactive Tutorial & Docs on Hugging Face Spaces: https:// huggingface.co/spaces/tradebor dermai/servercostindex-online # python # devops ",
+    "text": "Interactive Tutorial & Docs on Hugging Face Spaces: https:// huggingface.co/spaces/tradebor dermai/servercostindex-online # python # devops # vps # tutorial",
+    "url": "https://mastodon.social/@servercostindex/117870225917726108",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:08:34.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "devops",
+     "vps",
+     "tutorial"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870225774190018",
+    "source": "feeds",
+    "category": "python",
+    "title": "Full Step-by-Step Tutorial (5 Real Test Examples) for servercostindex-online: https:// gitee.com/salaeddi/servercosti ndex-cli/blob/main/TUT",
+    "text": "Full Step-by-Step Tutorial (5 Real Test Examples) for servercostindex-online: https:// gitee.com/salaeddi/servercosti ndex-cli/blob/main/TUTORIAL.md # python # devops # vps # tutorial",
+    "url": "https://mastodon.social/@servercostindex/117870225774190018",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:08:31.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "devops",
+     "vps",
+     "tutorial"
+    ]
+   },
+   {
+    "id": "feed:https://zhub.link/@habr/117870201226783495",
+    "source": "feeds",
+    "category": "python",
+    "title": "Я поселил ИИ-агента в домашнем роутере на OpenWrt. Теперь мы общаемся в Telegram Среди моих собеседников в Telegram есть один, у которого мо",
+    "text": "Я поселил ИИ-агента в домашнем роутере на OpenWrt. Теперь мы общаемся в Telegram Среди моих собеседников в Telegram есть один, у которого можно спросить «Как дела?» и получить в ответ, сколько у него свободной памяти, какая температура процессора и не отвалилось ли чего за последний час. Это мой домашний роутер. Причём на вопрос «Как дела?» он отвечает без помощи нейросети. К этому я пришёл уже после того, как прикрутил к нему нейросеть. Расскажу, как устроен агент на OpenWrt, зачем ему три варианта ответа на вопрос о маршруте и что повторять, если после перезапуска службы Telegram потерял связь с ботом. Как устроен агент https:// habr.com/ru/articles/1126350/ # python # домашняя_сеть # dns ",
+    "url": "https://zhub.link/@habr/117870201226783495",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:02:17.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "ииагенты",
+     "llm",
+     "adguard_home",
+     "telegram_bot_api",
+     "luci",
+     "openwrt",
+     "мониторинг",
+     "DNS"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870184624195661",
+    "source": "feeds",
+    "category": "python",
+    "title": "Now on Hugging Face Spaces: servercostindex-online (15s read-only VPS, Docker UFW & CUDA/vLLM CLI) https:// huggingface.co/spaces/tradebor d",
+    "text": "Now on Hugging Face Spaces: servercostindex-online (15s read-only VPS, Docker UFW & CUDA/vLLM CLI) https:// huggingface.co/spaces/tradebor dermai/servercostindex-online # huggingface # vllm # python # devops",
+    "url": "https://mastodon.social/@servercostindex/117870184624195661",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:58:03.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "huggingface",
+     "vllm",
+     "python",
+     "devops"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870170512286996",
+    "source": "feeds",
+    "category": "python",
+    "title": "Telegraph: 15-Second Read-Only VPS, Docker UFW & GPU Truth CLI https:// telegra.ph/servercostindex-onl ine-15-Second-Read-Only-VPS-Docker-UF",
+    "text": "Telegraph: 15-Second Read-Only VPS, Docker UFW & GPU Truth CLI https:// telegra.ph/servercostindex-onl ine-15-Second-Read-Only-VPS-Docker-UFW--GPU-Truth-CLI-12-29 Run: uvx servercostindex-online vps # vps # selfhosted # devops # python",
+    "url": "https://mastodon.social/@servercostindex/117870170512286996",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:54:28.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "vps",
+     "selfhosted",
+     "devops",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870170382941677",
+    "source": "feeds",
+    "category": "python",
+    "title": "GitLab Snippet: servercostindex-online Quickstart https:// gitlab.com/-/snippets/6109343 Run: uvx servercostindex-online vps # vps # selfhos",
+    "text": "GitLab Snippet: servercostindex-online Quickstart https:// gitlab.com/-/snippets/6109343 Run: uvx servercostindex-online vps # vps # selfhosted # devops # python",
+    "url": "https://mastodon.social/@servercostindex/117870170382941677",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:54:26.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "vps",
+     "selfhosted",
+     "devops",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870170222474331",
+    "source": "feeds",
+    "category": "python",
+    "title": "Gitee Open-Source Repo: servercostindex-cli (uvx servercostindex-online) https:// gitee.com/salaeddi/servercosti ndex-cli Run: uvx servercos",
+    "text": "Gitee Open-Source Repo: servercostindex-cli (uvx servercostindex-online) https:// gitee.com/salaeddi/servercosti ndex-cli Run: uvx servercostindex-online vps # vps # selfhosted # devops # python",
+    "url": "https://mastodon.social/@servercostindex/117870170222474331",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:54:24.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "vps",
+     "selfhosted",
+     "devops",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870170149087642",
+    "source": "feeds",
+    "category": "python",
+    "title": "Zenn (JP): VPS過剰割り当てとDocker UFWバイパスを15秒診断するCLI https:// zenn.dev/salaeddi/articles/ser vercostindex-online-cli Run: uvx servercostindex-onli",
+    "text": "Zenn (JP): VPS過剰割り当てとDocker UFWバイパスを15秒診断するCLI https:// zenn.dev/salaeddi/articles/ser vercostindex-online-cli Run: uvx servercostindex-online vps # vps # selfhosted # devops # python",
+    "url": "https://mastodon.social/@servercostindex/117870170149087642",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:54:23.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "vps",
+     "selfhosted",
+     "devops",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@servercostindex/117870170082103103",
+    "source": "feeds",
+    "category": "python",
+    "title": "Qiita (JP): 依存ゼロ・読み取り専用VPS/Docker/CUDA診断CLI servercostindex-online https:// qiita.com/servercostindex/item s/0eb6032ad0e1c2dc11c8 Run: uvx s",
+    "text": "Qiita (JP): 依存ゼロ・読み取り専用VPS/Docker/CUDA診断CLI servercostindex-online https:// qiita.com/servercostindex/item s/0eb6032ad0e1c2dc11c8 Run: uvx servercostindex-online vps # vps # selfhosted # devops # python",
+    "url": "https://mastodon.social/@servercostindex/117870170082103103",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:54:22.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "vps",
+     "selfhosted",
+     "devops",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://realpython.com/ruff-python/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Ruff: A Modern Python Linter for Error-Free and Maintainable Code",
+    "text": "Learn how to use Ruff, an extremely fast Python linter and formatter, to check your code for errors, fix them automatically, and keep it readable.",
+    "url": "https://realpython.com/ruff-python/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/solid-principles-python/",
+    "source": "feeds",
+    "category": "python",
+    "title": "SOLID Design Principles: Improve Object-Oriented Python Code",
+    "text": "Learn how to apply SOLID design principles in Python and build maintainable, reusable, and testable object-oriented code.",
+    "url": "https://realpython.com/solid-principles-python/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/python-assignment-operator/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Python's Assignment Operator: Write Robust Assignments",
+    "text": "Learn how to use Python's assignment operators to write assignment statements that create, initialize, and update variables in your code.",
+    "url": "https://realpython.com/python-assignment-operator/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/linear-programming-python/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Hands-On Linear Programming: Optimization With Python",
+    "text": "Learn how to solve optimization problems in Python with linear programming. Use SciPy and PuLP to define models, add constraints, and find solutions.",
+    "url": "https://realpython.com/linear-programming-python/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/python-repl/",
+    "source": "feeds",
+    "category": "python",
+    "title": "The Python Standard REPL: Try Out Code and Ideas Quickly",
+    "text": "The Python REPL gives you instant feedback as you code. Learn to use this powerful tool to type, run, debug, edit, and explore Python interactively.",
+    "url": "https://realpython.com/python-repl/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/how-to-write-docstrings-in-python/",
+    "source": "feeds",
+    "category": "python",
+    "title": "How to Write Docstrings in Python",
+    "text": "Learn to write effective Python docstrings that clearly and professionally document your code using best practices and built-in conventions.",
+    "url": "https://realpython.com/how-to-write-docstrings-in-python/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/python-doctest/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Python's doctest: Document and Test Your Code at Once",
+    "text": "Learn how Python's doctest module turns the usage examples in your documentation and docstrings into automated tests that keep your code reliable.",
+    "url": "https://realpython.com/python-doctest/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/python-split-string/",
+    "source": "feeds",
+    "category": "python",
+    "title": "How to Split a String in Python",
+    "text": "Use Python to split strings with .split(), .splitlines(), and re.split(), so you can handle whitespace, custom delimiters, and multiline text.",
+    "url": "https://realpython.com/python-split-string/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/python-raspberry-pi/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Build Physical Projects With Python on the Raspberry Pi",
+    "text": "Learn to use Python on the Raspberry Pi to build physical computing projects that read sensors and control LEDs, buzzers, and other components.",
+    "url": "https://realpython.com/python-raspberry-pi/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/quizzes/python-repl/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Quiz: The Python Standard REPL: Try Out Code and Ideas Quickly",
+    "text": "Test your understanding of the Python standard REPL, which lets you run code interactively to try out ideas, explore libraries, and debug code.",
+    "url": "https://realpython.com/quizzes/python-repl/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T12:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://realpython.com/quizzes/python-microservices-grpc/",
+    "source": "feeds",
+    "category": "python",
+    "title": "Quiz: Python Microservices With gRPC",
+    "text": "Test your understanding of Python microservices with gRPC, from protobufs and Docker to Kubernetes, interceptors, and graceful shutdowns.",
+    "url": "https://realpython.com/quizzes/python-microservices-grpc/",
+    "author": "Real Python",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T12:00:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Real Python",
+    "tags": []
+   },
+   {
+    "id": "feed:https://github.com/fastapi/fastapi/releases/tag/0.170.2",
+    "source": "feeds",
+    "category": "python",
+    "title": "0.170.2",
+    "text": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI . Fixes 🐛 Fix bare collections.abc return annotations for streaming endpoints. PR #17058 by @tiangolo .",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.2",
+    "author": "github-actions[bot]",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T10:56:33.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · FastAPI releases",
+    "tags": []
    },
    {
     "id": "feed:https://github.com/fastapi/fastapi/releases/tag/0.170.1",
@@ -1473,138 +1659,12 @@
     "tags": []
    },
    {
-    "id": "feed:https://realpython.com/python-mappings/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Python Mappings: A Comprehensive Guide",
-    "text": "Learn how Python mappings work, explore the Mapping and MutableMapping abstract base classes, and create your own custom mapping class.",
-    "url": "https://realpython.com/python-mappings/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/python-init-py/",
-    "source": "feeds",
-    "category": "python",
-    "title": "What Is Python's __init__.py For?",
-    "text": "Learn to declare packages with Python's __init__.py, set package variables, simplify imports, and understand what happens if this module is missing.",
-    "url": "https://realpython.com/python-init-py/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/python-keyboard-input/",
-    "source": "feeds",
-    "category": "python",
-    "title": "How to Read User Input From the Keyboard in Python",
-    "text": "Learn how to handle Python keyboard input with input(), convert it to numbers, catch errors, and validate what your users type with PyInputPlus.",
-    "url": "https://realpython.com/python-keyboard-input/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/conway-game-of-life-python/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Build Conway's Game of Life With Python",
-    "text": "Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal.",
-    "url": "https://realpython.com/conway-game-of-life-python/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/python-toml/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Python and TOML: Read, Write, and Configure With tomllib",
-    "text": "Learn how to read, write, and manage TOML files in Python using tomllib and tomli. Parse config data, validate settings, and support pyproject.toml.",
-    "url": "https://realpython.com/python-toml/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/image-processing-with-the-python-pillow-library/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Image Processing With the Python Pillow Library",
-    "text": "Learn how to use the Python Pillow library to crop, rotate, filter, and segment images, then create GIF animations with NumPy.",
-    "url": "https://realpython.com/image-processing-with-the-python-pillow-library/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/full-stack-python/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Full Stack Python: Why JavaScript Is Worth Learning",
-    "text": "Full stack Python keeps your backend in Python and adds the JavaScript your pages run on. Here's why it's worth learning, and where to start on RealJS.",
-    "url": "https://realpython.com/full-stack-python/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/installable-django-app/",
-    "source": "feeds",
-    "category": "python",
-    "title": "How to Write an Installable Django App",
-    "text": "Extract an installable Django app from a project, package it with pyproject.toml, test it across versions with nox, and publish it to PyPI.",
-    "url": "https://realpython.com/installable-django-app/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
     "id": "feed:https://realpython.com/python-maze-solver/",
     "source": "feeds",
     "category": "python",
     "title": "Build a Maze Solver in Python Using Graphs",
     "text": "Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG.",
     "url": "https://realpython.com/python-maze-solver/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T14:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/python-raise-exception/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Python's raise: Effectively Raising Exceptions in Your Code",
-    "text": "Learn how to use Python's raise statement to trigger built-in and custom exceptions, chain and reraise errors, and write robust, maintainable code.",
-    "url": "https://realpython.com/python-raise-exception/",
     "author": "Real Python",
     "authorUrl": "",
     "dateISO": "2026-12-28T14:00:00.000Z",
@@ -1627,12 +1687,12 @@
     "tags": []
    },
    {
-    "id": "feed:https://realpython.com/quizzes/python-keywords/",
+    "id": "feed:https://realpython.com/quizzes/python-development-visual-studio-code/",
     "source": "feeds",
     "category": "python",
-    "title": "Quiz: Python Keywords: An Introduction",
-    "text": "In this quiz, you'll test your understanding of Python keywords and soft keywords. These reserved words have specific functions and restrictions in Python, and understanding how to use them correctly is fundamental for building Python programs.",
-    "url": "https://realpython.com/quizzes/python-keywords/",
+    "title": "Quiz: Python Development in Visual Studio Code",
+    "text": "Test your knowledge of Python development in VS Code, from extensions and workspace settings to linting, testing, debugging, and Git.",
+    "url": "https://realpython.com/quizzes/python-development-visual-studio-code/",
     "author": "Real Python",
     "authorUrl": "",
     "dateISO": "2026-12-28T12:00:00.000Z",
@@ -1641,12 +1701,12 @@
     "tags": []
    },
    {
-    "id": "feed:https://realpython.com/quizzes/python-development-visual-studio-code/",
+    "id": "feed:https://realpython.com/quizzes/python-keywords/",
     "source": "feeds",
     "category": "python",
-    "title": "Quiz: Python Development in Visual Studio Code",
-    "text": "Test your knowledge of Python development in VS Code, from extensions and workspace settings to linting, testing, debugging, and Git.",
-    "url": "https://realpython.com/quizzes/python-development-visual-studio-code/",
+    "title": "Quiz: Python Keywords: An Introduction",
+    "text": "In this quiz, you'll test your understanding of Python keywords and soft keywords. These reserved words have specific functions and restrictions in Python, and understanding how to use them correctly is fundamental for building Python programs.",
+    "url": "https://realpython.com/quizzes/python-keywords/",
     "author": "Real Python",
     "authorUrl": "",
     "dateISO": "2026-12-28T12:00:00.000Z",
@@ -1767,20 +1827,6 @@
     "tags": []
    },
    {
-    "id": "feed:https://realpython.com/quizzes/python-magic-methods/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Quiz: Python's Magic Methods: Leverage Their Power in Your Classes",
-    "text": "In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to customize the behavior of your classes.",
-    "url": "https://realpython.com/quizzes/python-magic-methods/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-25T12:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
     "id": "feed:https://realpython.com/quizzes/python-bindings-overview/",
     "source": "feeds",
     "category": "python",
@@ -1790,20 +1836,6 @@
     "author": "Real Python",
     "authorUrl": "",
     "dateISO": "2026-12-25T12:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Real Python",
-    "tags": []
-   },
-   {
-    "id": "feed:https://realpython.com/quizzes/python-beginner-tips-video/",
-    "source": "feeds",
-    "category": "python",
-    "title": "Quiz: 11 Beginner Tips for Learning Python",
-    "text": "Test your understanding of proven learning strategies for Python beginners, from coding every day and debugging to asking good questions.",
-    "url": "https://realpython.com/quizzes/python-beginner-tips-video/",
-    "author": "Real Python",
-    "authorUrl": "",
-    "dateISO": "2026-12-24T12:00:00.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Real Python",
     "tags": []
@@ -1951,20 +1983,6 @@
     ]
    },
    {
-    "id": "feed:https://github.com/fastapi/fastapi/releases/tag/0.168.1",
-    "source": "feeds",
-    "category": "python",
-    "title": "0.168.1",
-    "text": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI . Docs 📝 Add an upgrade guide to the FastAPI skill. PR #16915 by @tiangolo .",
-    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.1",
-    "author": "github-actions[bot]",
-    "authorUrl": "",
-    "dateISO": "2026-12-14T18:08:29.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · FastAPI releases",
-    "tags": []
-   },
-   {
     "id": "feed:https://blog.python.org/2026/12/abi3t/",
     "source": "feeds",
     "category": "python",
@@ -1982,20 +2000,6 @@
     ]
    },
    {
-    "id": "feed:https://github.com/fastapi/fastapi/releases/tag/0.168.0",
-    "source": "feeds",
-    "category": "python",
-    "title": "0.168.0",
-    "text": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with AI . Features ✨ Support @contextmanager and @asynccontextmanager dependencies. PR #16904 by @tiangolo .",
-    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.0",
-    "author": "github-actions[bot]",
-    "authorUrl": "",
-    "dateISO": "2026-12-11T22:44:55.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · FastAPI releases",
-    "tags": []
-   },
-   {
     "id": "feed:https://realpython.com/podcasts/rpp/322/",
     "source": "feeds",
     "category": "python",
@@ -2011,6 +2015,65 @@
    }
   ],
   "cv": [
+   {
+    "id": "feed:https://mastodon.social/@tsevis/117870194044489677",
+    "source": "feeds",
+    "category": "cv",
+    "title": "The map came out of a failure. My first idea was a photomosaic whose tiles were chosen by meaning, but asked for birds, the model found 7 in",
+    "text": "The map came out of a failure. My first idea was a photomosaic whose tiles were chosen by meaning, but asked for birds, the model found 7 in its top 24, because my archive holds only about fifteen bird pictures. A search is only as good as the archive is large. A map of everything was the honest use of the same tool. ViT-L/14, 261 seconds for the whole archive. https://www. tsevis.com/blog/beyond-the-hum an-eye#search-by-meaning https:// github.com/openai/CLIP # ComputerVision # Archives",
+    "url": "https://mastodon.social/@tsevis/117870194044489677",
+    "author": "Mastodon #computervision",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:00:27.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #computervision",
+    "tags": [
+     "computervision",
+     "archives"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/vmskonakanchi/why-i-built-a-local-first-pdf-blueprint-takeoff-tool-in-the-browser-46ce",
+    "source": "feeds",
+    "category": "cv",
+    "title": "Why I Built a Local-First PDF Blueprint Takeoff Tool in the Browser https:// dev.to/vmskonakanchi/why-i-bui lt-a-local-first-pdf-blueprint-t",
+    "text": "Why I Built a Local-First PDF Blueprint Takeoff Tool in the Browser https:// dev.to/vmskonakanchi/why-i-bui lt-a-local-first-pdf-blueprint-takeoff-tool-in-the-browser-46ce",
+    "url": "https://dev.to/vmskonakanchi/why-i-built-a-local-first-pdf-blueprint-takeoff-tool-in-the-browser-46ce",
+    "author": "Mastodon #computervision",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T13:08:46.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #computervision",
+    "tags": [
+     "webdev",
+     "javascript",
+     "computervision",
+     "opensource"
+    ]
+   },
+   {
+    "id": "feed:https://masto.nu/@MoveTheNeedle/117869111660565234",
+    "source": "feeds",
+    "category": "cv",
+    "title": "Beauty tech rarely features on MoveTheNeedle.news. But when we came across a robotic manicure machine due to be demonstrated at CES2027 next",
+    "text": "Beauty tech rarely features on MoveTheNeedle.news. But when we came across a robotic manicure machine due to be demonstrated at CES2027 next week, we were intrigued. After all, industrial robots have spent decades applying coatings and dispensing adhesives with extraordinary precision. How difficult can it be to paint a fingernail? Rather more difficult than you might imagine. https://www. movetheneedle.news/brands/aura mi-and-the-surprisingly-complex-robotics-of-a-manicure/ # Robotics # PhysicalAI # ComputerVision # DeepTech # CES2027 # startups # beautytech # engineering",
+    "url": "https://masto.nu/@MoveTheNeedle/117869111660565234",
+    "author": "Mastodon #computervision",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T10:25:11.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #computervision",
+    "tags": [
+     "robotics",
+     "physicalai",
+     "computervision",
+     "deeptech",
+     "ces2027",
+     "startups",
+     "beautytech",
+     "engineering"
+    ]
+   },
    {
     "id": "feed:https://pyimagesearch.com/2026/12/28/computer-use-agent-build-a-docker-sandbox-for-desktop-automation/",
     "source": "feeds",
@@ -2431,63 +2494,6 @@
      "ShapeFromShading",
      "smartone",
      "research"
-    ]
-   },
-   {
-    "id": "feed:https://det.social/@HxxxKxxx/117818355495525309",
-    "source": "feeds",
-    "category": "cv",
-    "title": "Does AI see like art historians? An interdisciplinary study investigates how vision language models recognize artistic styles. Art historian",
-    "text": "Does AI see like art historians? An interdisciplinary study investigates how vision language models recognize artistic styles. Art historians judged 90% of the concepts used for style prediction to be relevant. A step towards understanding not only what AI sees in art, but how it sees. https:// arxiv.org/abs/2603.11024 # DigitalArtHistory # ExplainableAI # ComputerVision",
-    "url": "https://det.social/@HxxxKxxx/117818355495525309",
-    "author": "Mastodon #computervision",
-    "authorUrl": "",
-    "dateISO": "2026-12-20T11:17:14.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #computervision",
-    "tags": [
-     "digitalarthistory",
-     "explainableai",
-     "computervision"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@waynerad/117816632035212188",
-    "source": "feeds",
-    "category": "cv",
-    "title": "\"A coding agent translates natural-language instructions (and optional reference images) into an editable Godot 4 virtual world, evolving sc",
-    "text": "\"A coding agent translates natural-language instructions (and optional reference images) into an editable Godot 4 virtual world, evolving scene states under authored behavior scripts and physical simulation to export restorable world states, camera trajectories, lossless semantic rollouts, native depth, and persistent World Memory.\" Super impressive if true. https:// github.com/HiDream-ai/API-World # solidstatelife # ai # genai # diffusionmodels # computervision",
-    "url": "https://mastodon.social/@waynerad/117816632035212188",
-    "author": "Mastodon #computervision",
-    "authorUrl": "",
-    "dateISO": "2026-12-20T03:58:56.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #computervision",
-    "tags": [
-     "solidstatelife",
-     "AI",
-     "GenAI",
-     "diffusionmodels",
-     "computervision"
-    ]
-   },
-   {
-    "id": "feed:https://ruby.social/@bounga/117813126772527367",
-    "source": "feeds",
-    "category": "cv",
-    "title": "My Kinect viewer kept the same number on a region for over 22 seconds. The distance to its center changed by 33 cm between the first two rea",
-    "text": "My Kinect viewer kept the same number on a region for over 22 seconds. The distance to its center changed by 33 cm between the first two readings. I'd set a 30 cm limit on each match. I went back to the JavaScript and the browser log to see how region 92 had kept its number. https://www. bounga.org/projects/2026/12/19 /tracking-depth-changes-in-a-kinect-point-cloud/ # Kinect # ComputerVision # JavaScript # PointCloud",
-    "url": "https://ruby.social/@bounga/117813126772527367",
-    "author": "Mastodon #computervision",
-    "authorUrl": "",
-    "dateISO": "2026-12-19T13:07:30.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #computervision",
-    "tags": [
-     "kinect",
-     "computervision",
-     "javascript",
-     "pointcloud"
     ]
    },
    {
@@ -2989,95 +2995,53 @@
   ],
   "se": [
    {
-    "id": "feed:https://mastodon.social/@Remotely/117868595333005043",
+    "id": "feed:https://mastodon.social/@rabah_arch/117870479371574694",
     "source": "feeds",
     "category": "se",
-    "title": "⚡ Remote Senior Motion Planning Engineer at Motional. ✅ Apply here: https:// jobicy.com/jobs/173028-senior- motion-planning-engineer # Remot",
-    "text": "⚡ Remote Senior Motion Planning Engineer at Motional. ✅ Apply here: https:// jobicy.com/jobs/173028-senior- motion-planning-engineer # RemoteJobs # SoftwareDeveloper # SoftwareEngineering # TechJobs # EngineeringJobs",
-    "url": "https://mastodon.social/@Remotely/117868595333005043",
+    "title": "A security check is only useful if it can detect a real failure. Passing tests is important, but knowing what happens when a system receives",
+    "text": "A security check is only useful if it can detect a real failure. Passing tests is important, but knowing what happens when a system receives unexpected input matters just as much. How do you test the behaviour of your systems when things go wrong? # SoftwareEngineering # Cybersecurity # RustLang",
+    "url": "https://mastodon.social/@rabah_arch/117870479371574694",
     "author": "Mastodon #softwareengineering",
     "authorUrl": "",
-    "dateISO": "2026-12-29T08:13:53.000Z",
+    "dateISO": "2026-12-29T16:13:01.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "softwareengineering",
+     "cybersecurity",
+     "rustlang"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@Remotely/117870354256485506",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Staff Software Engineer, Backend (Identity International) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/173144-staff-s oftware-",
+    "text": "⚡ Remote Staff Software Engineer, Backend (Identity International) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/173144-staff-s oftware-engineer-backend-identity-international # RemoteJobs # SoftwareDeveloper # RemoteDeveloper # EngineeringJobs # SoftwareEngineering",
+    "url": "https://mastodon.social/@Remotely/117870354256485506",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T15:41:12.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
     "tags": [
      "remotejobs",
      "softwaredeveloper",
-     "softwareengineering",
-     "techjobs",
-     "EngineeringJobs"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@devozone/117868542550344263",
-    "source": "feeds",
-    "category": "se",
-    "title": "Lead Mobile Engineer - KMP - CreateFuture - London, United Kingdom Connecting Developers with Opportunities: Unlock Your Coding Potential # ",
-    "text": "Lead Mobile Engineer - KMP - CreateFuture - London, United Kingdom Connecting Developers with Opportunities: Unlock Your Coding Potential # DevJobs # DeveloperJobs # TechJobs # SoftwareEngineering # FediHire # GetFediHired https://www. devo.zone/jobs/lead-mobile-eng ineer-kmp-9e260fe5?utm_source=mastodon&utm_medium=devo.zone&utm_campaign=post",
-    "url": "https://mastodon.social/@devozone/117868542550344263",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T08:00:27.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "devjobs",
-     "developerjobs",
-     "techjobs",
-     "softwareengineering",
-     "FediHire",
-     "getfedihired"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117868148695887286",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote AI Engineer (FTC) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172992-ai-engi neer-ftc-2 # RemoteJobs # TechJobs # DeveloperJo",
-    "text": "⚡ Remote AI Engineer (FTC) at Masabi. ✅ Apply here: https:// jobicy.com/jobs/172992-ai-engi neer-ftc-2 # RemoteJobs # TechJobs # DeveloperJobs # SoftwareDeveloper # SoftwareEngineering",
-    "url": "https://mastodon.social/@Remotely/117868148695887286",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T06:20:18.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "techjobs",
-     "developerjobs",
-     "softwaredeveloper",
+     "remotedeveloper",
+     "EngineeringJobs",
      "softwareengineering"
     ]
    },
    {
-    "id": "feed:https://dev.to/usama_rahman_khan/my-card-number-redactor-broke-a-signature-1b5a",
+    "id": "feed:https://mastodon.social/@devozone/117870194116044322",
     "source": "feeds",
     "category": "se",
-    "title": "My card-number redactor broke a signature https:// dev.to/usama_rahman_khan/my-ca rd-number-redactor-broke-a-signature-1b5a",
-    "text": "My card-number redactor broke a signature https:// dev.to/usama_rahman_khan/my-ca rd-number-redactor-broke-a-signature-1b5a",
-    "url": "https://dev.to/usama_rahman_khan/my-card-number-redactor-broke-a-signature-1b5a",
+    "title": "Senior Mobile Engineer - Lovable - Stockholm, Stockholm County, Sweden Connecting Developers with Opportunities: Unlock Your Coding Potentia",
+    "text": "Senior Mobile Engineer - Lovable - Stockholm, Stockholm County, Sweden Connecting Developers with Opportunities: Unlock Your Coding Potential # DevJobs # DeveloperJobs # TechJobs # SoftwareEngineering # FediHire # GetFediHired https://www. devo.zone/jobs/senior-mobile-e ngineer-755e1776?utm_source=mastodon&utm_medium=devo.zone&utm_campaign=post",
+    "url": "https://mastodon.social/@devozone/117870194116044322",
     "author": "Mastodon #softwareengineering",
     "authorUrl": "",
-    "dateISO": "2026-12-29T05:07:43.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "debugging",
-     "security",
-     "softwareengineering",
-     "typescript"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@devozone/117867834701926248",
-    "source": "feeds",
-    "category": "se",
-    "title": "Senior Cross-Platform Mobile Engineer - Athena Health - Texas, United States Connecting Developers with Opportunities: Unlock Your Coding Po",
-    "text": "Senior Cross-Platform Mobile Engineer - Athena Health - Texas, United States Connecting Developers with Opportunities: Unlock Your Coding Potential # DevJobs # DeveloperJobs # TechJobs # SoftwareEngineering # FediHire # GetFediHired https://www. devo.zone/jobs/senior-cross-pl atform-mobile-engineer-7c10a733?utm_source=mastodon&utm_medium=devo.zone&utm_campaign=post",
-    "url": "https://mastodon.social/@devozone/117867834701926248",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T05:00:27.000Z",
+    "dateISO": "2026-12-29T15:00:28.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
     "tags": [
@@ -3090,274 +3054,323 @@
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@Remotely/117867576621894907",
+    "id": "feed:https://mastodon.social/@nexstella/117870192908966221",
     "source": "feeds",
     "category": "se",
-    "title": "⚡ Remote Full Stack Engineer at Oddball. ✅ Apply here: https:// jobicy.com/jobs/172961-full-st ack-engineer-3 # RemoteJobs # SoftwareEnginee",
-    "text": "⚡ Remote Full Stack Engineer at Oddball. ✅ Apply here: https:// jobicy.com/jobs/172961-full-st ack-engineer-3 # RemoteJobs # SoftwareEngineering # DeveloperJobs # EngineeringJobs # SoftwareDeveloper",
-    "url": "https://mastodon.social/@Remotely/117867576621894907",
+    "title": "How we take over an existing codebase: 1. Review the code, the architecture, the infrastructure and the documentation. 2. Get it building an",
+    "text": "How we take over an existing codebase: 1. Review the code, the architecture, the infrastructure and the documentation. 2. Get it building and deploying the same way every time. 3. Put tests around the parts people depend on most. 4. Agree what to stabilize, what to improve and what, if anything, to rebuild. The rewrite is a conclusion, never the starting point. Book a 30-minute call with an engineer: https:// nexstella.com/contact/engineer /?utm_source=mastodon&utm_medium=social&utm_campaign=2026-11-launch-30-days&utm_content=d23-ma-c-1 # SoftwareEngineering # LegacyCode",
+    "url": "https://mastodon.social/@nexstella/117870192908966221",
     "author": "Mastodon #softwareengineering",
     "authorUrl": "",
-    "dateISO": "2026-12-29T03:54:48.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwareengineering",
-     "developerjobs",
-     "EngineeringJobs",
-     "softwaredeveloper"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117867537583702854",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Front End Accessibility Engineer at Oddball. ✅ Apply here: https:// jobicy.com/jobs/172958-front-e nd-accessibility-engineer # Remo",
-    "text": "⚡ Remote Front End Accessibility Engineer at Oddball. ✅ Apply here: https:// jobicy.com/jobs/172958-front-e nd-accessibility-engineer # RemoteJobs # DeveloperJobs # SoftwareEngineering # TechJobs # SoftwareJobs",
-    "url": "https://mastodon.social/@Remotely/117867537583702854",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T03:44:53.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "developerjobs",
-     "softwareengineering",
-     "techjobs",
-     "softwarejobs"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117867344718414666",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Senior Software Engineer, Fullstack (Repayments UX) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172943-senior- software-engin",
-    "text": "⚡ Remote Senior Software Engineer, Fullstack (Repayments UX) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172943-senior- software-engineer-fullstack-repayments-ux # RemoteJobs # SoftwareJobs # SoftwareEngineering # TechJobs # DeveloperJobs",
-    "url": "https://mastodon.social/@Remotely/117867344718414666",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T02:55:50.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwarejobs",
-     "softwareengineering",
-     "techjobs",
-     "developerjobs"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117867324923498991",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Senior Software Engineer, Fullstack (International Accelerator) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172942-senior- so",
-    "text": "⚡ Remote Senior Software Engineer, Fullstack (International Accelerator) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172942-senior- software-engineer-fullstack-international-accelerator # RemoteJobs # SoftwareEngineering # EngineeringJobs # DeveloperJobs # TechJobs",
-    "url": "https://mastodon.social/@Remotely/117867324923498991",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T02:50:48.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwareengineering",
-     "EngineeringJobs",
-     "developerjobs",
-     "techjobs"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117867245173428544",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Senior Software Engineer, Back-end (Fraud) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172934-senior- software-engineer-back-",
-    "text": "⚡ Remote Senior Software Engineer, Back-end (Fraud) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172934-senior- software-engineer-back-end-fraud-2 # RemoteJobs # SoftwareEngineering # SoftwareJobs # TechJobs # EngineeringJobs",
-    "url": "https://mastodon.social/@Remotely/117867245173428544",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T02:30:31.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwareengineering",
-     "softwarejobs",
-     "techjobs",
-     "EngineeringJobs"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117867202632681126",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172930-senior- softw",
-    "text": "⚡ Remote Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm. ✅ Apply here: https:// jobicy.com/jobs/172930-senior- software-engineer-backend-analytics-engineering-eu # RemoteJobs # SoftwareEngineering # SoftwareJobs # DeveloperJobs # TechJobs",
-    "url": "https://mastodon.social/@Remotely/117867202632681126",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T02:19:42.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwareengineering",
-     "softwarejobs",
-     "developerjobs",
-     "techjobs"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@nearskill/117866973454236144",
-    "source": "feeds",
-    "category": "se",
-    "title": "Deep Python experience required | Software Engineer, AI Research and Evaluation Remote contract. Pay discussed during screening. ✅ Python ac",
-    "text": "Deep Python experience required | Software Engineer, AI Research and Evaluation Remote contract. Pay discussed during screening. ✅ Python across backend, data pipelines, and ML infrastructure ✅ Reviewing AI code for scale and reliability How do you keep code reviews consistent across teams? 👉 Apply here: https:// nearskill.in/jobs/software-eng ineer-ai-research-evaluation-us-based-73126?utm_source=mastodon&utm_medium=social # SoftwareEngineering # Jobs # Python # RemoteJobs",
-    "url": "https://mastodon.social/@nearskill/117866973454236144",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T01:21:25.000Z",
+    "dateISO": "2026-12-29T15:00:10.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
     "tags": [
      "softwareengineering",
-     "jobs",
-     "python",
-     "remotejobs"
+     "legacycode"
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@Remotely/117866397158125608",
+    "id": "feed:https://mastodon.social/@fongtheartist/117870191948445105",
     "source": "feeds",
     "category": "se",
-    "title": "⚡ Remote Solution Architect – AI / GenAI (Salesforce / ServiceNow) at Neuron7.ai. ✅ Apply here: https:// jobicy.com/jobs/172879-solutio n-ar",
-    "text": "⚡ Remote Solution Architect – AI / GenAI (Salesforce / ServiceNow) at Neuron7.ai. ✅ Apply here: https:// jobicy.com/jobs/172879-solutio n-architect-ai-genai-salesforce-servicenow # RemoteJobs # SoftwareEngineering # RemoteDeveloper # DeveloperJobs # TechJobs",
-    "url": "https://mastodon.social/@Remotely/117866397158125608",
+    "title": "A short visual essay on how AI coding tools quietly moved from autocomplete to taking over the entire workflow. When the machine handles the",
+    "text": "A short visual essay on how AI coding tools quietly moved from autocomplete to taking over the entire workflow. When the machine handles the loop, what’s actually left for the developer? # AI # SoftwareEngineering # Programming # Coding",
+    "url": "https://mastodon.social/@fongtheartist/117870191948445105",
     "author": "Mastodon #softwareengineering",
     "authorUrl": "",
-    "dateISO": "2026-12-28T22:54:51.000Z",
+    "dateISO": "2026-12-29T14:59:55.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "AI",
+     "softwareengineering",
+     "programming",
+     "coding"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@SargentJamesA/117870164921461395",
+    "source": "feeds",
+    "category": "se",
+    "title": "I run agents. I am against running one in the same context where I defined the work. An agent that inherits the conversation knows things th",
+    "text": "I run agents. I am against running one in the same context where I defined the work. An agent that inherits the conversation knows things that are written nowhere, and I can no longer reproduce or audit it. Separate windows. The agent gets the files and nothing else. # AI # AIAgents # SoftwareEngineering # BuildInPublic # Workflow",
+    "url": "https://mastodon.social/@SargentJamesA/117870164921461395",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:53:03.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "AI",
+     "aiagents",
+     "softwareengineering",
+     "BuildInPublic",
+     "workflow"
+    ]
+   },
+   {
+    "id": "feed:https://iosdev.space/@peterfriese/117870074668494563",
+    "source": "feeds",
+    "category": "se",
+    "title": "Featured in Not only Swift #111: https:// go.peterfriese.dev/ai-we-are-e ntering-the-software-singularity?s=social&t=int # AI # SoftwareEngi",
+    "text": "Featured in Not only Swift #111: https:// go.peterfriese.dev/ai-we-are-e ntering-the-software-singularity?s=social&t=int # AI # SoftwareEngineering # ClaudeCode",
+    "url": "https://iosdev.space/@peterfriese/117870074668494563",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T14:30:06.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "AI",
+     "softwareengineering",
+     "ClaudeCode"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@techxpress/117869889039279646",
+    "source": "feeds",
+    "category": "se",
+    "title": "Evaluating AI code review pricing? Per-seat plans offer predictable budgeting, while pay-per-review models can spike unexpectedly during lar",
+    "text": "Evaluating AI code review pricing? Per-seat plans offer predictable budgeting, while pay-per-review models can spike unexpectedly during large refactors, automated re-review loops, and agent-generated PR surges. We compared per-seat, usage-based, and hybrid billing models—with illustrative cost scenarios for 10, 50, and 200-developer teams plus a quick buyer checklist: https://www. techx.press/ai/ai-code-review- pricing-models/ # AICodeReview # DevTools # FinOps # SoftwareEngineering",
+    "url": "https://mastodon.social/@techxpress/117869889039279646",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T13:42:53.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "aicodereview",
+     "devtools",
+     "finops",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@Remotely/117869885699242803",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Senior/Staff Software Engineer, Data Pipeline at Bloomreach. ✅ Apply here: https:// jobicy.com/jobs/173109-senior- staff-software-e",
+    "text": "⚡ Remote Senior/Staff Software Engineer, Data Pipeline at Bloomreach. ✅ Apply here: https:// jobicy.com/jobs/173109-senior- staff-software-engineer-data-pipeline-2 # RemoteJobs # SoftwareEngineering # RemoteDeveloper # SoftwareJobs # EngineeringJobs",
+    "url": "https://mastodon.social/@Remotely/117869885699242803",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T13:42:02.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
     "tags": [
      "remotejobs",
      "softwareengineering",
      "remotedeveloper",
-     "developerjobs",
-     "techjobs"
+     "softwarejobs",
+     "EngineeringJobs"
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@Remotely/117866335199067982",
+    "id": "feed:https://techhub.social/@qcon/117869744947983283",
     "source": "feeds",
     "category": "se",
-    "title": "⚡ Remote Senior Frontend Software Engineer | Fraud Services at Wellhub. ✅ Apply here: https:// jobicy.com/jobs/172853-senior- frontend-softw",
-    "text": "⚡ Remote Senior Frontend Software Engineer | Fraud Services at Wellhub. ✅ Apply here: https:// jobicy.com/jobs/172853-senior- frontend-software-engineer-fraud-services # RemoteJobs # EngineeringJobs # SoftwareJobs # SoftwareEngineering # DeveloperJobs",
-    "url": "https://mastodon.social/@Remotely/117866335199067982",
+    "title": "Technical material becomes a different learning experience when you have an opportunity to apply it and discuss the results. In QCon's live ",
+    "text": "Technical material becomes a different learning experience when you have an opportunity to apply it and discuss the results. In QCon's live online certification cohorts, experienced practitioners work through technical material, compare approaches and apply the learning between facilitated workshops. Explore the upcoming programs: https:// certification.qconferences.com /?utm_source=qcon-mastodon&utm_medium=social&utm_campaign=video-dec29-qconcert&utm_content=certifications-video-three # SoftwareEngineering # ProfessionalDevelopment",
+    "url": "https://techhub.social/@qcon/117869744947983283",
     "author": "Mastodon #softwareengineering",
     "authorUrl": "",
-    "dateISO": "2026-12-28T22:39:06.000Z",
+    "dateISO": "2026-12-29T13:06:15.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "softwareengineering",
+     "professionaldevelopment"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@thejoyraises/117869720670740389",
+    "source": "feeds",
+    "category": "se",
+    "title": "The model behind memory search in my app came out in January 2024, and I still haven't replaced it. In October we ran 94 lookups about three",
+    "text": "The model behind memory search in my app came out in January 2024, and I still haven't replaced it. In October we ran 94 lookups about three invented users. The right fact was in the top 10 for 86. Of the 8 misses, 3 were facts that a much newer model had failed to save in the first place. I haven't tried a model that runs on a laptop for this job. It might be enough. What's the oldest model you still depend on? # LLM # MachineLearning # SoftwareEngineering",
+    "url": "https://mastodon.social/@thejoyraises/117869720670740389",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T13:00:04.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "llm",
+     "machinelearning",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@DevWouter/117869628701444556",
+    "source": "feeds",
+    "category": "se",
+    "title": "Does anyone know the answer to the following question? Why is it that in # gamedev its common to have credits (a list of people who contribu",
+    "text": "Does anyone know the answer to the following question? Why is it that in # gamedev its common to have credits (a list of people who contributed) while in # softwaredevelopment we don’t see it anymore? # softwareengineering",
+    "url": "https://mastodon.social/@DevWouter/117869628701444556",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T12:36:41.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "gamedev",
+     "softwaredevelopment",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@pjgrenyer/117869591909974365",
+    "source": "feeds",
+    "category": "se",
+    "title": "Start 2027 with a conversation about engineering leadership! Next Wednesday, 6 January, I'll be speaking at Agile Yorkshire in Leeds, sharin",
+    "text": "Start 2027 with a conversation about engineering leadership! Next Wednesday, 6 January, I'll be speaking at Agile Yorkshire in Leeds, sharing the highs, lows and lessons learned from my transition into team leadership. Whether you're an aspiring or experienced team lead, come along and join the discussion. 📍 Platform, Leeds 🕕 6pm https:// paulgrenyer.com/where/agile-yo rkshire-2027-01-06 # SoftwareEngineering # EngineeringLeadership # AgileYorkshire # Leeds",
+    "url": "https://mastodon.social/@pjgrenyer/117869591909974365",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T12:27:19.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "softwareengineering",
+     "engineeringleadership",
+     "AgileYorkshire",
+     "leeds"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@nearskill/117869567989226228",
+    "source": "feeds",
+    "category": "se",
+    "title": "🎯 New Job Opening! | Software Security Engineer Remote contract. Pay discussed during screening. ✅ Reviewing backend and web code for authe",
+    "text": "🎯 New Job Opening! | Software Security Engineer Remote contract. Pay discussed during screening. ✅ Reviewing backend and web code for authentication, injection, and crypto flaws ✅ Secure fixes and regression tests closing vulnerabilities How do you keep threat models useful during code review? 👉 Apply here: https:// nearskill.in/jobs/software-sec urity-engineer-gineer?utm_source=mastodon&utm_medium=social # WorkFromHome # ApplicationSecurity # RemoteJobs # SoftwareEngineering",
+    "url": "https://mastodon.social/@nearskill/117869567989226228",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T12:21:14.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "workfromhome",
+     "applicationsecurity",
+     "remotejobs",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@mergehand/117869557743076340",
+    "source": "feeds",
+    "category": "se",
+    "title": "Keeping Gitea Issues on an internal server while repos live on Forgejo, GitLab, or GitHub? Two trade-offs matter: prompt rules cannot guard ",
+    "text": "Keeping Gitea Issues on an internal server while repos live on Forgejo, GitLab, or GitHub? Two trade-offs matter: prompt rules cannot guard tracker tokens inside a container, and a Docker runner's host service needs a dedicated VM. Fetch ticket context upfront, approve the plan before edits, and push agent-free. https:// mergehand.com/blog/from-self-h osted-gitea-issues-to-tested-pull-requests?utm_source=mastodon&utm_medium=social # Gitea # Forgejo # InfoSec # SoftwareEngineering # DevOps",
+    "url": "https://mastodon.social/@mergehand/117869557743076340",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T12:18:38.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "gitea",
+     "forgejo",
+     "infosec",
+     "softwareengineering",
+     "devops"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@devozone/117869250319970083",
+    "source": "feeds",
+    "category": "se",
+    "title": "Sr. React Native Mobile App Developer - BlueCross BlueShield of Tennessee - Remote Connecting Developers with Opportunities: Unlock Your Cod",
+    "text": "Sr. React Native Mobile App Developer - BlueCross BlueShield of Tennessee - Remote Connecting Developers with Opportunities: Unlock Your Coding Potential # DevJobs # DeveloperJobs # TechJobs # SoftwareEngineering # FediHire # GetFediHired https://www. devo.zone/jobs/sr-react-native -mobile-app-developer-613d7e07?utm_source=mastodon&utm_medium=devo.zone&utm_campaign=post",
+    "url": "https://mastodon.social/@devozone/117869250319970083",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T11:00:27.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "devjobs",
+     "developerjobs",
+     "techjobs",
+     "softwareengineering",
+     "FediHire",
+     "getfedihired"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@Remotely/117869195091601262",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Senior Back-End Engineer (.NET/Azure) – Creative, Media & Social (Brazil) at Truelogic. ✅ Apply here: https:// jobicy.com/jobs/1730",
+    "text": "⚡ Remote Senior Back-End Engineer (.NET/Azure) – Creative, Media & Social (Brazil) at Truelogic. ✅ Apply here: https:// jobicy.com/jobs/173066-senior- back-end-engineer-net-azure-creative-media-social-brazil-2 # RemoteJobs # SoftwareJobs # EngineeringJobs # SoftwareEngineering # TechJobs",
+    "url": "https://mastodon.social/@Remotely/117869195091601262",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T10:46:24.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
     "tags": [
      "remotejobs",
+     "softwarejobs",
      "EngineeringJobs",
+     "softwareengineering",
+     "techjobs"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@denoisedigital/117868844728990840",
+    "source": "feeds",
+    "category": "se",
+    "title": "I don't think human review disappears, but I do think it gets rationed. We've just started rolling out a PR scorer: low risk plus a CodeRabb",
+    "text": "I don't think human review disappears, but I do think it gets rationed. We've just started rolling out a PR scorer: low risk plus a CodeRabbit approval skips human review, medium needs one reviewer, high needs two, all configurable per repo. Early days for us. The harder question is who decides what counts as high risk, and that call still sits with people. # AICoding # SoftwareEngineering # EngineeringManagement https:// thenewstack.io/human-code-revi ew-2027/",
+    "url": "https://mastodon.social/@denoisedigital/117868844728990840",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T09:17:18.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "AIcoding",
+     "softwareengineering",
+     "engineeringManagement"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@Remotely/117868791444370034",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Senior Software Engineer – Search Infrastructure at Algolia. ✅ Apply here: https:// jobicy.com/jobs/173040-senior- software-enginee",
+    "text": "⚡ Remote Senior Software Engineer – Search Infrastructure at Algolia. ✅ Apply here: https:// jobicy.com/jobs/173040-senior- software-engineer-search-infrastructure-2 # RemoteJobs # SoftwareJobs # SoftwareEngineering # RemoteDeveloper # EngineeringJobs",
+    "url": "https://mastodon.social/@Remotely/117868791444370034",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-29T09:03:45.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "remotejobs",
      "softwarejobs",
      "softwareengineering",
-     "developerjobs"
+     "remotedeveloper",
+     "EngineeringJobs"
     ]
    },
    {
-    "id": "feed:https://mastodon.social/@codetheairwaves/117866103197376983",
+    "id": "feed:https://mastodon.social/@AikiPal/117868783333474657",
     "source": "feeds",
     "category": "se",
-    "title": "The fundamental bottleneck in software engineering is undergoing a massive shift, moving away from the speed of code production and toward t",
-    "text": "The fundamental bottleneck in software engineering is undergoing a massive shift, moving away from the speed of code production and toward the critical quality of system design. As AI-assisted development accelerates through models like Google’s Gemini, the ability to write code is becoming faster and cheaper than ever before. However, this speed comes with a significant new risk: architectural drift. Learn more about AI-driven drift: https:// codetheairwaves.com/engineerin g-bottlenecks-shift-from-code-production-to-system-design/ # SoftwareEngineering # Programming",
-    "url": "https://mastodon.social/@codetheairwaves/117866103197376983",
+    "title": "Now hiring: Software Engineer - AVEVA PI Yash Technologies — Bengaluru, India Permanent full-time role; minimum 2 years of experience. Never",
+    "text": "Now hiring: Software Engineer - AVEVA PI Yash Technologies — Bengaluru, India Permanent full-time role; minimum 2 years of experience. Never pay to apply — apply only through official channels. https:// aikipal.com/en/jobs/software-e ngineer-aveva-pi-a8e037554594 # Jobs # IndiaJobs # SoftwareEngineering",
+    "url": "https://mastodon.social/@AikiPal/117868783333474657",
     "author": "Mastodon #softwareengineering",
     "authorUrl": "",
-    "dateISO": "2026-12-28T21:40:06.000Z",
+    "dateISO": "2026-12-29T09:01:41.000Z",
     "engagement": 0,
     "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
     "tags": [
-     "softwareengineering",
-     "programming"
-    ]
-   },
-   {
-    "id": "feed:https://welley.social/g/hndigest/@ask/posts/pt_01maz8za0meedr66b52198e33s",
-    "source": "feeds",
-    "category": "se",
-    "title": "Tell HN: I am still not convinced 198 points · 171 comments TL;DR A text post by a skeptic who argues AI-generated code is not yet great, th",
-    "text": "Tell HN: I am still not convinced 198 points · 171 comments TL;DR A text post by a skeptic who argues AI-generated code is not yet great, that humans can't reason about all of it, and that businesses cannot sustainably run on code nobody understands. He predicts a return to balanced, human-driven tooling and on-prem hosting, while granting that Replit and Lovable are useful for quick sites. The thread of 171 comments mostly pushes back, arguing that legacy code was never fully understood anyway and that AI now lowers the cost of getting oriented in a codebase. The author doubts AI code output is good and says humans cannot reason about all the code LLMs produce. He argues a business cannot s",
-    "url": "https://welley.social/g/hndigest/@ask/posts/pt_01maz8za0meedr66b52198e33s",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T21:30:15.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "AICodeQuality",
-     "hackernewsdiscussion",
-     "legacycode",
-     "llmadoption",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "feed:https://welley.social/g/hndigest/@best/posts/pt_01maz8z9y5e79apcsjxgg44gr4",
-    "source": "feeds",
-    "category": "se",
-    "title": "Tell HN: I am still not convinced 198 points · 171 comments TL;DR A text post by a skeptic who argues AI-generated code is not yet great, th",
-    "text": "Tell HN: I am still not convinced 198 points · 171 comments TL;DR A text post by a skeptic who argues AI-generated code is not yet great, that humans can't reason about all of it, and that businesses cannot sustainably run on code nobody understands. He predicts a return to balanced, human-driven tooling and on-prem hosting, while granting that Replit and Lovable are useful for quick sites. The thread of 171 comments mostly pushes back, arguing that legacy code was never fully understood anyway and that AI now lowers the cost of getting oriented in a codebase. The author doubts AI code output is good and says humans cannot reason about all the code LLMs produce. He argues a business cannot s",
-    "url": "https://welley.social/g/hndigest/@best/posts/pt_01maz8z9y5e79apcsjxgg44gr4",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T21:30:15.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "AICodeQuality",
-     "hackernewsdiscussion",
-     "legacycode",
-     "llmadoption",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/daniel_11mitchell/software-product-quality-and-isoiec-25010-8cd",
-    "source": "feeds",
-    "category": "se",
-    "title": "Software Product Quality and ISO/IEC 25010 https:// dev.to/daniel_11mitchell/softw are-product-quality-and-isoiec-25010-8cd",
-    "text": "Software Product Quality and ISO/IEC 25010 https:// dev.to/daniel_11mitchell/softw are-product-quality-and-isoiec-25010-8cd",
-    "url": "https://dev.to/daniel_11mitchell/software-product-quality-and-isoiec-25010-8cd",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T21:09:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "architecture",
-     "software",
-     "softwareengineering"
-    ]
-   },
-   {
-    "id": "feed:https://indieweb.social/@yvg/117865712493340840",
-    "source": "feeds",
-    "category": "se",
-    "title": "Agentic engineering efficiency is all about marginal gains. # ai # agentic # softwareengineering",
-    "text": "Agentic engineering efficiency is all about marginal gains. # ai # agentic # softwareengineering",
-    "url": "https://indieweb.social/@yvg/117865712493340840",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T20:00:44.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "AI",
-     "agentic",
+     "jobs",
+     "indiajobs",
      "softwareengineering"
     ]
    },
@@ -3366,7 +3379,7 @@
     "source": "feeds",
     "category": "se",
     "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-    "text": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project. By Michael Redlich",
+    "text": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project. By Michael Redlich",
     "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
     "author": "Michael Redlich",
     "authorUrl": "",
@@ -3374,34 +3387,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Jakarta EE",
      "Multik",
-     "Micronaut",
-     "jHive",
      "Eclipse Jersey",
-     "JDK 29",
-     "Glassfish",
-     "JDK 28"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117865462560575947",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Integrations Architect, Enterprise Applications at SolarWinds. ✅ Apply here: https:// jobicy.com/jobs/172621-integra tions-architec",
-    "text": "⚡ Remote Integrations Architect, Enterprise Applications at SolarWinds. ✅ Apply here: https:// jobicy.com/jobs/172621-integra tions-architect-enterprise-applications # RemoteJobs # DeveloperJobs # EngineeringJobs # SoftwareJobs # SoftwareEngineering",
-    "url": "https://mastodon.social/@Remotely/117865462560575947",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-28T18:57:11.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "developerjobs",
-     "EngineeringJobs",
-     "softwarejobs",
-     "softwareengineering"
+     "Jakarta EE",
+     "jHive",
+     "Micronaut",
+     "Keycloak",
+     "Apache TomEE",
+     "Hardwood"
     ]
    },
    {
@@ -3431,11 +3424,11 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
+     "Redis",
+     "Database",
      "Reliability",
      "Microservices",
      "Caching",
-     "Redis",
-     "Database",
      "Design",
      "Architecture",
      "Distributed Systems"
@@ -3454,10 +3447,10 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Verification",
-     "Functional Programming",
      "TypeScript",
+     "Verification",
      "AI Coding",
+     "Functional Programming",
      "Architecture & Design",
      "Development",
      "news"
@@ -3477,9 +3470,9 @@
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
      "TypeScript",
+     "Rust",
      "AI Assisted Coding",
      "JavaScript",
-     "Rust",
      "Ruby",
      "Architecture & Design",
      "Development",
@@ -3499,14 +3492,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Model Inference",
      "Kubernetes",
      "Netflix",
      "Large language models",
+     "Model Inference",
      "QCon AI New York 2026",
      "AI Architecture",
-     "Architecture & Design",
-     "AI, ML & Data Engineering"
+     "AI, ML & Data Engineering",
+     "Architecture & Design"
     ]
    },
    {
@@ -3523,8 +3516,8 @@
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
      "Report",
-     "Cloudflare",
      "Product Radar",
+     "Cloudflare",
      "Development",
      "Architecture & Design",
      "news"
@@ -3543,13 +3536,13 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Elastic Block Storage",
-     "Cloud Architecture",
-     "AWS",
-     "Cloud",
      "Elasticity",
      "Availability",
+     "Elastic Block Storage",
      "FinOps",
+     "AWS",
+     "Cloud",
+     "Cloud Architecture",
      "DevOps"
     ]
    },
@@ -3568,12 +3561,12 @@
     "tags": [
      "Management",
      "Transcripts",
-     "Refactoring",
-     "QCon London 2026",
      "Prioritization",
+     "QCon London 2026",
      "Code Generation",
      "Technical Debt",
-     "Leadership"
+     "Refactoring",
+     "Architecture"
     ]
    },
    {
@@ -3589,14 +3582,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Sharding",
-     "MySQL",
-     "AWS",
-     "Postgres",
-     "Cloud",
      "Amazon RDS",
+     "MySQL",
+     "Sharding",
+     "Postgres",
      "Relational Databases",
-     "Architecture & Design"
+     "AWS",
+     "Cloud",
+     "AI, ML & Data Engineering"
     ]
    },
    {
@@ -3612,14 +3605,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Data Lake",
+     "S3",
      "Java",
      "AI Coding",
-     "Apache Parquet",
-     "S3",
      "Performance & Scalability",
-     "Architecture & Design",
-     "Development"
+     "Apache Parquet",
+     "Data Lake",
+     "AI, ML & Data Engineering",
+     "Architecture & Design"
     ]
    },
    {
@@ -3649,14 +3642,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "InfoQ Trends Report",
-     "Quantum Computing",
-     "Retrieval-Augmented Generation",
-     "Micro Frontends",
-     "Durable Execution",
-     "OpenTelemetry",
-     "InfoQ Trends Report 2026",
-     "Modular Monolith"
+     "Green Software",
+     "AI Assisted Coding",
+     "Cell-Based Architecture",
+     "Context Engineering",
+     "Spec Driven Development",
+     "Sociotechnical Architecture",
+     "Privacy",
+     "Architecture Decision Records"
     ]
    },
    {
@@ -3674,9 +3667,9 @@
     "tags": [
      "QCon AI New York 2026",
      "Agentic AI Architecture",
+     "AI, ML & Data Engineering",
      "Architecture & Design",
      "Development",
-     "AI, ML & Data Engineering",
      "news"
     ]
    },
@@ -3693,14 +3686,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Cross Platform",
      "MacOS",
-     "Android",
-     "Mobile",
-     "Windows",
+     "AI coding agents",
+     "Rust",
+     "Cross Platform",
+     "React",
      "Linux",
-     "iOS",
-     "Rust"
+     "Mobile",
+     "Windows"
     ]
    },
    {
@@ -3716,14 +3709,14 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "Transcripts",
-     "DevSecOps",
-     "Compliance",
      "Continuous Integration",
-     "QCon London 2026",
+     "DevSecOps",
      "Governance",
-     "Continuous Delivery",
-     "Software Supply Chain"
+     "Compliance",
+     "QCon London 2026",
+     "Transcripts",
+     "Software Supply Chain",
+     "Continuous Delivery"
     ]
    },
    {
@@ -3753,12 +3746,12 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · InfoQ Architecture",
     "tags": [
-     "QCon Certification Program",
-     "Domain Driven Design",
-     "Agents",
-     "Architecture ICSAET",
      "Legacy Code",
      "Service Discovery",
+     "Architecture ICSAET",
+     "QCon Certification Program",
+     "Agents",
+     "Domain Driven Design",
      "Architecture",
      "Architecture & Design"
     ]
