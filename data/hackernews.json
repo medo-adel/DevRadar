@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28T16:49:19.275Z",
+ "fetchedAt": "2026-12-29T01:05:57.012Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -592,9 +592,51 @@
     "engagement": 5,
     "engagementLabel": "▲ 5 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:48085148",
+    "source": "hn",
+    "category": "angular",
+    "title": "Angular Long-Term Support (LTS) Proposal for Enterprise Development",
+    "text": "",
+    "url": "https://github.com/angular/angular/issues/68660",
+    "author": "DeveloperOne",
+    "authorUrl": "https://news.ycombinator.com/user?id=DeveloperOne",
+    "dateISO": "2026-05-10T16:12:18Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:47963849",
+    "source": "hn",
+    "category": "angular",
+    "title": "Runtime-Loaded Translations in Angular",
+    "text": "",
+    "url": "https://medium.com/@tomasreznar/why-we-moved-from-angulars-static-aot-i18n-to-runtime-loaded-translations-0d5a29de523c",
+    "author": "anianz",
+    "authorUrl": "https://news.ycombinator.com/user?id=anianz",
+    "dateISO": "2026-04-30T15:19:16Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51094846",
+    "source": "hn",
+    "category": "python",
+    "title": "Bare-metal GPS: From Python to FPGA [video]",
+    "text": "",
+    "url": "https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga",
+    "author": "freelaptops",
+    "authorUrl": "https://news.ycombinator.com/user?id=freelaptops",
+    "dateISO": "2026-12-28T21:43:04Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51087995",
     "source": "hn",
@@ -675,8 +717,8 @@
     "author": "EricW888",
     "authorUrl": "https://news.ycombinator.com/user?id=EricW888",
     "dateISO": "2026-12-28T03:19:18Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
    },
    {
@@ -986,34 +1028,6 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:50996404",
-    "source": "hn",
-    "category": "python",
-    "title": "Tesla Owner API – OpenAPI 3.0.3 Spec and Python CLI (Unofficial)",
-    "text": "",
-    "url": "https://github.com/AdamBoulton/tesla-owner-api",
-    "author": "adamboulton",
-    "authorUrl": "https://news.ycombinator.com/user?id=adamboulton",
-    "dateISO": "2026-12-21T20:08:22Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50995513",
-    "source": "hn",
-    "category": "python",
-    "title": "Show HN: Splytters – Embedding-based adversarial train/test splits in Python",
-    "text": "",
-    "url": "https://splytters.com/",
-    "author": "axiospoint",
-    "authorUrl": "https://news.ycombinator.com/user?id=axiospoint",
-    "dateISO": "2026-12-21T19:25:45Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "cv": [
@@ -1303,14 +1317,14 @@
     "id": "hn:51088098",
     "source": "hn",
     "category": "se",
-    "title": "Ask HN: What's your optimistic take on Software Engineering going forward?",
+    "title": "Ask HN: What's your optimistic take on software engineering going forward?",
     "text": "",
     "url": "https://news.ycombinator.com/item?id=51088098",
     "author": "entropicboot",
     "authorUrl": "https://news.ycombinator.com/user?id=entropicboot",
     "dateISO": "2026-12-28T14:30:45Z",
-    "engagement": 23,
-    "engagementLabel": "▲ 23 نقطة · 💬 75",
+    "engagement": 62,
+    "engagementLabel": "▲ 62 نقطة · 💬 136",
     "tags": []
    },
    {
@@ -1379,8 +1393,8 @@
     "author": "throwaw12",
     "authorUrl": "https://news.ycombinator.com/user?id=throwaw12",
     "dateISO": "2026-12-22T12:43:01Z",
-    "engagement": 21,
-    "engagementLabel": "▲ 21 نقطة · 💬 21",
+    "engagement": 22,
+    "engagementLabel": "▲ 22 نقطة · 💬 21",
     "tags": []
    },
    {
