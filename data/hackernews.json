@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T11:50:44.050Z",
+ "fetchedAt": "2026-12-30T22:58:12.133Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -676,9 +676,135 @@
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:49883525",
+    "source": "hn",
+    "category": "angular",
+    "title": "rewriting the Angular compiler in Rust",
+    "text": "",
+    "url": "https://blog.angular.dev/an-update-on-angulars-typescript-7-powered-compiler-9619a35e2b0a",
+    "author": "0xedb",
+    "authorUrl": "https://news.ycombinator.com/user?id=0xedb",
+    "dateISO": "2026-09-28T19:59:17Z",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49845002",
+    "source": "hn",
+    "category": "angular",
+    "title": "An update on Angular's TypeScript 7-powered Compiler",
+    "text": "",
+    "url": "https://blog.angular.dev/an-update-on-angulars-typescript-7-powered-compiler-9619a35e2b0a",
+    "author": "Klaster_1",
+    "authorUrl": "https://news.ycombinator.com/user?id=Klaster_1",
+    "dateISO": "2026-09-25T14:14:42Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49572451",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: Arena, the same design system in React and Angular from one contract",
+    "text": "",
+    "url": "https://arena.dravensoft.org/web-benches/",
+    "author": "JuanCarlosHidal",
+    "authorUrl": "https://news.ycombinator.com/user?id=JuanCarlosHidal",
+    "dateISO": "2026-09-05T02:16:36Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51124840",
+    "source": "hn",
+    "category": "python",
+    "title": "A theorem prover in the style of Lean, in 2k lines of Python",
+    "text": "",
+    "url": "https://github.com/BitPusher16/lean-min",
+    "author": "carodgers",
+    "authorUrl": "https://news.ycombinator.com/user?id=carodgers",
+    "dateISO": "2026-12-30T21:42:48Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 1",
+    "tags": []
+   },
+   {
+    "id": "hn:51123407",
+    "source": "hn",
+    "category": "python",
+    "title": "Spool: Messaging for AI agent swarms in Rust and Python",
+    "text": "",
+    "url": "https://github.com/matt-quant-heads-io/spool",
+    "author": "handfuloflight",
+    "authorUrl": "https://news.ycombinator.com/user?id=handfuloflight",
+    "dateISO": "2026-12-30T19:52:15Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51121330",
+    "source": "hn",
+    "category": "python",
+    "title": "St-skills: 83 offline agent skills, Python stdlib only, no API keys",
+    "text": "",
+    "url": "https://github.com/Stason1985/st-skills",
+    "author": "prompt_compress",
+    "authorUrl": "https://news.ycombinator.com/user?id=prompt_compress",
+    "dateISO": "2026-12-30T17:18:21Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51120386",
+    "source": "hn",
+    "category": "python",
+    "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
+    "text": "",
+    "url": "https://haqr.eu/strange/td4/",
+    "author": "ercharvat",
+    "authorUrl": "https://news.ycombinator.com/user?id=ercharvat",
+    "dateISO": "2026-12-30T15:59:26Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51120078",
+    "source": "hn",
+    "category": "python",
+    "title": "Show HN: Mpl-rs – Static 2D plotting in Rust (PNG/SVG/PDF) with Python bindings",
+    "text": "",
+    "url": "https://github.com/MuhammadSadiyev/mpl-rs",
+    "author": "xabarquti",
+    "authorUrl": "https://news.ycombinator.com/user?id=xabarquti",
+    "dateISO": "2026-12-30T15:36:53Z",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51119807",
+    "source": "hn",
+    "category": "python",
+    "title": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in Python",
+    "text": "",
+    "url": "https://github.com/YashrajMiyatra/microtorch",
+    "author": "YashrajMiyatra",
+    "authorUrl": "https://news.ycombinator.com/user?id=YashrajMiyatra",
+    "dateISO": "2026-12-30T15:12:59Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51113952",
     "source": "hn",
@@ -1084,34 +1210,6 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:51032897",
-    "source": "hn",
-    "category": "python",
-    "title": "Simplify GPU Programming with Nvidia CUDA Tile in Python",
-    "text": "",
-    "url": "https://developer.nvidia.com/blog/simplify-gpu-programming-with-nvidia-cuda-tile-in-python/",
-    "author": "teleforce",
-    "authorUrl": "https://news.ycombinator.com/user?id=teleforce",
-    "dateISO": "2026-12-24T03:52:57Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:51027990",
-    "source": "hn",
-    "category": "python",
-    "title": "Irpf-local – Offline, zero-dep Python workbench for Brazilian IRPF",
-    "text": "",
-    "url": "https://github.com/arthurffht/irpf-local",
-    "author": "arthurffht",
-    "authorUrl": "https://news.ycombinator.com/user?id=arthurffht",
-    "dateISO": "2026-12-23T19:50:04Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "cv": [
@@ -1393,8 +1491,8 @@
     "author": "orsinium",
     "authorUrl": "https://news.ycombinator.com/user?id=orsinium",
     "dateISO": "2026-12-29T17:48:01Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 3",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 3",
     "tags": []
    },
    {
@@ -1421,8 +1519,8 @@
     "author": "entropicboot",
     "authorUrl": "https://news.ycombinator.com/user?id=entropicboot",
     "dateISO": "2026-12-28T14:30:45Z",
-    "engagement": 89,
-    "engagementLabel": "▲ 89 نقطة · 💬 173",
+    "engagement": 91,
+    "engagementLabel": "▲ 91 نقطة · 💬 176",
     "tags": []
    },
    {
@@ -1435,8 +1533,8 @@
     "author": "monster_group",
     "authorUrl": "https://news.ycombinator.com/user?id=monster_group",
     "dateISO": "2026-12-27T11:58:25Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 1",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 1",
     "tags": []
    },
    {
