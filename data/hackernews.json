@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T22:43:44.585Z",
+ "fetchedAt": "2026-12-30T03:31:32.668Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -296,34 +296,6 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:50083976",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "TypeScript compiler ported to C# via Codex (as proof of concept)",
-    "text": "",
-    "url": "https://github.com/stepwisehq/typescript-dotnet",
-    "author": "pjmlp",
-    "authorUrl": "https://news.ycombinator.com/user?id=pjmlp",
-    "dateISO": "2026-10-14T07:57:02Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 1",
-    "tags": []
-   },
-   {
-    "id": "hn:50071094",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "Port of the TypeScript compiler, checker and lsp to C#",
-    "text": "",
-    "url": "https://github.com/stepwisehq/typescript-dotnet",
-    "author": "gzapp",
-    "authorUrl": "https://news.ycombinator.com/user?id=gzapp",
-    "dateISO": "2026-10-13T13:07:14Z",
-    "engagement": 4,
-    "engagementLabel": "▲ 4 نقطة · 💬 1",
-    "tags": []
    }
   ],
   "angular": [
@@ -508,9 +480,65 @@
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:49572451",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: Arena, the same design system in React and Angular from one contract",
+    "text": "",
+    "url": "https://arena.dravensoft.org/web-benches/",
+    "author": "JuanCarlosHidal",
+    "authorUrl": "https://news.ycombinator.com/user?id=JuanCarlosHidal",
+    "dateISO": "2026-09-05T02:16:36Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49278224",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: We revived the archived Kubernetes Dashboard (Angular 16 → 22)",
+    "text": "",
+    "url": "https://github.com/isms-core-project/kubernetes-dashboard",
+    "author": "isms-core-adm",
+    "authorUrl": "https://news.ycombinator.com/user?id=isms-core-adm",
+    "dateISO": "2026-08-12T20:39:02Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51113952",
+    "source": "hn",
+    "category": "python",
+    "title": "A C++26 kernel with one job: run Python and quit",
+    "text": "",
+    "url": "https://utilitar.io/blog/",
+    "author": "bugjoey",
+    "authorUrl": "https://news.ycombinator.com/user?id=bugjoey",
+    "dateISO": "2026-12-30T03:28:02Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51112256",
+    "source": "hn",
+    "category": "python",
+    "title": "F4 Algorithm for Grobner Basis Reduction in Python",
+    "text": "",
+    "url": "https://leetarxiv.substack.com/p/f4-algorithm-for-grobner-basis-reduction",
+    "author": "muragekibicho",
+    "authorUrl": "https://news.ycombinator.com/user?id=muragekibicho",
+    "dateISO": "2026-12-30T00:03:45Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51108917",
     "source": "hn",
@@ -916,34 +944,6 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:51018192",
-    "source": "hn",
-    "category": "python",
-    "title": "Show HN: PCB/DC – Python-to-KiCad PCB compiler with automatic placement, routing",
-    "text": "",
-    "url": "https://github.com/thingsapart/pcbdc",
-    "author": "sottol",
-    "authorUrl": "https://news.ycombinator.com/user?id=sottol",
-    "dateISO": "2026-12-23T04:00:49Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:51014106",
-    "source": "hn",
-    "category": "python",
-    "title": "The State of Python Security in 2026",
-    "text": "",
-    "url": "https://nocomplexity.com/python-security-in-2026/",
-    "author": "runningmike",
-    "authorUrl": "https://news.ycombinator.com/user?id=runningmike",
-    "dateISO": "2026-12-22T21:38:52Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "cv": [
@@ -1253,8 +1253,8 @@
     "author": "entropicboot",
     "authorUrl": "https://news.ycombinator.com/user?id=entropicboot",
     "dateISO": "2026-12-28T14:30:45Z",
-    "engagement": 85,
-    "engagementLabel": "▲ 85 نقطة · 💬 170",
+    "engagement": 88,
+    "engagementLabel": "▲ 88 نقطة · 💬 171",
     "tags": []
    },
    {
