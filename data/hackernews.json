@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T07:56:36.855Z",
+ "fetchedAt": "2026-12-31T16:23:26.661Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -296,6 +296,48 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:50083976",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "TypeScript compiler ported to C# via Codex (as proof of concept)",
+    "text": "",
+    "url": "https://github.com/stepwisehq/typescript-dotnet",
+    "author": "pjmlp",
+    "authorUrl": "https://news.ycombinator.com/user?id=pjmlp",
+    "dateISO": "2026-10-14T07:57:02Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 1",
+    "tags": []
+   },
+   {
+    "id": "hn:50071094",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "Port of the TypeScript compiler, checker and lsp to C#",
+    "text": "",
+    "url": "https://github.com/stepwisehq/typescript-dotnet",
+    "author": "gzapp",
+    "authorUrl": "https://news.ycombinator.com/user?id=gzapp",
+    "dateISO": "2026-10-13T13:07:14Z",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 1",
+    "tags": []
+   },
+   {
+    "id": "hn:49983139",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "A faster, lighter C# Dev Kit",
+    "text": "",
+    "url": "https://devblogs.microsoft.com/dotnet/faster-lighter-csharp-dev-kit/",
+    "author": "doomroot13",
+    "authorUrl": "https://news.ycombinator.com/user?id=doomroot13",
+    "dateISO": "2026-10-06T19:48:33Z",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "angular": [
@@ -480,9 +522,79 @@
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:49572451",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: Arena, the same design system in React and Angular from one contract",
+    "text": "",
+    "url": "https://arena.dravensoft.org/web-benches/",
+    "author": "JuanCarlosHidal",
+    "authorUrl": "https://news.ycombinator.com/user?id=JuanCarlosHidal",
+    "dateISO": "2026-09-05T02:16:36Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49278224",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: We revived the archived Kubernetes Dashboard (Angular 16 → 22)",
+    "text": "",
+    "url": "https://github.com/isms-core-project/kubernetes-dashboard",
+    "author": "isms-core-adm",
+    "authorUrl": "https://news.ycombinator.com/user?id=isms-core-adm",
+    "dateISO": "2026-08-12T20:39:02Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49113848",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: APIgen – Generate Fusio REST APIs and Angular UIs from TypeSchema",
+    "text": "",
+    "url": "https://apigen.app/",
+    "author": "k42b3",
+    "authorUrl": "https://news.ycombinator.com/user?id=k42b3",
+    "dateISO": "2026-07-30T18:35:04Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51132438",
+    "source": "hn",
+    "category": "python",
+    "title": "Show HN: Mayon – Python-syntax compiled language in Rust using Cranelift",
+    "text": "",
+    "url": "https://github.com/BALAVIGNESHDOSTRIX/mayon-lang",
+    "author": "inmortaliumpheo",
+    "authorUrl": "https://news.ycombinator.com/user?id=inmortaliumpheo",
+    "dateISO": "2026-12-31T13:25:11Z",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51131845",
+    "source": "hn",
+    "category": "python",
+    "title": "Michael's Python and Tech Predictions for 2027",
+    "text": "",
+    "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/",
+    "author": "lumpa",
+    "authorUrl": "https://news.ycombinator.com/user?id=lumpa",
+    "dateISO": "2026-12-31T12:21:53Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51124840",
     "source": "hn",
@@ -944,20 +1056,6 @@
     "engagement": 6,
     "engagementLabel": "▲ 6 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:51039163",
-    "source": "hn",
-    "category": "python",
-    "title": "CPython: Stable ABI for Free-Threaded Builds",
-    "text": "",
-    "url": "https://blog.python.org/2026/12/abi3t/",
-    "author": "qtqtqt",
-    "authorUrl": "https://news.ycombinator.com/user?id=qtqtqt",
-    "dateISO": "2026-12-24T15:56:23Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "cv": [
@@ -1281,8 +1379,8 @@
     "author": "entropicboot",
     "authorUrl": "https://news.ycombinator.com/user?id=entropicboot",
     "dateISO": "2026-12-28T14:30:45Z",
-    "engagement": 93,
-    "engagementLabel": "▲ 93 نقطة · 💬 176",
+    "engagement": 94,
+    "engagementLabel": "▲ 94 نقطة · 💬 176",
     "tags": []
    },
    {
