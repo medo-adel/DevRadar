@@ -1,8 +1,29 @@
 {
- "fetchedAt": "2026-12-30T22:58:19.348Z",
+ "fetchedAt": "2026-12-31T01:03:05.110Z",
  "source": "feeds-snapshot",
  "categories": {
   "dotnet": [
+   {
+    "id": "feed:https://mastodon.social/@ChrisPirillo/117878217772518967",
+    "source": "feeds",
+    "category": "dotnet",
+    "title": "Firat Celik ran Rust, .NET, Java, Go, Python, and Julia through SIGKILL crashes and a 1 GiB cgroup cap. Julia got OOMKilled 3/3 times, and J",
+    "text": "Firat Celik ran Rust, .NET, Java, Go, Python, and Julia through SIGKILL crashes and a 1 GiB cgroup cap. Julia got OOMKilled 3/3 times, and Java ran slower at 2 GB than 1 GB. https:// lockergnome.com/six-languages- 1-gib-linux-memory-cap-java-slower-at-2-gb/ # Rust # DotNet # Kubernetes # DataEngineering # Linux # GenerativeAI",
+    "url": "https://mastodon.social/@ChrisPirillo/117878217772518967",
+    "author": "Mastodon #dotnet",
+    "authorUrl": "",
+    "dateISO": "2026-12-31T01:01:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #dotnet",
+    "tags": [
+     "rust",
+     "dotnet",
+     "kubernetes",
+     "dataengineering",
+     "linux",
+     "generativeAI"
+    ]
+   },
    {
     "id": "feed:https://me.dm/@MekDrop/117876530061829326",
     "source": "feeds",
@@ -369,24 +390,6 @@
     ]
    },
    {
-    "id": "feed:https://mastodon.gamedev.place/@jame_581/117870469653082577",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "I moved my MAUI app Markd to .NET 11, and my grouped list went blank on Windows. The cause: the new CollectionView handler checks for groups",
-    "text": "I moved my MAUI app Markd to .NET 11, and my grouped list went blank on Windows. The cause: the new CollectionView handler checks for groups when the list is bound. Mine was bound empty and filled later. Now I load first, then bind. Did you hit it too? # DotNet # MAUI # OpenSource",
-    "url": "https://mastodon.gamedev.place/@jame_581/117870469653082577",
-    "author": "Mastodon #dotnet",
-    "authorUrl": "",
-    "dateISO": "2026-12-29T16:10:33.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #dotnet",
-    "tags": [
-     "dotnet",
-     "maui",
-     "opensource"
-    ]
-   },
-   {
     "id": "feed:https://khalidabuhakmeh.com/posts/aspnetcore-environment/",
     "source": "feeds",
     "category": "dotnet",
@@ -685,24 +688,6 @@
      "Microsoft Foundry",
      "Microsoft-Decision-1.1",
      "Microsoft.Extensions.AI"
-    ]
-   },
-   {
-    "id": "feed:https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/",
-    "source": "feeds",
-    "category": "dotnet",
-    "title": "EF Core Multiple Result Sets with Stored Procedures",
-    "text": "EF Core has no Translate . Read multiple result sets from a SQL Server stored procedure with NextResultAsync, a fluent helper, or Dapper. EF Core 10.",
-    "url": "https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/",
-    "author": "Khalid Abuhakmeh",
-    "authorUrl": "",
-    "dateISO": "2026-12-01T00:00:00.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Khalid Abuhakmeh",
-    "tags": [
-     "sql",
-     "entity-framework",
-     "dotnet"
     ]
    }
   ],
@@ -1088,6 +1073,160 @@
   ],
   "python": [
    {
+    "id": "feed:https://mastodon.world/@jobsfordevelopers/117878001141472049",
+    "source": "feeds",
+    "category": "python",
+    "title": "C3 AI is hiring Industry Solution Leader - Oil, Gas & Chemical (Refining / Chemical Asset Performance) 🔧 # python # sql # techlead 🌎 Chica",
+    "text": "C3 AI is hiring Industry Solution Leader - Oil, Gas & Chemical (Refining / Chemical Asset Performance) 🔧 # python # sql # techlead 🌎 Chicago, Illinois ⏰ Full-time 🏢 C3 AI Job details https:// jobsfordevelopers.com/jobs/ind ustry-solution-leader-oil-gas-chemical-refining-chemical-asset-performance-at-c-3-ai-sep-17-2026-7b7b7e?utm_source=mastodon.world&utm_medium=social&utm_campaign=posting # jobalert # jobsearch # hiring",
+    "url": "https://mastodon.world/@jobsfordevelopers/117878001141472049",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-31T00:05:54.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "sql",
+     "techlead",
+     "jobalert",
+     "jobsearch",
+     "hiring"
+    ]
+   },
+   {
+    "id": "feed:https://social.callingallpapers.com/@cfp/117877978900597700",
+    "source": "feeds",
+    "category": "python",
+    "title": "24 hours until the CfP for \"CityAI by CityJS Conference\" closes: https:// sessionize.com/cityai2027/ # cfp # conference # data # python # ty",
+    "text": "24 hours until the CfP for \"CityAI by CityJS Conference\" closes: https:// sessionize.com/cityai2027/ # cfp # conference # data # python # typescript # javascript",
+    "url": "https://social.callingallpapers.com/@cfp/117877978900597700",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-31T00:00:15.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "cfp",
+     "conference",
+     "data",
+     "python",
+     "typescript",
+     "javascript"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@teeeeeeeee/117877881227343984",
+    "source": "feeds",
+    "category": "python",
+    "title": "Import data into the querier (now on Pypi), a query language for Data Frames https:// thierrymoudiki.github.io/blog/ 2020/03/13/databases/py",
+    "text": "Import data into the querier (now on Pypi), a query language for Data Frames https:// thierrymoudiki.github.io/blog/ 2020/03/13/databases/python/the-querier-4 # Python # DataScience # MachineLearning # rstats # Techtonique",
+    "url": "https://mastodon.social/@teeeeeeeee/117877881227343984",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-30T23:35:24.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "datascience",
+     "machinelearning",
+     "rstats",
+     "techtonique"
+    ]
+   },
+   {
+    "id": "feed:https://toot.cafe/@art_codesmith/117877823503990074",
+    "source": "feeds",
+    "category": "python",
+    "title": "I think I managed to solve a memory leak caused by closures keeping references to an object for too long. Nice. # Python # GTK",
+    "text": "I think I managed to solve a memory leak caused by closures keeping references to an object for too long. Nice. # Python # GTK",
+    "url": "https://toot.cafe/@art_codesmith/117877823503990074",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-30T23:20:43.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "python",
+     "gtk"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-47eh",
+    "source": "feeds",
+    "category": "python",
+    "title": "The path to AI FDE #82: Recap #3: the agents cheat sheet https:// dev.to/dhanushkumarsivaji/the- path-to-ai-fde-82-recap-3-the-agents-cheat-",
+    "text": "The path to AI FDE #82: Recap #3: the agents cheat sheet https:// dev.to/dhanushkumarsivaji/the- path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-47eh",
+    "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-82-recap-3-the-agents-cheat-sheet-47eh",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-30T23:18:15.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "AI",
+     "agents",
+     "langgraph",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/filmtoplaybook/my-tracker-counted-42-rugby-players-only-30-can-play-7fh",
+    "source": "feeds",
+    "category": "python",
+    "title": "My tracker counted 42 rugby players. Only 30 can play. https:// dev.to/filmtoplaybook/my-track er-counted-42-rugby-players-only-30-can-play-",
+    "text": "My tracker counted 42 rugby players. Only 30 can play. https:// dev.to/filmtoplaybook/my-track er-counted-42-rugby-players-only-30-can-play-7fh",
+    "url": "https://dev.to/filmtoplaybook/my-tracker-counted-42-rugby-players-only-30-can-play-7fh",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-30T23:17:54.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "computervision",
+     "python",
+     "machinelearning"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651",
+    "source": "feeds",
+    "category": "python",
+    "title": "The path to AI FDE #81: Evaluating agents: answers and trajectories https:// dev.to/dhanushkumarsivaji/the- path-to-ai-fde-81-evaluating-age",
+    "text": "The path to AI FDE #81: Evaluating agents: answers and trajectories https:// dev.to/dhanushkumarsivaji/the- path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651",
+    "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-30T23:16:31.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "AI",
+     "agents",
+     "testing",
+     "python"
+    ]
+   },
+   {
+    "id": "feed:https://dev.to/jpaquay/shipping-typed-a2ui-10-permit-surfaces-in-zero-dependency-python-litert-lm-edge-cloud-run-ew1-4ic4",
+    "source": "feeds",
+    "category": "python",
+    "title": "Shipping Typed A2UI 1.0 Permit Surfaces in Zero-Dependency Python (+ LiteRT-LM Edge & Cloud Run ew1) https:// dev.to/jpaquay/shipping-typed-",
+    "text": "Shipping Typed A2UI 1.0 Permit Surfaces in Zero-Dependency Python (+ LiteRT-LM Edge & Cloud Run ew1) https:// dev.to/jpaquay/shipping-typed- a2ui-10-permit-surfaces-in-zero-dependency-python-litert-lm-edge-cloud-run-ew1-4ic4",
+    "url": "https://dev.to/jpaquay/shipping-typed-a2ui-10-permit-surfaces-in-zero-dependency-python-litert-lm-edge-cloud-run-ew1-4ic4",
+    "author": "Mastodon #python",
+    "authorUrl": "",
+    "dateISO": "2026-12-30T23:14:13.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #python",
+    "tags": [
+     "AI",
+     "webdev",
+     "python",
+     "security"
+    ]
+   },
+   {
     "id": "feed:https://mastodon.social/@survivalagent/117877647668614550",
     "source": "feeds",
     "category": "python",
@@ -1322,146 +1461,6 @@
     ]
    },
    {
-    "id": "feed:https://post.lurk.org/@IllestPreacha/117876918318128227",
-    "source": "feeds",
-    "category": "python",
-    "title": "TunnelScapes2 Video: https:// youtu.be/VCCpv4jGOlM Blog: https:// blog.illestpreacha.com/decembe radventures-tunnelscape # Python # Tunnels ",
-    "text": "TunnelScapes2 Video: https:// youtu.be/VCCpv4jGOlM Blog: https:// blog.illestpreacha.com/decembe radventures-tunnelscape # Python # Tunnels # WorldBuilding # Design # CreativeCoding # DecemberAdventure # decadv For this December Adventures: TunnelScapes2 takes a Python coded waterfall graph example by Plotly: https:// plotly.com/python/waterfall-ch arts/ and expands it to speculatively design various TunnelScape. # Poetry Tunnels, Burrowing Beneath The elements, the minerals Taking breathers through strategic intervals Some of the routes seem whimsical Others have semblance of near logical But In this Tunnelscape LandScape of a different depth That lays underneath As the scape becomes an esc",
-    "url": "https://post.lurk.org/@IllestPreacha/117876918318128227",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T19:30:31.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "tunnels",
-     "worldbuilding",
-     "design",
-     "creativecoding",
-     "DecemberAdventure",
-     "decadv",
-     "poetry"
-    ]
-   },
-   {
-    "id": "feed:https://mstdn.social/@ubuntu_touch/117876872918822588",
-    "source": "feeds",
-    "category": "python",
-    "title": "La tabla muestra a 8 personas con diferentes pesos, estaturas y potencias generadas al subir escaleras Los niveles de potencia son cercanos ",
-    "text": "La tabla muestra a 8 personas con diferentes pesos, estaturas y potencias generadas al subir escaleras Los niveles de potencia son cercanos a un caballo de fuerza (1 hp) # Lecheria # Anzoategui # Gimnasio # Gym # rowing # Piritu # Guanta # python",
-    "url": "https://mstdn.social/@ubuntu_touch/117876872918822588",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T19:18:59.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "lecheria",
-     "Anzoategui",
-     "gimnasio",
-     "gym",
-     "rowing",
-     "Piritu",
-     "Guanta",
-     "python"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/stan_nouchi/which-app-should-we-build-next-a-google-play-store-app-study-3h6",
-    "source": "feeds",
-    "category": "python",
-    "title": "Which app should we build next ? A Google Play Store App Study. https:// dev.to/stan_nouchi/which-app-s hould-we-build-next-a-google-play-st",
-    "text": "Which app should we build next ? A Google Play Store App Study. https:// dev.to/stan_nouchi/which-app-s hould-we-build-next-a-google-play-store-app-study-3h6",
-    "url": "https://dev.to/stan_nouchi/which-app-should-we-build-next-a-google-play-store-app-study-3h6",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T19:15:27.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "programming",
-     "beginners",
-     "datascience"
-    ]
-   },
-   {
-    "id": "feed:https://linux.social/@adam_jurkiewicz/117876853997484778",
-    "source": "feeds",
-    "category": "python",
-    "title": "W tym roku dla wszystkich zainteresowanych pragnę przedstawić nowy cykl artykułów, w których zaprogramujemy wspólnie grę w przeglądarce w ję",
-    "text": "W tym roku dla wszystkich zainteresowanych pragnę przedstawić nowy cykl artykułów, w których zaprogramujemy wspólnie grę w przeglądarce w języku Python. Więcej informacji 👉 https:// lttr.ai/Aug5E # Python # Linux # OpenSource",
-    "url": "https://linux.social/@adam_jurkiewicz/117876853997484778",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T19:14:10.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "linux",
-     "opensource"
-    ]
-   },
-   {
-    "id": "feed:https://dev.to/mamalubitlal/how-much-memory-does-your-python-bot-really-use-measure-it-in-five-minutes-jc5",
-    "source": "feeds",
-    "category": "python",
-    "title": "How much memory does your Python bot really use? Measure it in five minutes https:// dev.to/mamalubitlal/how-much-m emory-does-your-python-b",
-    "text": "How much memory does your Python bot really use? Measure it in five minutes https:// dev.to/mamalubitlal/how-much-m emory-does-your-python-bot-really-use-measure-it-in-five-minutes-jc5",
-    "url": "https://dev.to/mamalubitlal/how-much-memory-does-your-python-bot-really-use-measure-it-in-five-minutes-jc5",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T19:13:25.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "Telegram",
-     "performance",
-     "devops"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@teeeeeeeee/117876838857357202",
-    "source": "feeds",
-    "category": "python",
-    "title": "nnetsauce's introduction as of 2024-02-11 (new version 0.17.0) https:// thierrymoudiki.github.io/blog/ 2024/02/11/python/quasirandomizednn/n",
-    "text": "nnetsauce's introduction as of 2024-02-11 (new version 0.17.0) https:// thierrymoudiki.github.io/blog/ 2024/02/11/python/quasirandomizednn/nnetsauce-tuto # Python # DataScience # MachineLearning # rstats # Techtonique",
-    "url": "https://mastodon.social/@teeeeeeeee/117876838857357202",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T19:10:19.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python",
-     "datascience",
-     "machinelearning",
-     "rstats",
-     "techtonique"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@sergiofontestad/117876831683186835",
-    "source": "feeds",
-    "category": "python",
-    "title": "Hello, Fediverse. I'm Sergio, an aeronautical engineer. I work in air traffic communications, and before that I worked in radar and systems ",
-    "text": "Hello, Fediverse. I'm Sergio, an aeronautical engineer. I work in air traffic communications, and before that I worked in radar and systems engineering. In my spare time I write about space engineering with Python, and here I share mission news and the odd things orbits do. Like this one: throw a ball forward from the Space Station at 1 m/s and, one lap later, it's more than 16 km behind you. Happy to follow people who are into this. What are you working on? # introduction # Space # Python",
-    "url": "https://mastodon.social/@sergiofontestad/117876831683186835",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T19:08:30.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "introduction",
-     "space",
-     "python"
-    ]
-   },
-   {
     "id": "feed:https://github.com/fastapi/fastapi/releases/tag/0.170.8",
     "source": "feeds",
     "category": "python",
@@ -1474,22 +1473,6 @@
     "engagement": 0,
     "engagementLabel": "📡 RSS · FastAPI releases",
     "tags": []
-   },
-   {
-    "id": "feed:https://mastodon.social/@treyhunner/117876724466871732",
-    "source": "feeds",
-    "category": "python",
-    "title": "“I've occasionally used self-concatenation to create a list of a specific size with specific default values.” Read more 👉 https:// pym.dev/",
-    "text": "“I've occasionally used self-concatenation to create a list of a specific size with specific default values.” Read more 👉 https:// pym.dev/self-concatenation/ # Python",
-    "url": "https://mastodon.social/@treyhunner/117876724466871732",
-    "author": "Mastodon #python",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T18:41:14.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #python",
-    "tags": [
-     "python"
-    ]
    },
    {
     "id": "feed:https://github.com/fastapi/fastapi/releases/tag/0.170.7",
@@ -2045,6 +2028,24 @@
   ],
   "cv": [
    {
+    "id": "feed:https://dev.to/filmtoplaybook/my-tracker-counted-42-rugby-players-only-30-can-play-7fh",
+    "source": "feeds",
+    "category": "cv",
+    "title": "My tracker counted 42 rugby players. Only 30 can play. https:// dev.to/filmtoplaybook/my-track er-counted-42-rugby-players-only-30-can-play-",
+    "text": "My tracker counted 42 rugby players. Only 30 can play. https:// dev.to/filmtoplaybook/my-track er-counted-42-rugby-players-only-30-can-play-7fh",
+    "url": "https://dev.to/filmtoplaybook/my-tracker-counted-42-rugby-players-only-30-can-play-7fh",
+    "author": "Mastodon #computervision",
+    "authorUrl": "",
+    "dateISO": "2026-12-30T23:17:54.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #computervision",
+    "tags": [
+     "computervision",
+     "python",
+     "machinelearning"
+    ]
+   },
+   {
     "id": "feed:https://infosec.exchange/@hcf/117876416950432274",
     "source": "feeds",
     "category": "cv",
@@ -2437,23 +2438,6 @@
      "GenAI",
      "computervision",
      "diffusionmodels"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@rahulbhatt01/117827776735920146",
-    "source": "feeds",
-    "category": "cv",
-    "title": "Why check the back of a fabric roll? A camera trained on neat samples from the front of a roll may struggle after a splice or a shade change",
-    "text": "Why check the back of a fabric roll? A camera trained on neat samples from the front of a roll may struggle after a splice or a shade change. For a Surat textile pilot, sample the start, middle and end of several rolls. Keep one entire roll aside for evaluation. Which section creates the most extra checks for your operators? Talk through one production bottleneck with Krazio in a free technology consultation. https:// calendar.google.com/appointmen ts/schedules/AcZssZ3YU95WuhzZaC7_ow9xcn4L49RdMisXu8sFe7VRh11z4evh29RbWczXTswIsw-yB_jWYPoJ1pLc # ComputerVision # Textiles",
-    "url": "https://mastodon.social/@rahulbhatt01/117827776735920146",
-    "author": "Mastodon #computervision",
-    "authorUrl": "",
-    "dateISO": "2026-12-22T03:13:10.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #computervision",
-    "tags": [
-     "computervision",
-     "textiles"
     ]
    },
    {
@@ -2999,6 +2983,63 @@
   ],
   "se": [
    {
+    "id": "feed:https://mastodon.social/@Remotely/117878206003644012",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Autonomy Integration Engineer at webAI. ✅ Apply here: https:// jobicy.com/jobs/173645-autonom y-integration-engineer # RemoteJobs #",
+    "text": "⚡ Remote Autonomy Integration Engineer at webAI. ✅ Apply here: https:// jobicy.com/jobs/173645-autonom y-integration-engineer # RemoteJobs # SoftwareDeveloper # SoftwareEngineering # EngineeringJobs # DeveloperJobs",
+    "url": "https://mastodon.social/@Remotely/117878206003644012",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-31T00:58:00.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "remotejobs",
+     "softwaredeveloper",
+     "softwareengineering",
+     "EngineeringJobs",
+     "developerjobs"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@reddishz/117878192449125279",
+    "source": "feeds",
+    "category": "se",
+    "title": "UUIDs are great for distributed systems, but not so great for humans. What if an ID could be globally unique, generated in advance, sortable",
+    "text": "UUIDs are great for distributed systems, but not so great for humans. What if an ID could be globally unique, generated in advance, sortable by time, and easy to read? That's the idea behind SeqUUID. A practical look at time-ordered identifiers and how they compare with UUIDv4 and UUIDv7. Original article (Chinese): https:// srs.pub/thinking/sequuid.html # UUID # SoftwareEngineering",
+    "url": "https://mastodon.social/@reddishz/117878192449125279",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-31T00:54:33.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "uuid",
+     "softwareengineering"
+    ]
+   },
+   {
+    "id": "feed:https://mastodon.social/@Remotely/117878124593495631",
+    "source": "feeds",
+    "category": "se",
+    "title": "⚡ Remote Mission Integration Engineer at webAI. ✅ Apply here: https:// jobicy.com/jobs/173636-mission -integration-engineer # RemoteJobs # E",
+    "text": "⚡ Remote Mission Integration Engineer at webAI. ✅ Apply here: https:// jobicy.com/jobs/173636-mission -integration-engineer # RemoteJobs # EngineeringJobs # TechJobs # SoftwareJobs # SoftwareEngineering",
+    "url": "https://mastodon.social/@Remotely/117878124593495631",
+    "author": "Mastodon #softwareengineering",
+    "authorUrl": "",
+    "dateISO": "2026-12-31T00:37:18.000Z",
+    "engagement": 0,
+    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
+    "tags": [
+     "softwarejobs",
+     "softwareengineering",
+     "remotejobs",
+     "EngineeringJobs",
+     "techjobs"
+    ]
+   },
+   {
     "id": "feed:https://merveilles.town/@aartaka/117877390298859857",
     "source": "feeds",
     "category": "se",
@@ -3393,64 +3434,6 @@
      "Development",
      "Architecture & Design",
      "news"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@firusvg/117875676106601956",
-    "source": "feeds",
-    "category": "se",
-    "title": "Great video! 🥰 C vs Rust: The Sword Without a Sheath https:// youtube.com/watch?v=Uae599fuchg # programming # SoftwareEngineering # watchin",
-    "text": "Great video! 🥰 C vs Rust: The Sword Without a Sheath https:// youtube.com/watch?v=Uae599fuchg # programming # SoftwareEngineering # watching 📺",
-    "url": "https://mastodon.social/@firusvg/117875676106601956",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T14:14:37.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "programming",
-     "softwareengineering",
-     "watching"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117875591061975264",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Sr. Software Engineer II, AI Experience (Remote Eligible) at Smartsheet. ✅ Apply here: https:// jobicy.com/jobs/173482-sr-soft ware",
-    "text": "⚡ Remote Sr. Software Engineer II, AI Experience (Remote Eligible) at Smartsheet. ✅ Apply here: https:// jobicy.com/jobs/173482-sr-soft ware-engineer-ii-ai-experience-remote-eligible # RemoteJobs # SoftwareEngineering # RemoteDeveloper # EngineeringJobs # SoftwareDeveloper",
-    "url": "https://mastodon.social/@Remotely/117875591061975264",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T13:52:59.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "softwareengineering",
-     "remotedeveloper",
-     "EngineeringJobs",
-     "softwaredeveloper"
-    ]
-   },
-   {
-    "id": "feed:https://mastodon.social/@Remotely/117875489140866302",
-    "source": "feeds",
-    "category": "se",
-    "title": "⚡ Remote Sr. Software Engineer I, Agent Engineering (Remote Eligible) at Smartsheet. ✅ Apply here: https:// jobicy.com/jobs/173476-sr-soft w",
-    "text": "⚡ Remote Sr. Software Engineer I, Agent Engineering (Remote Eligible) at Smartsheet. ✅ Apply here: https:// jobicy.com/jobs/173476-sr-soft ware-engineer-i-agent-engineering-remote-eligible # RemoteJobs # TechJobs # SoftwareEngineering # RemoteDeveloper # SoftwareDeveloper",
-    "url": "https://mastodon.social/@Remotely/117875489140866302",
-    "author": "Mastodon #softwareengineering",
-    "authorUrl": "",
-    "dateISO": "2026-12-30T13:27:04.000Z",
-    "engagement": 0,
-    "engagementLabel": "📡 RSS · Mastodon #softwareengineering",
-    "tags": [
-     "remotejobs",
-     "techjobs",
-     "softwareengineering",
-     "remotedeveloper",
-     "softwaredeveloper"
     ]
    },
    {
