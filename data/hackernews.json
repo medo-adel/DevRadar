@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T16:23:26.661Z",
+ "fetchedAt": "2026-12-31T22:40:10.145Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -296,48 +296,6 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:50083976",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "TypeScript compiler ported to C# via Codex (as proof of concept)",
-    "text": "",
-    "url": "https://github.com/stepwisehq/typescript-dotnet",
-    "author": "pjmlp",
-    "authorUrl": "https://news.ycombinator.com/user?id=pjmlp",
-    "dateISO": "2026-10-14T07:57:02Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 1",
-    "tags": []
-   },
-   {
-    "id": "hn:50071094",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "Port of the TypeScript compiler, checker and lsp to C#",
-    "text": "",
-    "url": "https://github.com/stepwisehq/typescript-dotnet",
-    "author": "gzapp",
-    "authorUrl": "https://news.ycombinator.com/user?id=gzapp",
-    "dateISO": "2026-10-13T13:07:14Z",
-    "engagement": 4,
-    "engagementLabel": "▲ 4 نقطة · 💬 1",
-    "tags": []
-   },
-   {
-    "id": "hn:49983139",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "A faster, lighter C# Dev Kit",
-    "text": "",
-    "url": "https://devblogs.microsoft.com/dotnet/faster-lighter-csharp-dev-kit/",
-    "author": "doomroot13",
-    "authorUrl": "https://news.ycombinator.com/user?id=doomroot13",
-    "dateISO": "2026-10-06T19:48:33Z",
-    "engagement": 4,
-    "engagementLabel": "▲ 4 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "angular": [
@@ -522,51 +480,37 @@
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:49572451",
-    "source": "hn",
-    "category": "angular",
-    "title": "Show HN: Arena, the same design system in React and Angular from one contract",
-    "text": "",
-    "url": "https://arena.dravensoft.org/web-benches/",
-    "author": "JuanCarlosHidal",
-    "authorUrl": "https://news.ycombinator.com/user?id=JuanCarlosHidal",
-    "dateISO": "2026-09-05T02:16:36Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:49278224",
-    "source": "hn",
-    "category": "angular",
-    "title": "Show HN: We revived the archived Kubernetes Dashboard (Angular 16 → 22)",
-    "text": "",
-    "url": "https://github.com/isms-core-project/kubernetes-dashboard",
-    "author": "isms-core-adm",
-    "authorUrl": "https://news.ycombinator.com/user?id=isms-core-adm",
-    "dateISO": "2026-08-12T20:39:02Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:49113848",
-    "source": "hn",
-    "category": "angular",
-    "title": "Show HN: APIgen – Generate Fusio REST APIs and Angular UIs from TypeSchema",
-    "text": "",
-    "url": "https://apigen.app/",
-    "author": "k42b3",
-    "authorUrl": "https://news.ycombinator.com/user?id=k42b3",
-    "dateISO": "2026-07-30T18:35:04Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51139502",
+    "source": "hn",
+    "category": "python",
+    "title": "TD4, a complete 4-bit computer with 16 bytes of memory and a Python compiler",
+    "text": "",
+    "url": "https://haqr.eu/strange/td4/",
+    "author": "theanonymousone",
+    "authorUrl": "https://news.ycombinator.com/user?id=theanonymousone",
+    "dateISO": "2026-12-31T22:14:57Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51135683",
+    "source": "hn",
+    "category": "python",
+    "title": "Taichi Lang – High-performance parallel programming in Python",
+    "text": "",
+    "url": "https://www.taichi-lang.org/",
+    "author": "peter_d_sherman",
+    "authorUrl": "https://news.ycombinator.com/user?id=peter_d_sherman",
+    "dateISO": "2026-12-31T17:16:46Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51132438",
     "source": "hn",
@@ -1028,34 +972,6 @@
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 1",
     "tags": []
-   },
-   {
-    "id": "hn:51048380",
-    "source": "hn",
-    "category": "python",
-    "title": "Show HN: Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
-    "text": "",
-    "url": "https://i2y.github.io/orochi/",
-    "author": "i2y",
-    "authorUrl": "https://news.ycombinator.com/user?id=i2y",
-    "dateISO": "2026-12-25T11:23:02Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 2",
-    "tags": []
-   },
-   {
-    "id": "hn:51046897",
-    "source": "hn",
-    "category": "python",
-    "title": "Show HN: Ru-re2 – RE2-compatible regex library for Rust, Python, C++",
-    "text": "",
-    "url": "https://github.com/curioswitch/ru-re2",
-    "author": "chokoswitch",
-    "authorUrl": "https://news.ycombinator.com/user?id=chokoswitch",
-    "dateISO": "2026-12-25T06:55:27Z",
-    "engagement": 6,
-    "engagementLabel": "▲ 6 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "cv": [
@@ -1327,6 +1243,20 @@
    }
   ],
   "se": [
+   {
+    "id": "hn:51138458",
+    "source": "hn",
+    "category": "se",
+    "title": "What the radiologist shortage says about the future of software engineering",
+    "text": "",
+    "url": "https://chrisbergh.com/posts/is-radiology-the-future/",
+    "author": "botswana99",
+    "authorUrl": "https://news.ycombinator.com/user?id=botswana99",
+    "dateISO": "2026-12-31T20:36:59Z",
+    "engagement": 4,
+    "engagementLabel": "▲ 4 نقطة · 💬 1",
+    "tags": []
+   },
    {
     "id": "hn:51125896",
     "source": "hn",
@@ -1675,20 +1605,6 @@
     "dateISO": "2026-12-05T22:02:40Z",
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50761623",
-    "source": "hn",
-    "category": "se",
-    "title": "Show HN: I wrote a (free) book on Quantum Computing for Software Engineers",
-    "text": "",
-    "url": "https://leanpub.com/quantum-computing-for-software-engineers",
-    "author": "freetonik",
-    "authorUrl": "https://news.ycombinator.com/user?id=freetonik",
-    "dateISO": "2026-12-04T14:52:53Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 2",
     "tags": []
    }
   ]
