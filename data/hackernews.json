@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T03:47:08.872Z",
+ "fetchedAt": "2027-01-01T12:45:38.489Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
@@ -494,9 +494,107 @@
     "engagement": 1,
     "engagementLabel": "▲ 1 نقطة · 💬 0",
     "tags": []
+   },
+   {
+    "id": "hn:49278224",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: We revived the archived Kubernetes Dashboard (Angular 16 → 22)",
+    "text": "",
+    "url": "https://github.com/isms-core-project/kubernetes-dashboard",
+    "author": "isms-core-adm",
+    "authorUrl": "https://news.ycombinator.com/user?id=isms-core-adm",
+    "dateISO": "2026-08-12T20:39:02Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:49113848",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: APIgen – Generate Fusio REST APIs and Angular UIs from TypeSchema",
+    "text": "",
+    "url": "https://apigen.app/",
+    "author": "k42b3",
+    "authorUrl": "https://news.ycombinator.com/user?id=k42b3",
+    "dateISO": "2026-07-30T18:35:04Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:48808677",
+    "source": "hn",
+    "category": "angular",
+    "title": "Threadplane: Angular agent UI framework graded A for supply-chain trust",
+    "text": "",
+    "url": "https://threadplane.ai/blog/threadplane-earns-grade-a-hvtrust",
+    "author": "brian_love",
+    "authorUrl": "https://news.ycombinator.com/user?id=brian_love",
+    "dateISO": "2026-07-06T18:37:09Z",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:48759769",
+    "source": "hn",
+    "category": "angular",
+    "title": "Show HN: Domternal – headless rich-text editor for Angular/React/Vue/Vanilla",
+    "text": "",
+    "url": "https://domternal.dev/",
+    "author": "thomasnowhere",
+    "authorUrl": "https://news.ycombinator.com/user?id=thomasnowhere",
+    "dateISO": "2026-07-02T11:31:19Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:48700293",
+    "source": "hn",
+    "category": "angular",
+    "title": "NestJS and Angular SaaS Starter Kit (MIT)",
+    "text": "",
+    "url": "https://github.com/sayahweb2-png/saas-starter-lite",
+    "author": "firas_sayah",
+    "authorUrl": "https://news.ycombinator.com/user?id=firas_sayah",
+    "dateISO": "2026-06-27T17:58:24Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51145001",
+    "source": "hn",
+    "category": "python",
+    "title": "An optimizing Python compiler for a 4-bit computer with 16 bytes of memory",
+    "text": "",
+    "url": "https://haqr.eu/strange/td4/",
+    "author": "signa11",
+    "authorUrl": "https://news.ycombinator.com/user?id=signa11",
+    "dateISO": "2027-01-01T10:19:09Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51144255",
+    "source": "hn",
+    "category": "python",
+    "title": "Robot dog learns stairs through Python rule revisions",
+    "text": "",
+    "url": "https://noteai.com/s/g8IN7WixIEVbic",
+    "author": "seanweng",
+    "authorUrl": "https://news.ycombinator.com/user?id=seanweng",
+    "dateISO": "2027-01-01T08:22:49Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51141572",
     "source": "hn",
@@ -507,8 +605,8 @@
     "author": "teleforce",
     "authorUrl": "https://news.ycombinator.com/user?id=teleforce",
     "dateISO": "2027-01-01T01:45:34Z",
-    "engagement": 4,
-    "engagementLabel": "▲ 4 نقطة · 💬 0",
+    "engagement": 10,
+    "engagementLabel": "▲ 10 نقطة · 💬 0",
     "tags": []
    },
    {
@@ -958,48 +1056,6 @@
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:51060881",
-    "source": "hn",
-    "category": "python",
-    "title": "Running Linux 6.18 and Python 3.12 on the ESP32-S31",
-    "text": "",
-    "url": "https://circuitdigest.com/news/esp32-s31-runs-linux-6-18-and-python-3-12-in-espressifs-new-developer-preview",
-    "author": "bytedev82",
-    "authorUrl": "https://news.ycombinator.com/user?id=bytedev82",
-    "dateISO": "2026-12-26T13:34:54Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:51054189",
-    "source": "hn",
-    "category": "python",
-    "title": "Fairlearn: A Python package to assess and improve fairness of ML models",
-    "text": "",
-    "url": "https://github.com/fairlearn/fairlearn",
-    "author": "theanonymousone",
-    "authorUrl": "https://news.ycombinator.com/user?id=theanonymousone",
-    "dateISO": "2026-12-25T21:33:11Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:51052350",
-    "source": "hn",
-    "category": "python",
-    "title": "PlotDevice 2.0: A Python-based 2D graphics language for the Mac",
-    "text": "",
-    "url": "https://plotdevice.io",
-    "author": "_samizdat",
-    "authorUrl": "https://news.ycombinator.com/user?id=_samizdat",
-    "dateISO": "2026-12-25T18:30:45Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 1",
-    "tags": []
    }
   ],
   "cv": [
@@ -1013,8 +1069,8 @@
     "author": "theanonymousone",
     "authorUrl": "https://news.ycombinator.com/user?id=theanonymousone",
     "dateISO": "2027-01-01T00:36:57Z",
-    "engagement": 7,
-    "engagementLabel": "▲ 7 نقطة · 💬 3",
+    "engagement": 8,
+    "engagementLabel": "▲ 8 نقطة · 💬 4",
     "tags": []
    },
    {
@@ -1272,6 +1328,20 @@
   ],
   "se": [
    {
+    "id": "hn:51144090",
+    "source": "hn",
+    "category": "se",
+    "title": "How software engineering is changing: a tale of two eras",
+    "text": "",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
+    "author": "ColinEberhardt",
+    "authorUrl": "https://news.ycombinator.com/user?id=ColinEberhardt",
+    "dateISO": "2027-01-01T07:56:49Z",
+    "engagement": 2,
+    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "tags": []
+   },
+   {
     "id": "hn:51138458",
     "source": "hn",
     "category": "se",
@@ -1281,8 +1351,8 @@
     "author": "botswana99",
     "authorUrl": "https://news.ycombinator.com/user?id=botswana99",
     "dateISO": "2026-12-31T20:36:59Z",
-    "engagement": 5,
-    "engagementLabel": "▲ 5 نقطة · 💬 2",
+    "engagement": 6,
+    "engagementLabel": "▲ 6 نقطة · 💬 2",
     "tags": []
    },
    {
