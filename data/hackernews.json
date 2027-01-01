@@ -1,8 +1,22 @@
 {
- "fetchedAt": "2027-01-01T12:45:38.489Z",
+ "fetchedAt": "2027-01-01T20:51:40.159Z",
  "source": "hn-snapshot",
  "categories": {
   "dotnet": [
+   {
+    "id": "hn:51151759",
+    "source": "hn",
+    "category": "dotnet",
+    "title": "Show HN: DotNetProve – Prove C# and F# contracts with Z3 [video]",
+    "text": "",
+    "url": "https://www.youtube.com/watch?v=9BmXfOHg1nI",
+    "author": "reverseblade2",
+    "authorUrl": "https://news.ycombinator.com/user?id=reverseblade2",
+    "dateISO": "2027-01-01T20:30:39Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51066347",
     "source": "hn",
@@ -282,20 +296,6 @@
     "engagement": 5,
     "engagementLabel": "▲ 5 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:50180399",
-    "source": "hn",
-    "category": "dotnet",
-    "title": "Dotnetup: A Toolchain Manager for .NET",
-    "text": "",
-    "url": "https://devblogs.microsoft.com/dotnet/introducing-dotnetup/",
-    "author": "maxloh",
-    "authorUrl": "https://news.ycombinator.com/user?id=maxloh",
-    "dateISO": "2026-10-21T13:14:12Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "angular": [
@@ -536,37 +536,37 @@
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:48759769",
-    "source": "hn",
-    "category": "angular",
-    "title": "Show HN: Domternal – headless rich-text editor for Angular/React/Vue/Vanilla",
-    "text": "",
-    "url": "https://domternal.dev/",
-    "author": "thomasnowhere",
-    "authorUrl": "https://news.ycombinator.com/user?id=thomasnowhere",
-    "dateISO": "2026-07-02T11:31:19Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:48700293",
-    "source": "hn",
-    "category": "angular",
-    "title": "NestJS and Angular SaaS Starter Kit (MIT)",
-    "text": "",
-    "url": "https://github.com/sayahweb2-png/saas-starter-lite",
-    "author": "firas_sayah",
-    "authorUrl": "https://news.ycombinator.com/user?id=firas_sayah",
-    "dateISO": "2026-06-27T17:58:24Z",
-    "engagement": 1,
-    "engagementLabel": "▲ 1 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "python": [
+   {
+    "id": "hn:51149322",
+    "source": "hn",
+    "category": "python",
+    "title": "Capisce: Review Rust code as Python or TS",
+    "text": "",
+    "url": "https://hub.capisce.software/",
+    "author": "kierangill",
+    "authorUrl": "https://news.ycombinator.com/user?id=kierangill",
+    "dateISO": "2027-01-01T17:35:30Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
+   {
+    "id": "hn:51148090",
+    "source": "hn",
+    "category": "python",
+    "title": "Crimes with Python's pattern matching (2022)",
+    "text": "",
+    "url": "https://www.hillelwayne.com/post/python-abc/",
+    "author": "germanrabbit",
+    "authorUrl": "https://news.ycombinator.com/user?id=germanrabbit",
+    "dateISO": "2027-01-01T15:59:28Z",
+    "engagement": 1,
+    "engagementLabel": "▲ 1 نقطة · 💬 0",
+    "tags": []
+   },
    {
     "id": "hn:51145001",
     "source": "hn",
@@ -1042,20 +1042,6 @@
     "engagement": 3,
     "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
-   },
-   {
-    "id": "hn:51061816",
-    "source": "hn",
-    "category": "python",
-    "title": "Ticky: Pythonic language that compiles to Factorio blueprints",
-    "text": "",
-    "url": "https://trentmkelly.github.io/ticky/",
-    "author": "themaxdavitt",
-    "authorUrl": "https://news.ycombinator.com/user?id=themaxdavitt",
-    "dateISO": "2026-12-26T15:05:07Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 0",
-    "tags": []
    }
   ],
   "cv": [
@@ -1337,8 +1323,8 @@
     "author": "ColinEberhardt",
     "authorUrl": "https://news.ycombinator.com/user?id=ColinEberhardt",
     "dateISO": "2027-01-01T07:56:49Z",
-    "engagement": 2,
-    "engagementLabel": "▲ 2 نقطة · 💬 0",
+    "engagement": 3,
+    "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
    },
    {
@@ -1352,7 +1338,7 @@
     "authorUrl": "https://news.ycombinator.com/user?id=botswana99",
     "dateISO": "2026-12-31T20:36:59Z",
     "engagement": 6,
-    "engagementLabel": "▲ 6 نقطة · 💬 2",
+    "engagementLabel": "▲ 6 نقطة · 💬 3",
     "tags": []
    },
    {
@@ -1689,20 +1675,6 @@
     "dateISO": "2026-12-07T14:00:57Z",
     "engagement": 2,
     "engagementLabel": "▲ 2 نقطة · 💬 0",
-    "tags": []
-   },
-   {
-    "id": "hn:50778362",
-    "source": "hn",
-    "category": "se",
-    "title": "Wetware: Beyond Software Engineering",
-    "text": "",
-    "url": "https://substack.com/@vinialva/note/c-405132049",
-    "author": "walkervin",
-    "authorUrl": "https://news.ycombinator.com/user?id=walkervin",
-    "dateISO": "2026-12-05T22:02:40Z",
-    "engagement": 3,
-    "engagementLabel": "▲ 3 نقطة · 💬 0",
     "tags": []
    }
   ]
